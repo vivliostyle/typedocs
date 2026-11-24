@@ -14,8 +14,11 @@
 <section class="tsd-panel tsd-comment">
 <div class="tsd-comment tsd-typography"><p>Viewer settings that must be passed to Viewer's constructor.</p>
 <ul>
-<li>userAgentRootURL: URL of a directory from which viewer resource files
-(under resources/ directory in the source repository) are served.</li>
+<li>userAgentRootURL: URL of the <code>resources/</code> directory of the viewer. Its
+parent directory is used as the base URL of the viewer, for example to
+resolve relative URLs of the style sheets given to the viewer. The
+built-in resources such as the user agent style sheets are embedded in
+the code and are not loaded from this URL.</li>
 <li>viewportElement: An element used as the viewport of the displayed contents.</li>
 <li>window: Window object. If omitted, current <code>window</code> is used.</li>
 <li>debug: Debug flag.</li>
@@ -23,7 +26,7 @@
 </div></section>
 <div class="tsd-signature"><span class="tsd-signature-keyword">type</span> <span class="tsd-kind-type-alias">CoreViewerSettings</span> <span class="tsd-signature-symbol">=</span> <span class="tsd-signature-symbol">{</span><br/>    <a class="tsd-kind-property" href="#debug">debug</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#useragentrooturl">userAgentRootURL</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#viewportelement">viewportElement</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">HTMLElement</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#window">window</a><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">Window</span><span class="tsd-signature-symbol">;</span><br/><span class="tsd-signature-symbol">}</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/core-viewer.ts#L56">src/vivliostyle/core-viewer.ts:56</a></li></ul></aside>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/core-viewer.ts#L59">src/vivliostyle/core-viewer.ts:59</a></li></ul></aside>
 <section class="tsd-panel-group tsd-index-group">
 <section class="tsd-panel tsd-index-panel">
 <details class="tsd-index-content tsd-accordion" open><summary class="tsd-accordion-summary tsd-index-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
@@ -43,22 +46,22 @@
 <h3 class="tsd-anchor-link" id="debug"><code class="tsd-tag">Optional</code><span>debug</span><a href="#debug" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">debug</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">boolean</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/core-viewer.ts#L60">src/vivliostyle/core-viewer.ts:60</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/core-viewer.ts#L63">src/vivliostyle/core-viewer.ts:63</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="useragentrooturl"><code class="tsd-tag">Optional</code><span>user<wbr/>Agent<wbr/>Root<wbr/>URL</span><a href="#useragentrooturl" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">userAgentRootURL</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/core-viewer.ts#L57">src/vivliostyle/core-viewer.ts:57</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/core-viewer.ts#L60">src/vivliostyle/core-viewer.ts:60</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="viewportelement"><span>viewport<wbr/>Element</span><a href="#viewportelement" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">viewportElement</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">HTMLElement</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/core-viewer.ts#L58">src/vivliostyle/core-viewer.ts:58</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/core-viewer.ts#L61">src/vivliostyle/core-viewer.ts:61</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="window"><code class="tsd-tag">Optional</code><span>window</span><a href="#window" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">window</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">Window</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/core-viewer.ts#L59">src/vivliostyle/core-viewer.ts:59</a></li></ul></aside></section></section></details></div>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/core-viewer.ts#L62">src/vivliostyle/core-viewer.ts:62</a></li></ul></aside></section></section></details></div>
 <div class="col-sidebar">
 <div class="page-menu">
 <div class="tsd-navigation settings">

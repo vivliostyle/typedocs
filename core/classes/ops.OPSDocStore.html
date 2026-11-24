@@ -11,7 +11,7 @@
 <li><a href="../modules/ops.html">ops</a></li>
 <li><a href="" aria-current="page">OPSDocStore</a></li></ul>
 <h1>Class OPSDocStore</h1></div>
-<section class="tsd-panel tsd-hierarchy" data-refl="18157">
+<section class="tsd-panel tsd-hierarchy" data-refl="18391">
 <h4>Hierarchy (<a href="../hierarchy.html#ops.OPSDocStore">View Summary</a>)</h4>
 <ul class="tsd-hierarchy">
 <li class="tsd-hierarchy-item"><a href="net.ResourceStore.html" class="tsd-signature-type tsd-kind-class">ResourceStore</a><span class="tsd-signature-symbol">&lt;</span><a href="xml-doc.XMLDocHolder.html" class="tsd-signature-type tsd-kind-class">XMLDocHolder</a><span class="tsd-signature-symbol">&gt;</span>
@@ -20,7 +20,7 @@
 <ul class="tsd-hierarchy">
 <li class="tsd-hierarchy-item"><a href="epub.EPUBDocStore.html" class="tsd-signature-type tsd-kind-class">EPUBDocStore</a></li></ul></li></ul></li></ul></section><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/ops.ts#L3770">src/vivliostyle/ops.ts:3770</a></li></ul></aside>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/ops.ts#L3893">src/vivliostyle/ops.ts:3893</a></li></ul></aside>
 <section class="tsd-panel-group tsd-index-group">
 <section class="tsd-panel tsd-index-panel">
 <details class="tsd-index-content tsd-accordion" open><summary class="tsd-accordion-summary tsd-index-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
@@ -48,12 +48,14 @@
 <h3 class="tsd-index-heading tsd-anchor-link" id="methods">Methods<a href="#methods" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-index-list"><a href="#delete" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>delete</span></a>
 <a href="#fetch" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>fetch</span></a>
+<a href="#fetchinner" class="tsd-index-link tsd-is-protected"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>fetch<wbr/>Inner</span></a>
 <a href="#get" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get</span></a>
 <a href="#getstylefordoc" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Style<wbr/>For<wbr/>Doc</span></a>
 <a href="#gettriggersfordoc" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Triggers<wbr/>For<wbr/>Doc</span></a>
 <a href="#load" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>load</span></a>
 <a href="#parseopsresource" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>parse<wbr/>OPS<wbr/>Resource</span></a>
 <a href="#processviewportmeta" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>process<wbr/>Viewport<wbr/>Meta</span></a>
+<a href="#setpublicationstylesheets" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>set<wbr/>Publication<wbr/>Style<wbr/>Sheets</span></a>
 </div></section></div></details></section></section>
 <details class="tsd-panel-group tsd-member-group tsd-accordion" open><summary class="tsd-accordion-summary" data-key="section-Constructors"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
 <h2 class="tsd-anchor-link" id="constructors-1">Constructors<a href="#constructors-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2></summary>
@@ -73,7 +75,7 @@
 <h4 class="tsd-returns-title">Returns <a href="" class="tsd-signature-type tsd-kind-class">OPSDocStore</a></h4><aside class="tsd-sources">
 <p>Overrides <a href="net.ResourceStore.html">ResourceStore</a>.<a href="net.ResourceStore.html#constructor">constructor</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/ops.ts#L3779">src/vivliostyle/ops.ts:3779</a></li></ul></aside></div></li></ul></section></section></details>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/ops.ts#L3906">src/vivliostyle/ops.ts:3906</a></li></ul></aside></div></li></ul></section></section></details>
 <details class="tsd-panel-group tsd-member-group tsd-accordion" open><summary class="tsd-accordion-summary" data-key="section-Properties"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
 <h2 class="tsd-anchor-link" id="properties-1">Properties<a href="#properties-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2></summary>
 <section>
@@ -82,60 +84,60 @@
 <div class="tsd-signature"><span class="tsd-kind-property">fetchers</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">key</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <a href="task-util.Fetcher.html" class="tsd-signature-type tsd-kind-class">Fetcher</a><span class="tsd-signature-symbol">&lt;</span><a href="xml-doc.XMLDocHolder.html" class="tsd-signature-type tsd-kind-class">XMLDocHolder</a><span class="tsd-signature-symbol">&gt;</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol"> = {}</span></div><aside class="tsd-sources">
 <p>Inherited from <a href="net.ResourceStore.html">ResourceStore</a>.<a href="net.ResourceStore.html#fetchers">fetchers</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/net.ts#L170">src/vivliostyle/net.ts:170</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/net.ts#L169">src/vivliostyle/net.ts:169</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="fontdeobfuscator"><span>font<wbr/>Deobfuscator</span><a href="#fontdeobfuscator" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">fontDeobfuscator</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">p1</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">p1</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Blob</span><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a href="../interfaces/task.Result.html" class="tsd-signature-type tsd-kind-interface">Result</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">Blob</span><span class="tsd-signature-symbol">&gt;</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/ops.ts#L3780">src/vivliostyle/ops.ts:3780</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/ops.ts#L3907">src/vivliostyle/ops.ts:3907</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="parser"><code class="tsd-tag">Readonly</code><span>parser</span><a href="#parser" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">parser</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">p1</span><span class="tsd-signature-symbol">:</span> <a href="../modules/types.Net.html" class="tsd-signature-type tsd-kind-namespace">Net</a><span class="tsd-signature-symbol">.</span><a href="../types/types.Net.FetchResponse.html" class="tsd-signature-type tsd-kind-type-alias">FetchResponse</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">p2</span><span class="tsd-signature-symbol">:</span> <a href="net.ResourceStore.html" class="tsd-signature-type tsd-kind-class">ResourceStore</a><span class="tsd-signature-symbol">&lt;</span><a href="xml-doc.XMLDocHolder.html" class="tsd-signature-type tsd-kind-class">XMLDocHolder</a><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <a href="../interfaces/task.Result.html" class="tsd-signature-type tsd-kind-interface">Result</a><span class="tsd-signature-symbol">&lt;</span><a href="xml-doc.XMLDocHolder.html" class="tsd-signature-type tsd-kind-class">XMLDocHolder</a><span class="tsd-signature-symbol">&gt;</span></div><aside class="tsd-sources">
 <p>Inherited from <a href="net.ResourceStore.html">ResourceStore</a>.<a href="net.ResourceStore.html#parser">parser</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/net.ts#L173">src/vivliostyle/net.ts:173</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/net.ts#L172">src/vivliostyle/net.ts:172</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="resources"><span>resources</span><a href="#resources" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">resources</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">key</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <a href="xml-doc.XMLDocHolder.html" class="tsd-signature-type tsd-kind-class">XMLDocHolder</a> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol"> = {}</span></div><aside class="tsd-sources">
 <p>Inherited from <a href="net.ResourceStore.html">ResourceStore</a>.<a href="net.ResourceStore.html#resources">resources</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/net.ts#L169">src/vivliostyle/net.ts:169</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/net.ts#L168">src/vivliostyle/net.ts:168</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="stylebydocurl"><span>style<wbr/>By<wbr/>Doc<wbr/>URL</span><a href="#stylebydocurl" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">styleByDocURL</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">key</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <a href="ops.Style.html" class="tsd-signature-type tsd-kind-class">Style</a> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol"> = {}</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/ops.ts#L3773">src/vivliostyle/ops.ts:3773</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/ops.ts#L3896">src/vivliostyle/ops.ts:3896</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="stylebykey"><span>style<wbr/>By<wbr/>Key</span><a href="#stylebykey" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">styleByKey</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">key</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <a href="ops.Style.html" class="tsd-signature-type tsd-kind-class">Style</a> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol"> = {}</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/ops.ts#L3771">src/vivliostyle/ops.ts:3771</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/ops.ts#L3894">src/vivliostyle/ops.ts:3894</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="stylefetcherbykey"><span>style<wbr/>Fetcher<wbr/>By<wbr/>Key</span><a href="#stylefetcherbykey" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">styleFetcherByKey</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">key</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <a href="task-util.Fetcher.html" class="tsd-signature-type tsd-kind-class">Fetcher</a><span class="tsd-signature-symbol">&lt;</span><a href="ops.Style.html" class="tsd-signature-type tsd-kind-class">Style</a><span class="tsd-signature-symbol">&gt;</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol"> = {}</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/ops.ts#L3772">src/vivliostyle/ops.ts:3772</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/ops.ts#L3895">src/vivliostyle/ops.ts:3895</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="triggersbydocurl"><span>triggers<wbr/>By<wbr/>Doc<wbr/>URL</span><a href="#triggersbydocurl" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">triggersByDocURL</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">key</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <a href="../types/vtree.Trigger.html" class="tsd-signature-type tsd-kind-type-alias">Trigger</a><span class="tsd-signature-symbol">[]</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol"> = {}</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/ops.ts#L3774">src/vivliostyle/ops.ts:3774</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/ops.ts#L3897">src/vivliostyle/ops.ts:3897</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-protected">
 <h3 class="tsd-anchor-link" id="triggersingledocumentpreprocessing"><code class="tsd-tag">Protected</code><span>trigger<wbr/>Single<wbr/>Document<wbr/>Preprocessing</span><a href="#triggersingledocumentpreprocessing" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">triggerSingleDocumentPreprocessing</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol"> = false</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/ops.ts#L3777">src/vivliostyle/ops.ts:3777</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/ops.ts#L3904">src/vivliostyle/ops.ts:3904</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="type"><code class="tsd-tag">Readonly</code><span>type</span><a href="#type" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">type</span><span class="tsd-signature-symbol">:</span> <a href="../enums/net.FetchResponseType.html" class="tsd-signature-type tsd-kind-enum">FetchResponseType</a></div><aside class="tsd-sources">
 <p>Inherited from <a href="net.ResourceStore.html">ResourceStore</a>.<a href="net.ResourceStore.html#type">type</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/net.ts#L177">src/vivliostyle/net.ts:177</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/net.ts#L176">src/vivliostyle/net.ts:176</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="validatorset"><span>validator<wbr/>Set</span><a href="#validatorset" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">validatorSet</span><span class="tsd-signature-symbol">:</span> <a href="css-validator.ValidatorSet.html" class="tsd-signature-type tsd-kind-class">ValidatorSet</a><span class="tsd-signature-symbol"> = ...</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/ops.ts#L3775">src/vivliostyle/ops.ts:3775</a></li></ul></aside></section></section></details>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/ops.ts#L3898">src/vivliostyle/ops.ts:3898</a></li></ul></aside></section></section></details>
 <details class="tsd-panel-group tsd-member-group tsd-accordion" open><summary class="tsd-accordion-summary" data-key="section-Methods"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
 <h2 class="tsd-anchor-link" id="methods-1">Methods<a href="#methods-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2></summary>
 <section>
@@ -152,7 +154,7 @@
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="net.ResourceStore.html">ResourceStore</a>.<a href="net.ResourceStore.html#delete">delete</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/net.ts#L276">src/vivliostyle/net.ts:276</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/net.ts#L264">src/vivliostyle/net.ts:264</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="fetch"><span>fetch</span><a href="#fetch" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -169,7 +171,26 @@
 <aside class="tsd-sources">
 <p>Inherited from <a href="net.ResourceStore.html">ResourceStore</a>.<a href="net.ResourceStore.html#fetch">fetch</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/net.ts#L249">src/vivliostyle/net.ts:249</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/net.ts#L237">src/vivliostyle/net.ts:237</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member tsd-is-protected">
+<h3 class="tsd-anchor-link" id="fetchinner"><code class="tsd-tag">Protected</code><span>fetch<wbr/>Inner</span><a href="#fetchinner" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures tsd-is-protected">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="fetchinner-1"><span class="tsd-kind-call-signature">fetchInner</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">url</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">opt_required</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">opt_message</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <a href="../interfaces/task.Result.html" class="tsd-signature-type tsd-kind-interface">Result</a><span class="tsd-signature-symbol">&lt;</span><a href="xml-doc.XMLDocHolder.html" class="tsd-signature-type tsd-kind-class">XMLDocHolder</a><span class="tsd-signature-symbol">&gt;</span><a href="#fetchinner-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-comment tsd-typography"><p>The built-in user-agent.xml is created from the embedded source instead
+of being fetched and processed as a document.</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">url</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">opt_required</span>: <span class="tsd-signature-type">boolean</span></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">opt_message</span>: <span class="tsd-signature-type">string</span></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <a href="../interfaces/task.Result.html" class="tsd-signature-type tsd-kind-interface">Result</a><span class="tsd-signature-symbol">&lt;</span><a href="xml-doc.XMLDocHolder.html" class="tsd-signature-type tsd-kind-class">XMLDocHolder</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<p>Overrides <a href="net.ResourceStore.html">ResourceStore</a>.<a href="net.ResourceStore.html#fetchinner">fetchInner</a></p>
+<ul>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/ops.ts#L3924">src/vivliostyle/ops.ts:3924</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="get"><span>get</span><a href="#get" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -183,7 +204,7 @@
 <h4 class="tsd-returns-title">Returns <a href="../modules/types.XmlDoc.html" class="tsd-signature-type tsd-kind-namespace">XmlDoc</a><span class="tsd-signature-symbol">.</span><a href="../interfaces/types.XmlDoc.XMLDocHolder.html" class="tsd-signature-type tsd-kind-interface">XMLDocHolder</a></h4><aside class="tsd-sources">
 <p>Inherited from <a href="net.ResourceStore.html">ResourceStore</a>.<a href="net.ResourceStore.html#get">get</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/net.ts#L271">src/vivliostyle/net.ts:271</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/net.ts#L259">src/vivliostyle/net.ts:259</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getstylefordoc"><span>get<wbr/>Style<wbr/>For<wbr/>Doc</span><a href="#getstylefordoc" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -196,7 +217,7 @@
 <li><span><span class="tsd-kind-parameter">xmldoc</span>: <a href="xml-doc.XMLDocHolder.html" class="tsd-signature-type tsd-kind-class">XMLDocHolder</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a href="ops.Style.html" class="tsd-signature-type tsd-kind-class">Style</a></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/ops.ts#L3789">src/vivliostyle/ops.ts:3789</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/ops.ts#L3916">src/vivliostyle/ops.ts:3916</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="gettriggersfordoc"><span>get<wbr/>Triggers<wbr/>For<wbr/>Doc</span><a href="#gettriggersfordoc" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -209,7 +230,7 @@
 <li><span><span class="tsd-kind-parameter">xmldoc</span>: <a href="xml-doc.XMLDocHolder.html" class="tsd-signature-type tsd-kind-class">XMLDocHolder</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a href="../types/vtree.Trigger.html" class="tsd-signature-type tsd-kind-type-alias">Trigger</a><span class="tsd-signature-symbol">[]</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/ops.ts#L3793">src/vivliostyle/ops.ts:3793</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/ops.ts#L3959">src/vivliostyle/ops.ts:3959</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="load"><span>load</span><a href="#load" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -226,7 +247,7 @@
 <aside class="tsd-sources">
 <p>Inherited from <a href="net.ResourceStore.html">ResourceStore</a>.<a href="net.ResourceStore.html#load">load</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/net.ts#L183">src/vivliostyle/net.ts:183</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/net.ts#L182">src/vivliostyle/net.ts:182</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="parseopsresource"><span>parse<wbr/>OPS<wbr/>Resource</span><a href="#parseopsresource" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -239,7 +260,7 @@
 <li><span><span class="tsd-kind-parameter">response</span>: <a href="../modules/types.Net.html" class="tsd-signature-type tsd-kind-namespace">Net</a><span class="tsd-signature-symbol">.</span><a href="../types/types.Net.FetchResponse.html" class="tsd-signature-type tsd-kind-type-alias">FetchResponse</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a href="../interfaces/task.Result.html" class="tsd-signature-type tsd-kind-interface">Result</a><span class="tsd-signature-symbol">&lt;</span><a href="xml-doc.XMLDocHolder.html" class="tsd-signature-type tsd-kind-class">XMLDocHolder</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/ops.ts#L3830">src/vivliostyle/ops.ts:3830</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/ops.ts#L4049">src/vivliostyle/ops.ts:4049</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="processviewportmeta"><span>process<wbr/>Viewport<wbr/>Meta</span><a href="#processviewportmeta" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -252,7 +273,27 @@
 <li><span><span class="tsd-kind-parameter">meta</span>: <span class="tsd-signature-type">Element</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/ops.ts#L4031">src/vivliostyle/ops.ts:4031</a></li></ul></aside></div></li></ul></section></section></details></div>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/ops.ts#L4314">src/vivliostyle/ops.ts:4314</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="setpublicationstylesheets"><span>set<wbr/>Publication<wbr/>Style<wbr/>Sheets</span><a href="#setpublicationstylesheets" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="setpublicationstylesheets-1"><span class="tsd-kind-call-signature">setPublicationStyleSheets</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">styleSheets</span><span class="tsd-signature-symbol">:</span> <a href="../types/ops.StyleSheetParam.html" class="tsd-signature-type tsd-kind-type-alias">StyleSheetParam</a><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">docURLs</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <a href="../interfaces/task.Result.html" class="tsd-signature-type tsd-kind-interface">Result</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">&gt;</span><a href="#setpublicationstylesheets-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-comment tsd-typography"><p>Set the stylesheets that apply to the documents of a publication, such as
+the resources with <code>&quot;rel&quot;: &quot;stylesheet&quot;</code> in a publication manifest.
+They are applied to the documents at <code>docURLs</code> as if <code>&lt;link rel=&quot;stylesheet&quot;&gt;</code> elements were appended after the author style sheets
+of each document, so that they can customize the documents. The styles
+of the documents already loaded are recomputed.</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">styleSheets</span>: <a href="../types/ops.StyleSheetParam.html" class="tsd-signature-type tsd-kind-type-alias">StyleSheetParam</a><span class="tsd-signature-symbol">[]</span></span></li>
+<li><span><span class="tsd-kind-parameter">docURLs</span>: <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <a href="../interfaces/task.Result.html" class="tsd-signature-type tsd-kind-interface">Result</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/ops.ts#L4004">src/vivliostyle/ops.ts:4004</a></li></ul></aside></div></li></ul></section></section></details></div>
 <div class="col-sidebar">
 <div class="page-menu">
 <div class="tsd-navigation settings">
@@ -273,7 +314,7 @@
 <details open class="tsd-accordion tsd-page-navigation-section"><summary class="tsd-accordion-summary" data-key="section-Properties"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>Properties</summary>
 <div><a href="#fetchers" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>fetchers</span></a><a href="#fontdeobfuscator"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>font<wbr/>Deobfuscator</span></a><a href="#parser" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>parser</span></a><a href="#resources" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>resources</span></a><a href="#stylebydocurl"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>style<wbr/>By<wbr/>Doc<wbr/>URL</span></a><a href="#stylebykey"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>style<wbr/>By<wbr/>Key</span></a><a href="#stylefetcherbykey"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>style<wbr/>Fetcher<wbr/>By<wbr/>Key</span></a><a href="#triggersbydocurl"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>triggers<wbr/>By<wbr/>Doc<wbr/>URL</span></a><a href="#triggersingledocumentpreprocessing" class="tsd-is-protected"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>trigger<wbr/>Single<wbr/>Document<wbr/>Preprocessing</span></a><a href="#type" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>type</span></a><a href="#validatorset"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>validator<wbr/>Set</span></a></div></details>
 <details open class="tsd-accordion tsd-page-navigation-section"><summary class="tsd-accordion-summary" data-key="section-Methods"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>Methods</summary>
-<div><a href="#delete" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>delete</span></a><a href="#fetch" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>fetch</span></a><a href="#get" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get</span></a><a href="#getstylefordoc"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Style<wbr/>For<wbr/>Doc</span></a><a href="#gettriggersfordoc"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Triggers<wbr/>For<wbr/>Doc</span></a><a href="#load" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>load</span></a><a href="#parseopsresource"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>parse<wbr/>OPS<wbr/>Resource</span></a><a href="#processviewportmeta"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>process<wbr/>Viewport<wbr/>Meta</span></a></div></details></div></details></div>
+<div><a href="#delete" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>delete</span></a><a href="#fetch" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>fetch</span></a><a href="#fetchinner" class="tsd-is-protected"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>fetch<wbr/>Inner</span></a><a href="#get" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get</span></a><a href="#getstylefordoc"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Style<wbr/>For<wbr/>Doc</span></a><a href="#gettriggersfordoc"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Triggers<wbr/>For<wbr/>Doc</span></a><a href="#load" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>load</span></a><a href="#parseopsresource"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>parse<wbr/>OPS<wbr/>Resource</span></a><a href="#processviewportmeta"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>process<wbr/>Viewport<wbr/>Meta</span></a><a href="#setpublicationstylesheets"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>set<wbr/>Publication<wbr/>Style<wbr/>Sheets</span></a></div></details></div></details></div>
 <div class="site-menu">
 <nav class="tsd-navigation"><a href="../modules.html">@vivliostyle/core</a>
 <ul class="tsd-small-nested-navigation" id="tsd-nav-container">

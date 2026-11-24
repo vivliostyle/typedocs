@@ -11,14 +11,14 @@
 <li><a href="../modules/css-cascade.html">css-cascade</a></li>
 <li><a href="" aria-current="page">CheckNSTagAction</a></li></ul>
 <h1>Class CheckNSTagAction</h1></div>
-<section class="tsd-panel tsd-hierarchy" data-refl="2938">
+<section class="tsd-panel tsd-hierarchy" data-refl="3003">
 <h4>Hierarchy (<a href="../hierarchy.html#css-cascade.CheckNSTagAction">View Summary</a>)</h4>
 <ul class="tsd-hierarchy">
-<li class="tsd-hierarchy-item"><a href="css-cascade.ChainedAction.html" class="tsd-signature-type tsd-kind-class">ChainedAction</a>
+<li class="tsd-hierarchy-item"><a href="css-cascade.CheckLocalNameAction.html" class="tsd-signature-type tsd-kind-class">CheckLocalNameAction</a>
 <ul class="tsd-hierarchy">
 <li class="tsd-hierarchy-item"><span class="tsd-hierarchy-target">CheckNSTagAction</span></li></ul></li></ul></section><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/css-cascade.ts#L2798">src/vivliostyle/css-cascade.ts:2798</a></li></ul></aside>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/css-cascade.ts#L2836">src/vivliostyle/css-cascade.ts:2836</a></li></ul></aside>
 <section class="tsd-panel-group tsd-index-group">
 <section class="tsd-panel tsd-index-panel">
 <details class="tsd-index-content tsd-accordion" open><summary class="tsd-accordion-summary tsd-index-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
@@ -30,12 +30,13 @@
 </div></section>
 <section class="tsd-index-section">
 <h3 class="tsd-index-heading tsd-anchor-link" id="properties">Properties<a href="#properties" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-index-list"><a href="#localname" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>local<wbr/>Name</span></a>
+<div class="tsd-index-list"><a href="#htmllocalname" class="tsd-index-link tsd-is-protected tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>html<wbr/>Local<wbr/>Name</span></a>
+<a href="#localname" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>local<wbr/>Name</span></a>
 <a href="#ns" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>ns</span></a>
 </div></section>
 <section class="tsd-index-section">
 <h3 class="tsd-index-heading tsd-anchor-link" id="methods">Methods<a href="#methods" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-index-list"><a href="#getpriority" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Priority</span></a>
+<div class="tsd-index-list"><a href="#getpriority" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Priority</span></a>
 <a href="#matches" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>matches</span></a>
 <a href="#primaryslot" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>primary<wbr/>Slot</span></a>
 <a href="#wire" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>wire</span></a>
@@ -55,49 +56,56 @@
 <li><span><span class="tsd-kind-parameter">ns</span>: <span class="tsd-signature-type">string</span></span></li>
 <li><span><span class="tsd-kind-parameter">localName</span>: <span class="tsd-signature-type">string</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a href="" class="tsd-signature-type tsd-kind-class">CheckNSTagAction</a></h4><aside class="tsd-sources">
-<p>Overrides <a href="css-cascade.ChainedAction.html">ChainedAction</a>.<a href="css-cascade.ChainedAction.html#constructor">constructor</a></p>
+<p>Overrides <a href="css-cascade.CheckLocalNameAction.html">CheckLocalNameAction</a>.<a href="css-cascade.CheckLocalNameAction.html#constructor">constructor</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/css-cascade.ts#L2799">src/vivliostyle/css-cascade.ts:2799</a></li></ul></aside></div></li></ul></section></section></details>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/css-cascade.ts#L2837">src/vivliostyle/css-cascade.ts:2837</a></li></ul></aside></div></li></ul></section></section></details>
 <details class="tsd-panel-group tsd-member-group tsd-accordion" open><summary class="tsd-accordion-summary" data-key="section-Properties"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
 <h2 class="tsd-anchor-link" id="properties-1">Properties<a href="#properties-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2></summary>
 <section>
-<section class="tsd-panel tsd-member">
+<section class="tsd-panel tsd-member tsd-is-protected tsd-is-inherited">
+<h3 class="tsd-anchor-link" id="htmllocalname"><code class="tsd-tag">Protected</code> <code class="tsd-tag">Readonly</code><span>html<wbr/>Local<wbr/>Name</span><a href="#htmllocalname" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<div class="tsd-signature"><span class="tsd-kind-property">htmlLocalName</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<p>Inherited from <a href="css-cascade.CheckLocalNameAction.html">CheckLocalNameAction</a>.<a href="css-cascade.CheckLocalNameAction.html#htmllocalname">htmlLocalName</a></p>
+<ul>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/css-cascade.ts#L2803">src/vivliostyle/css-cascade.ts:2803</a></li></ul></aside></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="localname"><code class="tsd-tag">Readonly</code><span>local<wbr/>Name</span><a href="#localname" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">localName</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
+<p>Inherited from <a href="css-cascade.CheckLocalNameAction.html">CheckLocalNameAction</a>.<a href="css-cascade.CheckLocalNameAction.html#localname">localName</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/css-cascade.ts#L2801">src/vivliostyle/css-cascade.ts:2801</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/css-cascade.ts#L2805">src/vivliostyle/css-cascade.ts:2805</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="ns"><code class="tsd-tag">Readonly</code><span>ns</span><a href="#ns" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">ns</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/css-cascade.ts#L2800">src/vivliostyle/css-cascade.ts:2800</a></li></ul></aside></section></section></details>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/css-cascade.ts#L2838">src/vivliostyle/css-cascade.ts:2838</a></li></ul></aside></section></section></details>
 <details class="tsd-panel-group tsd-member-group tsd-accordion" open><summary class="tsd-accordion-summary" data-key="section-Methods"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
 <h2 class="tsd-anchor-link" id="methods-1">Methods<a href="#methods-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2></summary>
 <section>
-<section class="tsd-panel tsd-member">
+<section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="getpriority"><span>get<wbr/>Priority</span><a href="#getpriority" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<ul class="tsd-signatures">
-<li class="">
+<ul class="tsd-signatures tsd-is-inherited">
+<li class="tsd-is-inherited">
 <div class="tsd-signature tsd-anchor-link" id="getpriority-1"><span class="tsd-kind-call-signature">getPriority</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><a href="#getpriority-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">number</span></h4><aside class="tsd-sources">
-<p>Overrides <a href="css-cascade.ChainedAction.html">ChainedAction</a>.<a href="css-cascade.ChainedAction.html#getpriority">getPriority</a></p>
+<p>Inherited from <a href="css-cascade.CheckLocalNameAction.html">CheckLocalNameAction</a>.<a href="css-cascade.CheckLocalNameAction.html#getpriority">getPriority</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/css-cascade.ts#L2813">src/vivliostyle/css-cascade.ts:2813</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/css-cascade.ts#L2821">src/vivliostyle/css-cascade.ts:2821</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="matches"><span>matches</span><a href="#matches" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
 <li class="">
-<div class="tsd-signature tsd-anchor-link" id="matches-1"><span class="tsd-kind-call-signature">matches</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">cascadeInstance</span><span class="tsd-signature-symbol">:</span> <a href="css-cascade.StyledCascadeInstance.html" class="tsd-signature-type tsd-kind-class">StyledCascadeInstance</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><a href="#matches-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-signature tsd-anchor-link" id="matches-1"><span class="tsd-kind-call-signature">matches</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">cascadeInstance</span><span class="tsd-signature-symbol">:</span> <a href="css-cascade.ElementCascadeInstance.html" class="tsd-signature-type tsd-kind-class">ElementCascadeInstance</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><a href="#matches-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
 <div class="tsd-description">
 <div class="tsd-parameters">
 <h4 class="tsd-parameters-title">Parameters</h4>
 <ul class="tsd-parameter-list">
-<li><span><span class="tsd-kind-parameter">cascadeInstance</span>: <a href="css-cascade.StyledCascadeInstance.html" class="tsd-signature-type tsd-kind-class">StyledCascadeInstance</a></span></li></ul></div>
+<li><span><span class="tsd-kind-parameter">cascadeInstance</span>: <a href="css-cascade.ElementCascadeInstance.html" class="tsd-signature-type tsd-kind-class">ElementCascadeInstance</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
-<p>Overrides <a href="css-cascade.ChainedAction.html">ChainedAction</a>.<a href="css-cascade.ChainedAction.html#matches">matches</a></p>
+<p>Overrides <a href="css-cascade.CheckLocalNameAction.html">CheckLocalNameAction</a>.<a href="css-cascade.CheckLocalNameAction.html#matches">matches</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/css-cascade.ts#L2806">src/vivliostyle/css-cascade.ts:2806</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/css-cascade.ts#L2844">src/vivliostyle/css-cascade.ts:2844</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="primaryslot"><span>primary<wbr/>Slot</span><a href="#primaryslot" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -109,9 +117,9 @@
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">cascade</span>: <a href="css-cascade.Cascade.html" class="tsd-signature-type tsd-kind-class">Cascade</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a href="../types/css-cascade.PrimarySlot.html" class="tsd-signature-type tsd-kind-type-alias">PrimarySlot</a></h4><aside class="tsd-sources">
-<p>Overrides <a href="css-cascade.ChainedAction.html">ChainedAction</a>.<a href="css-cascade.ChainedAction.html#primaryslot">primarySlot</a></p>
+<p>Overrides <a href="css-cascade.CheckLocalNameAction.html">CheckLocalNameAction</a>.<a href="css-cascade.CheckLocalNameAction.html#primaryslot">primarySlot</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/css-cascade.ts#L2818">src/vivliostyle/css-cascade.ts:2818</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/css-cascade.ts#L2851">src/vivliostyle/css-cascade.ts:2851</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="wire"><span>wire</span><a href="#wire" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -123,9 +131,9 @@
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">chained</span>: <a href="css-cascade.CascadeAction.html" class="tsd-signature-type tsd-kind-class">CascadeAction</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a href="css-cascade.WiredAction.html" class="tsd-signature-type tsd-kind-class">WiredAction</a></h4><aside class="tsd-sources">
-<p>Inherited from <a href="css-cascade.ChainedAction.html">ChainedAction</a>.<a href="css-cascade.ChainedAction.html#wire">wire</a></p>
+<p>Inherited from <a href="css-cascade.CheckLocalNameAction.html">CheckLocalNameAction</a>.<a href="css-cascade.CheckLocalNameAction.html#wire">wire</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/css-cascade.ts#L2688">src/vivliostyle/css-cascade.ts:2688</a></li></ul></aside></div></li></ul></section></section></details></div>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/css-cascade.ts#L2704">src/vivliostyle/css-cascade.ts:2704</a></li></ul></aside></div></li></ul></section></section></details></div>
 <div class="col-sidebar">
 <div class="page-menu">
 <div class="tsd-navigation settings">
@@ -144,9 +152,9 @@
 <details open class="tsd-accordion tsd-page-navigation-section"><summary class="tsd-accordion-summary" data-key="section-Constructors"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>Constructors</summary>
 <div><a href="#constructor"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Constructor"><use href="../assets/icons.svg#icon-512"></use></svg><span>constructor</span></a></div></details>
 <details open class="tsd-accordion tsd-page-navigation-section"><summary class="tsd-accordion-summary" data-key="section-Properties"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>Properties</summary>
-<div><a href="#localname"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>local<wbr/>Name</span></a><a href="#ns"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>ns</span></a></div></details>
+<div><a href="#htmllocalname" class="tsd-is-protected tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>html<wbr/>Local<wbr/>Name</span></a><a href="#localname" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>local<wbr/>Name</span></a><a href="#ns"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>ns</span></a></div></details>
 <details open class="tsd-accordion tsd-page-navigation-section"><summary class="tsd-accordion-summary" data-key="section-Methods"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>Methods</summary>
-<div><a href="#getpriority"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Priority</span></a><a href="#matches"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>matches</span></a><a href="#primaryslot"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>primary<wbr/>Slot</span></a><a href="#wire" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>wire</span></a></div></details></div></details></div>
+<div><a href="#getpriority" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Priority</span></a><a href="#matches"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>matches</span></a><a href="#primaryslot"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>primary<wbr/>Slot</span></a><a href="#wire" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>wire</span></a></div></details></div></details></div>
 <div class="site-menu">
 <nav class="tsd-navigation"><a href="../modules.html">@vivliostyle/core</a>
 <ul class="tsd-small-nested-navigation" id="tsd-nav-container">

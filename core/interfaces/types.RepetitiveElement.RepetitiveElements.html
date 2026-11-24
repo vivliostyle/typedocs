@@ -13,7 +13,7 @@
 <li><a href="" aria-current="page">RepetitiveElements</a></li></ul>
 <h1>Interface RepetitiveElements</h1></div>
 <div class="tsd-signature"><span class="tsd-signature-keyword">interface</span> <span class="tsd-kind-interface">RepetitiveElements</span> <span class="tsd-signature-symbol">{</span><br/>    <a class="tsd-kind-property" href="#allowinsertrepeatitiveelements">allowInsertRepeatitiveElements</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#doneinitiallayout">doneInitialLayout</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#enableskippingfooter">enableSkippingFooter</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#enableskippingheader">enableSkippingHeader</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#firstcontentsourcenode">firstContentSourceNode</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Element</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#isskipfooter">isSkipFooter</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#isskipheader">isSkipHeader</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#lastcontentsourcenode">lastContentSourceNode</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Element</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#ownersourcenode">ownerSourceNode</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Element</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#appendelementtofragment-1">appendElementToFragment</a><span class="tsd-signature-symbol">(</span><br/>        <span class="tsd-kind-parameter">nodePosition</span><span class="tsd-signature-symbol">:</span> <a href="../modules/types.Vtree.html" class="tsd-signature-type tsd-kind-namespace">Vtree</a><span class="tsd-signature-symbol">.</span><a href="../types/types.Vtree.NodePosition.html" class="tsd-signature-type tsd-kind-type-alias">NodePosition</a><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-kind-parameter">rootNodeContext</span><span class="tsd-signature-symbol">:</span> <a href="../modules/types.Vtree.html" class="tsd-signature-type tsd-kind-namespace">Vtree</a><span class="tsd-signature-symbol">.</span><a href="types.Vtree.ElementNodeContext.html" class="tsd-signature-type tsd-kind-interface">ElementNodeContext</a><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-kind-parameter">firstChild</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Node</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-kind-parameter">column</span><span class="tsd-signature-symbol">:</span> <a href="../modules/types.Layout.html" class="tsd-signature-type tsd-kind-namespace">Layout</a><span class="tsd-signature-symbol">.</span><a href="types.Layout.Column.html" class="tsd-signature-type tsd-kind-interface">Column</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <a href="task.Result.html" class="tsd-signature-type tsd-kind-interface">Result</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#appendfootertofragment-1">appendFooterToFragment</a><span class="tsd-signature-symbol">(</span><br/>        <span class="tsd-kind-parameter">rootNodeContext</span><span class="tsd-signature-symbol">:</span> <a href="../modules/types.Vtree.html" class="tsd-signature-type tsd-kind-namespace">Vtree</a><span class="tsd-signature-symbol">.</span><a href="types.Vtree.ElementNodeContext.html" class="tsd-signature-type tsd-kind-interface">ElementNodeContext</a><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-kind-parameter">firstChild</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Node</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-kind-parameter">column</span><span class="tsd-signature-symbol">:</span> <a href="../modules/types.Layout.html" class="tsd-signature-type tsd-kind-namespace">Layout</a><span class="tsd-signature-symbol">.</span><a href="types.Layout.Column.html" class="tsd-signature-type tsd-kind-interface">Column</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <a href="task.Result.html" class="tsd-signature-type tsd-kind-interface">Result</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#appendheadertofragment-1">appendHeaderToFragment</a><span class="tsd-signature-symbol">(</span><br/>        <span class="tsd-kind-parameter">rootNodeContext</span><span class="tsd-signature-symbol">:</span> <a href="../modules/types.Vtree.html" class="tsd-signature-type tsd-kind-namespace">Vtree</a><span class="tsd-signature-symbol">.</span><a href="types.Vtree.ElementNodeContext.html" class="tsd-signature-type tsd-kind-interface">ElementNodeContext</a><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-kind-parameter">firstChild</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Node</span><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-kind-parameter">column</span><span class="tsd-signature-symbol">:</span> <a href="../modules/types.Layout.html" class="tsd-signature-type tsd-kind-namespace">Layout</a><span class="tsd-signature-symbol">.</span><a href="types.Layout.Column.html" class="tsd-signature-type tsd-kind-interface">Column</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <a href="task.Result.html" class="tsd-signature-type tsd-kind-interface">Result</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#calculateminimumoffset-1">calculateMinimumOffset</a><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">nodeContext</span><span class="tsd-signature-symbol">:</span> <a href="../modules/types.Vtree.html" class="tsd-signature-type tsd-kind-namespace">Vtree</a><span class="tsd-signature-symbol">.</span><a href="types.Vtree.NodeContext.html" class="tsd-signature-type tsd-kind-interface">NodeContext</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#calculateoffset-1">calculateOffset</a><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">nodeContext</span><span class="tsd-signature-symbol">:</span> <a href="../modules/types.Vtree.html" class="tsd-signature-type tsd-kind-namespace">Vtree</a><span class="tsd-signature-symbol">.</span><a href="types.Vtree.NodeContext.html" class="tsd-signature-type tsd-kind-interface">NodeContext</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#isafterlastcontent-1">isAfterLastContent</a><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">nodeContext</span><span class="tsd-signature-symbol">:</span> <a href="../modules/types.Vtree.html" class="tsd-signature-type tsd-kind-namespace">Vtree</a><span class="tsd-signature-symbol">.</span><a href="types.Vtree.NodeContext.html" class="tsd-signature-type tsd-kind-interface">NodeContext</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#isenabletoupdatestate-1">isEnableToUpdateState</a><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#isfirstcontentnode-1">isFirstContentNode</a><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">nodeContext</span><span class="tsd-signature-symbol">:</span> <a href="../modules/types.Vtree.html" class="tsd-signature-type tsd-kind-namespace">Vtree</a><span class="tsd-signature-symbol">.</span><a href="types.Vtree.NodeContext.html" class="tsd-signature-type tsd-kind-interface">NodeContext</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#isfooterregistered-1">isFooterRegistered</a><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#isfootersourcenode-1">isFooterSourceNode</a><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">node</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Node</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#isheaderregistered-1">isHeaderRegistered</a><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#isheadersourcenode-1">isHeaderSourceNode</a><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">node</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Node</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#movechildren-1">moveChildren</a><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">from</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Element</span><span class="tsd-signature-symbol">,</span> <span class="tsd-kind-parameter">to</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Element</span><span class="tsd-signature-symbol">,</span> <span class="tsd-kind-parameter">firstChild</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Node</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#preparelayoutfragment-1">prepareLayoutFragment</a><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#preventskippingfooter-1">preventSkippingFooter</a><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#preventskippingheader-1">preventSkippingHeader</a><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#setfooternodecontext-1">setFooterNodeContext</a><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">nodeContext</span><span class="tsd-signature-symbol">:</span> <a href="../modules/types.Vtree.html" class="tsd-signature-type tsd-kind-namespace">Vtree</a><span class="tsd-signature-symbol">.</span><a href="types.Vtree.NodeContext.html" class="tsd-signature-type tsd-kind-interface">NodeContext</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#setheadernodecontext-1">setHeaderNodeContext</a><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">nodeContext</span><span class="tsd-signature-symbol">:</span> <a href="../modules/types.Vtree.html" class="tsd-signature-type tsd-kind-namespace">Vtree</a><span class="tsd-signature-symbol">.</span><a href="types.Vtree.NodeContext.html" class="tsd-signature-type tsd-kind-interface">NodeContext</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#updateheight-1">updateHeight</a><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">column</span><span class="tsd-signature-symbol">:</span> <a href="../modules/types.Layout.html" class="tsd-signature-type tsd-kind-namespace">Layout</a><span class="tsd-signature-symbol">.</span><a href="types.Layout.Column.html" class="tsd-signature-type tsd-kind-interface">Column</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#updatestate-1">updateState</a><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">;</span><br/><span class="tsd-signature-symbol">}</span></div>
-<section class="tsd-panel tsd-hierarchy" data-refl="25138">
+<section class="tsd-panel tsd-hierarchy" data-refl="25425">
 <h4>Hierarchy (<a href="../hierarchy.html#types.RepetitiveElement.RepetitiveElements">View Summary</a>)</h4>
 <ul class="tsd-hierarchy">
 <li class="tsd-hierarchy-item"><a href="types.RepetitiveElement.ElementsOffset.html" class="tsd-signature-type tsd-kind-interface">ElementsOffset</a>
@@ -24,7 +24,7 @@
 <ul class="tsd-hierarchy">
 <li><a href="../classes/repetitive-element.RepetitiveElements.html" class="tsd-signature-type tsd-kind-class">RepetitiveElements</a></li></ul></section><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L944">src/vivliostyle/types.ts:944</a></li></ul></aside>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L951">src/vivliostyle/types.ts:951</a></li></ul></aside>
 <section class="tsd-panel-group tsd-index-group">
 <section class="tsd-panel tsd-index-panel">
 <details class="tsd-index-content tsd-accordion" open><summary class="tsd-accordion-summary tsd-index-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
@@ -72,47 +72,47 @@
 <h3 class="tsd-anchor-link" id="allowinsertrepeatitiveelements"><span>allow<wbr/>Insert<wbr/>Repeatitive<wbr/>Elements</span><a href="#allowinsertrepeatitiveelements" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">allowInsertRepeatitiveElements</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L952">src/vivliostyle/types.ts:952</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L959">src/vivliostyle/types.ts:959</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="doneinitiallayout"><span>done<wbr/>Initial<wbr/>Layout</span><a href="#doneinitiallayout" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">doneInitialLayout</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L949">src/vivliostyle/types.ts:949</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L956">src/vivliostyle/types.ts:956</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="enableskippingfooter"><span>enable<wbr/>Skipping<wbr/>Footer</span><a href="#enableskippingfooter" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">enableSkippingFooter</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L947">src/vivliostyle/types.ts:947</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L954">src/vivliostyle/types.ts:954</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="enableskippingheader"><span>enable<wbr/>Skipping<wbr/>Header</span><a href="#enableskippingheader" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">enableSkippingHeader</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L948">src/vivliostyle/types.ts:948</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L955">src/vivliostyle/types.ts:955</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="firstcontentsourcenode"><span>first<wbr/>Content<wbr/>Source<wbr/>Node</span><a href="#firstcontentsourcenode" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">firstContentSourceNode</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Element</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L950">src/vivliostyle/types.ts:950</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L957">src/vivliostyle/types.ts:957</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="isskipfooter"><span>is<wbr/>Skip<wbr/>Footer</span><a href="#isskipfooter" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">isSkipFooter</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L946">src/vivliostyle/types.ts:946</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L953">src/vivliostyle/types.ts:953</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="isskipheader"><span>is<wbr/>Skip<wbr/>Header</span><a href="#isskipheader" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">isSkipHeader</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L945">src/vivliostyle/types.ts:945</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L952">src/vivliostyle/types.ts:952</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="lastcontentsourcenode"><span>last<wbr/>Content<wbr/>Source<wbr/>Node</span><a href="#lastcontentsourcenode" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">lastContentSourceNode</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Element</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L951">src/vivliostyle/types.ts:951</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L958">src/vivliostyle/types.ts:958</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="ownersourcenode"><span>owner<wbr/>Source<wbr/>Node</span><a href="#ownersourcenode" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">ownerSourceNode</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Element</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L953">src/vivliostyle/types.ts:953</a></li></ul></aside></section></section></details>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L960">src/vivliostyle/types.ts:960</a></li></ul></aside></section></section></details>
 <details class="tsd-panel-group tsd-member-group tsd-accordion" open><summary class="tsd-accordion-summary" data-key="section-Methods"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
 <h2 class="tsd-anchor-link" id="methods-1">Methods<a href="#methods-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2></summary>
 <section>
@@ -131,7 +131,7 @@
 <li><span><span class="tsd-kind-parameter">column</span>: <a href="../modules/types.Layout.html" class="tsd-signature-type tsd-kind-namespace">Layout</a><span class="tsd-signature-symbol">.</span><a href="types.Layout.Column.html" class="tsd-signature-type tsd-kind-interface">Column</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a href="task.Result.html" class="tsd-signature-type tsd-kind-interface">Result</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L969">src/vivliostyle/types.ts:969</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L976">src/vivliostyle/types.ts:976</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="appendfootertofragment"><span>append<wbr/>Footer<wbr/>To<wbr/>Fragment</span><a href="#appendfootertofragment" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -146,7 +146,7 @@
 <li><span><span class="tsd-kind-parameter">column</span>: <a href="../modules/types.Layout.html" class="tsd-signature-type tsd-kind-namespace">Layout</a><span class="tsd-signature-symbol">.</span><a href="types.Layout.Column.html" class="tsd-signature-type tsd-kind-interface">Column</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a href="task.Result.html" class="tsd-signature-type tsd-kind-interface">Result</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L964">src/vivliostyle/types.ts:964</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L971">src/vivliostyle/types.ts:971</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="appendheadertofragment"><span>append<wbr/>Header<wbr/>To<wbr/>Fragment</span><a href="#appendheadertofragment" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -161,7 +161,7 @@
 <li><span><span class="tsd-kind-parameter">column</span>: <a href="../modules/types.Layout.html" class="tsd-signature-type tsd-kind-namespace">Layout</a><span class="tsd-signature-symbol">.</span><a href="types.Layout.Column.html" class="tsd-signature-type tsd-kind-interface">Column</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a href="task.Result.html" class="tsd-signature-type tsd-kind-interface">Result</a><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L959">src/vivliostyle/types.ts:959</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L966">src/vivliostyle/types.ts:966</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="calculateminimumoffset"><span>calculate<wbr/>Minimum<wbr/>Offset</span><a href="#calculateminimumoffset" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -175,7 +175,7 @@
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">number</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="types.RepetitiveElement.ElementsOffset.html">ElementsOffset</a>.<a href="types.RepetitiveElement.ElementsOffset.html#calculateminimumoffset">calculateMinimumOffset</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L941">src/vivliostyle/types.ts:941</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L948">src/vivliostyle/types.ts:948</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="calculateoffset"><span>calculate<wbr/>Offset</span><a href="#calculateoffset" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -189,7 +189,7 @@
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">number</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="types.RepetitiveElement.ElementsOffset.html">ElementsOffset</a>.<a href="types.RepetitiveElement.ElementsOffset.html#calculateoffset">calculateOffset</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L940">src/vivliostyle/types.ts:940</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L947">src/vivliostyle/types.ts:947</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="isafterlastcontent"><span>is<wbr/>After<wbr/>Last<wbr/>Content</span><a href="#isafterlastcontent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -202,7 +202,7 @@
 <li><span><span class="tsd-kind-parameter">nodeContext</span>: <a href="../modules/types.Vtree.html" class="tsd-signature-type tsd-kind-namespace">Vtree</a><span class="tsd-signature-symbol">.</span><a href="types.Vtree.NodeContext.html" class="tsd-signature-type tsd-kind-interface">NodeContext</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L976">src/vivliostyle/types.ts:976</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L983">src/vivliostyle/types.ts:983</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="isenabletoupdatestate"><span>is<wbr/>Enable<wbr/>To<wbr/>Update<wbr/>State</span><a href="#isenabletoupdatestate" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -211,7 +211,7 @@
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L978">src/vivliostyle/types.ts:978</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L985">src/vivliostyle/types.ts:985</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="isfirstcontentnode"><span>is<wbr/>First<wbr/>Content<wbr/>Node</span><a href="#isfirstcontentnode" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -224,7 +224,7 @@
 <li><span><span class="tsd-kind-parameter">nodeContext</span>: <a href="../modules/types.Vtree.html" class="tsd-signature-type tsd-kind-namespace">Vtree</a><span class="tsd-signature-symbol">.</span><a href="types.Vtree.NodeContext.html" class="tsd-signature-type tsd-kind-interface">NodeContext</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L977">src/vivliostyle/types.ts:977</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L984">src/vivliostyle/types.ts:984</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="isfooterregistered"><span>is<wbr/>Footer<wbr/>Registered</span><a href="#isfooterregistered" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -233,7 +233,7 @@
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L983">src/vivliostyle/types.ts:983</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L990">src/vivliostyle/types.ts:990</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="isfootersourcenode"><span>is<wbr/>Footer<wbr/>Source<wbr/>Node</span><a href="#isfootersourcenode" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -246,7 +246,7 @@
 <li><span><span class="tsd-kind-parameter">node</span>: <span class="tsd-signature-type">Node</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L985">src/vivliostyle/types.ts:985</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L992">src/vivliostyle/types.ts:992</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="isheaderregistered"><span>is<wbr/>Header<wbr/>Registered</span><a href="#isheaderregistered" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -255,7 +255,7 @@
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L982">src/vivliostyle/types.ts:982</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L989">src/vivliostyle/types.ts:989</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="isheadersourcenode"><span>is<wbr/>Header<wbr/>Source<wbr/>Node</span><a href="#isheadersourcenode" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -268,7 +268,7 @@
 <li><span><span class="tsd-kind-parameter">node</span>: <span class="tsd-signature-type">Node</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L984">src/vivliostyle/types.ts:984</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L991">src/vivliostyle/types.ts:991</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="movechildren"><span>move<wbr/>Children</span><a href="#movechildren" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -283,7 +283,7 @@
 <li><span><span class="tsd-kind-parameter">firstChild</span>: <span class="tsd-signature-type">Node</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L975">src/vivliostyle/types.ts:975</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L982">src/vivliostyle/types.ts:982</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="preparelayoutfragment"><span>prepare<wbr/>Layout<wbr/>Fragment</span><a href="#preparelayoutfragment" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -292,7 +292,7 @@
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L958">src/vivliostyle/types.ts:958</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L965">src/vivliostyle/types.ts:965</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="preventskippingfooter"><span>prevent<wbr/>Skipping<wbr/>Footer</span><a href="#preventskippingfooter" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -301,7 +301,7 @@
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L981">src/vivliostyle/types.ts:981</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L988">src/vivliostyle/types.ts:988</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="preventskippingheader"><span>prevent<wbr/>Skipping<wbr/>Header</span><a href="#preventskippingheader" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -310,7 +310,7 @@
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L980">src/vivliostyle/types.ts:980</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L987">src/vivliostyle/types.ts:987</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="setfooternodecontext"><span>set<wbr/>Footer<wbr/>Node<wbr/>Context</span><a href="#setfooternodecontext" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -323,7 +323,7 @@
 <li><span><span class="tsd-kind-parameter">nodeContext</span>: <a href="../modules/types.Vtree.html" class="tsd-signature-type tsd-kind-namespace">Vtree</a><span class="tsd-signature-symbol">.</span><a href="types.Vtree.NodeContext.html" class="tsd-signature-type tsd-kind-interface">NodeContext</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L956">src/vivliostyle/types.ts:956</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L963">src/vivliostyle/types.ts:963</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="setheadernodecontext"><span>set<wbr/>Header<wbr/>Node<wbr/>Context</span><a href="#setheadernodecontext" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -336,7 +336,7 @@
 <li><span><span class="tsd-kind-parameter">nodeContext</span>: <a href="../modules/types.Vtree.html" class="tsd-signature-type tsd-kind-namespace">Vtree</a><span class="tsd-signature-symbol">.</span><a href="types.Vtree.NodeContext.html" class="tsd-signature-type tsd-kind-interface">NodeContext</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L955">src/vivliostyle/types.ts:955</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L962">src/vivliostyle/types.ts:962</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="updateheight"><span>update<wbr/>Height</span><a href="#updateheight" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -349,7 +349,7 @@
 <li><span><span class="tsd-kind-parameter">column</span>: <a href="../modules/types.Layout.html" class="tsd-signature-type tsd-kind-namespace">Layout</a><span class="tsd-signature-symbol">.</span><a href="types.Layout.Column.html" class="tsd-signature-type tsd-kind-interface">Column</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L957">src/vivliostyle/types.ts:957</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L964">src/vivliostyle/types.ts:964</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="updatestate"><span>update<wbr/>State</span><a href="#updatestate" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -358,7 +358,7 @@
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/0c13632417e4c0530c6308f7984cd90269d7cd64/packages/core/src/vivliostyle/types.ts#L979">src/vivliostyle/types.ts:979</a></li></ul></aside></div></li></ul></section></section></details></div>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L986">src/vivliostyle/types.ts:986</a></li></ul></aside></div></li></ul></section></section></details></div>
 <div class="col-sidebar">
 <div class="page-menu">
 <div class="tsd-navigation settings">
