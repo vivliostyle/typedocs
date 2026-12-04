@@ -21,7 +21,7 @@
 breakable block</p>
 </div></div></section>
 <div class="tsd-signature"><span class="tsd-signature-keyword">interface</span> <span class="tsd-kind-interface">BoxBreakPosition</span> <span class="tsd-signature-symbol">{</span><br/>    <a class="tsd-kind-property" href="#breaknodecontext">breakNodeContext</a><span class="tsd-signature-symbol">:</span> <a href="../modules/types.Vtree.html" class="tsd-signature-type tsd-kind-namespace">Vtree</a><span class="tsd-signature-symbol">.</span><a href="types.Vtree.NodeContext.html" class="tsd-signature-type tsd-kind-interface">NodeContext</a><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#checkpoints">checkPoints</a><span class="tsd-signature-symbol">:</span> <a href="../modules/types.Vtree.html" class="tsd-signature-type tsd-kind-namespace">Vtree</a><span class="tsd-signature-symbol">.</span><a href="../types/types.Vtree.RenderedNodeContext.html" class="tsd-signature-type tsd-kind-type-alias">RenderedNodeContext</a><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-property" href="#penalty">penalty</a><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#breakpositionchosen-1">breakPositionChosen</a><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">column</span><span class="tsd-signature-symbol">:</span> <a href="../modules/types.Layout.html" class="tsd-signature-type tsd-kind-namespace">Layout</a><span class="tsd-signature-symbol">.</span><a href="types.Layout.Column.html" class="tsd-signature-type tsd-kind-interface">Column</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#calculateoffset-1">calculateOffset</a><span class="tsd-signature-symbol">(</span><br/>        <span class="tsd-kind-parameter">column</span><span class="tsd-signature-symbol">:</span> <a href="../modules/types.Layout.html" class="tsd-signature-type tsd-kind-namespace">Layout</a><span class="tsd-signature-symbol">.</span><a href="types.Layout.Column.html" class="tsd-signature-type tsd-kind-interface">Column</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">current</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">minimum</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#findacceptablebreak-1">findAcceptableBreak</a><span class="tsd-signature-symbol">(</span><br/>        <span class="tsd-kind-parameter">column</span><span class="tsd-signature-symbol">:</span> <a href="../modules/types.Layout.html" class="tsd-signature-type tsd-kind-namespace">Layout</a><span class="tsd-signature-symbol">.</span><a href="types.Layout.Column.html" class="tsd-signature-type tsd-kind-interface">Column</a><span class="tsd-signature-symbol">,</span><br/>        <span class="tsd-kind-parameter">penalty</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <a href="../modules/types.Vtree.html" class="tsd-signature-type tsd-kind-namespace">Vtree</a><span class="tsd-signature-symbol">.</span><a href="types.Vtree.NodeContext.html" class="tsd-signature-type tsd-kind-interface">NodeContext</a><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#getminbreakpenalty-1">getMinBreakPenalty</a><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">;</span><br/>    <a class="tsd-kind-call-signature" href="#getnodecontext-1">getNodeContext</a><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <a href="../modules/types.Vtree.html" class="tsd-signature-type tsd-kind-namespace">Vtree</a><span class="tsd-signature-symbol">.</span><a href="types.Vtree.NodeContext.html" class="tsd-signature-type tsd-kind-interface">NodeContext</a><span class="tsd-signature-symbol">;</span><br/><span class="tsd-signature-symbol">}</span></div>
-<section class="tsd-panel tsd-hierarchy" data-refl="23908">
+<section class="tsd-panel tsd-hierarchy" data-refl="24177">
 <h4>Hierarchy (<a href="../hierarchy.html#types.Layout.BoxBreakPosition">View Summary</a>)</h4>
 <ul class="tsd-hierarchy">
 <li class="tsd-hierarchy-item"><a href="../modules/types.Layout.html" class="tsd-signature-type tsd-kind-namespace">Layout</a><span class="tsd-signature-symbol">.</span><a href="types.Layout.AbstractBreakPosition.html" class="tsd-signature-type tsd-kind-interface">AbstractBreakPosition</a>
@@ -32,7 +32,7 @@ breakable block</p>
 <ul class="tsd-hierarchy">
 <li><a href="../classes/layout.BoxBreakPosition.html" class="tsd-signature-type tsd-kind-class">BoxBreakPosition</a></li></ul></section><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L137">src/vivliostyle/types.ts:137</a></li></ul></aside>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/types.ts#L132">src/vivliostyle/types.ts:132</a></li></ul></aside>
 <section class="tsd-panel-group tsd-index-group">
 <section class="tsd-panel tsd-index-panel">
 <details class="tsd-index-content tsd-accordion" open><summary class="tsd-accordion-summary tsd-index-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
@@ -59,17 +59,17 @@ breakable block</p>
 <h3 class="tsd-anchor-link" id="breaknodecontext"><span>break<wbr/>Node<wbr/>Context</span><a href="#breaknodecontext" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">breakNodeContext</span><span class="tsd-signature-symbol">:</span> <a href="../modules/types.Vtree.html" class="tsd-signature-type tsd-kind-namespace">Vtree</a><span class="tsd-signature-symbol">.</span><a href="types.Vtree.NodeContext.html" class="tsd-signature-type tsd-kind-interface">NodeContext</a></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L138">src/vivliostyle/types.ts:138</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/types.ts#L133">src/vivliostyle/types.ts:133</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="checkpoints"><code class="tsd-tag">Readonly</code><span>check<wbr/>Points</span><a href="#checkpoints" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">checkPoints</span><span class="tsd-signature-symbol">:</span> <a href="../modules/types.Vtree.html" class="tsd-signature-type tsd-kind-namespace">Vtree</a><span class="tsd-signature-symbol">.</span><a href="../types/types.Vtree.RenderedNodeContext.html" class="tsd-signature-type tsd-kind-type-alias">RenderedNodeContext</a><span class="tsd-signature-symbol">[]</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L139">src/vivliostyle/types.ts:139</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/types.ts#L134">src/vivliostyle/types.ts:134</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="penalty"><code class="tsd-tag">Readonly</code><span>penalty</span><a href="#penalty" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">penalty</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L140">src/vivliostyle/types.ts:140</a></li></ul></aside></section></section></details>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/types.ts#L135">src/vivliostyle/types.ts:135</a></li></ul></aside></section></section></details>
 <details class="tsd-panel-group tsd-member-group tsd-accordion" open><summary class="tsd-accordion-summary" data-key="section-Methods"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
 <h2 class="tsd-anchor-link" id="methods-1">Methods<a href="#methods-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2></summary>
 <section>
@@ -86,7 +86,7 @@ breakable block</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="types.Layout.AbstractBreakPosition.html">AbstractBreakPosition</a>.<a href="types.Layout.AbstractBreakPosition.html#breakpositionchosen">breakPositionChosen</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L120">src/vivliostyle/types.ts:120</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/types.ts#L115">src/vivliostyle/types.ts:115</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="calculateoffset"><span>calculate<wbr/>Offset</span><a href="#calculateoffset" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -100,7 +100,7 @@ breakable block</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">current</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">minimum</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span> <span class="tsd-signature-symbol">}</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="types.Layout.AbstractBreakPosition.html">AbstractBreakPosition</a>.<a href="types.Layout.AbstractBreakPosition.html#calculateoffset">calculateOffset</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L119">src/vivliostyle/types.ts:119</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/types.ts#L114">src/vivliostyle/types.ts:114</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="findacceptablebreak"><span>find<wbr/>Acceptable<wbr/>Break</span><a href="#findacceptablebreak" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -116,7 +116,7 @@ breakable block</p>
 <aside class="tsd-sources">
 <p>Inherited from <a href="types.Layout.AbstractBreakPosition.html">AbstractBreakPosition</a>.<a href="types.Layout.AbstractBreakPosition.html#findacceptablebreak">findAcceptableBreak</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L111">src/vivliostyle/types.ts:111</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/types.ts#L106">src/vivliostyle/types.ts:106</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="getminbreakpenalty"><span>get<wbr/>Min<wbr/>Break<wbr/>Penalty</span><a href="#getminbreakpenalty" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -127,7 +127,7 @@ breakable block</p>
 <aside class="tsd-sources">
 <p>Inherited from <a href="types.Layout.AbstractBreakPosition.html">AbstractBreakPosition</a>.<a href="types.Layout.AbstractBreakPosition.html#getminbreakpenalty">getMinBreakPenalty</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L118">src/vivliostyle/types.ts:118</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/types.ts#L113">src/vivliostyle/types.ts:113</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="getnodecontext"><span>get<wbr/>Node<wbr/>Context</span><a href="#getnodecontext" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -137,7 +137,7 @@ breakable block</p>
 <h4 class="tsd-returns-title">Returns <a href="../modules/types.Vtree.html" class="tsd-signature-type tsd-kind-namespace">Vtree</a><span class="tsd-signature-symbol">.</span><a href="types.Vtree.NodeContext.html" class="tsd-signature-type tsd-kind-interface">NodeContext</a></h4><aside class="tsd-sources">
 <p>Inherited from <a href="types.Layout.AbstractBreakPosition.html">AbstractBreakPosition</a>.<a href="types.Layout.AbstractBreakPosition.html#getnodecontext">getNodeContext</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/types.ts#L124">src/vivliostyle/types.ts:124</a></li></ul></aside></div></li></ul></section></section></details></div>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/types.ts#L119">src/vivliostyle/types.ts:119</a></li></ul></aside></div></li></ul></section></section></details></div>
 <div class="col-sidebar">
 <div class="page-menu">
 <div class="tsd-navigation settings">

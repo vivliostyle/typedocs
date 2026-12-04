@@ -14,7 +14,7 @@
 <section class="tsd-panel tsd-comment">
 <div class="tsd-comment tsd-typography"><p>Where a float goes can only be asked of a context bound to a container.</p>
 </div></section>
-<section class="tsd-panel tsd-hierarchy" data-refl="19353">
+<section class="tsd-panel tsd-hierarchy" data-refl="19587">
 <h4>Hierarchy (<a href="../hierarchy.html#page-floats.AttachedPageFloatLayoutContext">View Summary</a>)</h4>
 <ul class="tsd-hierarchy">
 <li class="tsd-hierarchy-item"><a href="page-floats.ParentPageFloatLayoutContext.html" class="tsd-signature-type tsd-kind-class">ParentPageFloatLayoutContext</a>
@@ -25,7 +25,7 @@
 <ul class="tsd-hierarchy">
 <li><a href="../modules/types.PageFloats.html" class="tsd-signature-type tsd-kind-namespace">PageFloats</a><span class="tsd-signature-symbol">.</span><a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html" class="tsd-signature-type tsd-kind-interface">AttachedPageFloatLayoutContext</a></li></ul></section><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1297">src/vivliostyle/page-floats.ts:1297</a></li></ul></aside>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1356">src/vivliostyle/page-floats.ts:1356</a></li></ul></aside>
 <section class="tsd-panel-group tsd-index-group">
 <section class="tsd-panel tsd-index-panel">
 <details class="tsd-index-content tsd-accordion" open><summary class="tsd-accordion-summary tsd-index-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
@@ -65,6 +65,7 @@
 <a href="#addpagefloatfragment" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>add<wbr/>Page<wbr/>Float<wbr/>Fragment</span></a>
 <a href="#asattached" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>as<wbr/>Attached</span></a>
 <a href="#attachchildren" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>attach<wbr/>Children</span></a>
+<a href="#canskiplinefootnotereflow" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>can<wbr/>Skip<wbr/>Line<wbr/>Footnote<wbr/>Reflow</span></a>
 <a href="#checkandforbidfloatfollowingdeferredfloat" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>check<wbr/>And<wbr/>Forbid<wbr/>Float<wbr/>Following<wbr/>Deferred<wbr/>Float</span></a>
 <a href="#checkandforbidnotallowedfloat" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>check<wbr/>And<wbr/>Forbid<wbr/>Not<wbr/>Allowed<wbr/>Float</span></a>
 <a href="#collectpagefloatanchors" class="tsd-index-link tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>collect<wbr/>Page<wbr/>Float<wbr/>Anchors</span></a>
@@ -149,7 +150,7 @@
 <h4 class="tsd-returns-title">Returns <a href="" class="tsd-signature-type tsd-kind-class">AttachedPageFloatLayoutContext</a></h4><aside class="tsd-sources">
 <p>Overrides <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#constructor">constructor</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1329">src/vivliostyle/page-floats.ts:1329</a></li></ul></aside></div></li></ul></section></section></details>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1388">src/vivliostyle/page-floats.ts:1388</a></li></ul></aside></div></li></ul></section></section></details>
 <details class="tsd-panel-group tsd-member-group tsd-accordion" open><summary class="tsd-accordion-summary" data-key="section-Properties"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
 <h2 class="tsd-anchor-link" id="properties-1">Properties<a href="#properties-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2></summary>
 <section>
@@ -160,46 +161,46 @@
 page float area, which has no parent at all.</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1325">src/vivliostyle/page-floats.ts:1325</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1384">src/vivliostyle/page-floats.ts:1384</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="container"><code class="tsd-tag">Readonly</code><span>container</span><a href="#container" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">container</span><span class="tsd-signature-symbol">:</span> <a href="../modules/types.Vtree.html" class="tsd-signature-type tsd-kind-namespace">Vtree</a><span class="tsd-signature-symbol">.</span><a href="../interfaces/types.Vtree.Container.html" class="tsd-signature-type tsd-kind-interface">Container</a></div><aside class="tsd-sources">
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#container">container</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1331">src/vivliostyle/page-floats.ts:1331</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1390">src/vivliostyle/page-floats.ts:1390</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="direction"><code class="tsd-tag">Readonly</code><span>direction</span><a href="#direction" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">direction</span><span class="tsd-signature-symbol">:</span> <a href="css.Val.html" class="tsd-signature-type tsd-kind-class">Val</a></div><aside class="tsd-sources">
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#direction">direction</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#direction">direction</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L541">src/vivliostyle/page-floats.ts:541</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L542">src/vivliostyle/page-floats.ts:542</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-protected tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="floatreference"><code class="tsd-tag">Protected</code> <code class="tsd-tag">Readonly</code><span>float<wbr/>Reference</span><a href="#floatreference" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">floatReference</span><span class="tsd-signature-symbol">:</span> <a href="../modules/types.PageFloats.html" class="tsd-signature-type tsd-kind-namespace">PageFloats</a><span class="tsd-signature-symbol">.</span><a href="../enums/types.PageFloats.FloatReference.html" class="tsd-signature-type tsd-kind-enum">FloatReference</a></div><aside class="tsd-sources">
 <p>Inherited from <a href="page-floats.UnattachedPageFloatLayoutContext.html">UnattachedPageFloatLayoutContext</a>.<a href="page-floats.UnattachedPageFloatLayoutContext.html#floatreference">floatReference</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L537">src/vivliostyle/page-floats.ts:537</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L538">src/vivliostyle/page-floats.ts:538</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-protected tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="floatstore"><code class="tsd-tag">Protected</code> <code class="tsd-tag">Readonly</code><span>float<wbr/>Store</span><a href="#floatstore" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">floatStore</span><span class="tsd-signature-symbol">:</span> <a href="page-floats.PageFloatStore.html" class="tsd-signature-type tsd-kind-class">PageFloatStore</a></div><aside class="tsd-sources">
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#floatstore">floatStore</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L552">src/vivliostyle/page-floats.ts:552</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L553">src/vivliostyle/page-floats.ts:553</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="flowname"><code class="tsd-tag">Readonly</code><span>flow<wbr/>Name</span><a href="#flowname" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">flowName</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span></div><aside class="tsd-sources">
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#flowname">flowName</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#flowname">flowName</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L538">src/vivliostyle/page-floats.ts:538</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L539">src/vivliostyle/page-floats.ts:539</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="generatingnodeposition"><code class="tsd-tag">Readonly</code><span>generating<wbr/>Node<wbr/>Position</span><a href="#generatingnodeposition" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">generatingNodePosition</span><span class="tsd-signature-symbol">:</span> <a href="../modules/types.Vtree.html" class="tsd-signature-type tsd-kind-namespace">Vtree</a><span class="tsd-signature-symbol">.</span><a href="../types/types.Vtree.NodePosition.html" class="tsd-signature-type tsd-kind-type-alias">NodePosition</a></div><aside class="tsd-sources">
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#generatingnodeposition">generatingNodePosition</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#generatingnodeposition">generatingNodePosition</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L539">src/vivliostyle/page-floats.ts:539</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L540">src/vivliostyle/page-floats.ts:540</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-protected tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="outercontext"><code class="tsd-tag">Protected</code> <code class="tsd-tag">Readonly</code><span>outer<wbr/>Context</span><a href="#outercontext" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">outerContext</span><span class="tsd-signature-symbol">:</span> <a href="" class="tsd-signature-type tsd-kind-class">AttachedPageFloatLayoutContext</a></div>
@@ -211,7 +212,7 @@ getFloatFragmentExclusions(). (Issue #1675)</p>
 </div><aside class="tsd-sources">
 <p>Inherited from <a href="page-floats.UnattachedPageFloatLayoutContext.html">UnattachedPageFloatLayoutContext</a>.<a href="page-floats.UnattachedPageFloatLayoutContext.html#outercontext">outerContext</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L551">src/vivliostyle/page-floats.ts:551</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L552">src/vivliostyle/page-floats.ts:552</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="pageside"><code class="tsd-tag">Readonly</code><span>page<wbr/>Side</span><a href="#pageside" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">pageSide</span><span class="tsd-signature-symbol">:</span> <a href="../enums/constants.PageSide.html" class="tsd-signature-type tsd-kind-enum">PageSide</a></div>
@@ -219,26 +220,26 @@ getFloatFragmentExclusions(). (Issue #1675)</p>
 </div><aside class="tsd-sources">
 <p>Inherited from <a href="page-floats.UnattachedPageFloatLayoutContext.html">UnattachedPageFloatLayoutContext</a>.<a href="page-floats.UnattachedPageFloatLayoutContext.html#pageside">pageSide</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L543">src/vivliostyle/page-floats.ts:543</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L544">src/vivliostyle/page-floats.ts:544</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="parent"><code class="tsd-tag">Readonly</code><span>parent</span><a href="#parent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">parent</span><span class="tsd-signature-symbol">:</span> <a href="page-floats.ParentPageFloatLayoutContext.html" class="tsd-signature-type tsd-kind-class">ParentPageFloatLayoutContext</a></div><aside class="tsd-sources">
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#parent">parent</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#parent">parent</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L536">src/vivliostyle/page-floats.ts:536</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L537">src/vivliostyle/page-floats.ts:537</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-protected tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="state"><code class="tsd-tag">Protected</code> <code class="tsd-tag">Readonly</code><span>state</span><a href="#state" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">state</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">PageFloatContextState</span></div><aside class="tsd-sources">
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#state">state</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L553">src/vivliostyle/page-floats.ts:553</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L554">src/vivliostyle/page-floats.ts:554</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="writingmode"><code class="tsd-tag">Readonly</code><span>writing<wbr/>Mode</span><a href="#writingmode" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">writingMode</span><span class="tsd-signature-symbol">:</span> <a href="css.Val.html" class="tsd-signature-type tsd-kind-class">Val</a></div><aside class="tsd-sources">
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#writingmode">writingMode</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L540">src/vivliostyle/page-floats.ts:540</a></li></ul></aside></section></section></details>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L541">src/vivliostyle/page-floats.ts:541</a></li></ul></aside></section></section></details>
 <details class="tsd-panel-group tsd-member-group tsd-accordion" open><summary class="tsd-accordion-summary" data-key="section-Accessors"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
 <h2 class="tsd-anchor-link" id="accessors-1">Accessors<a href="#accessors-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2></summary>
 <section>
@@ -252,7 +253,7 @@ getFloatFragmentExclusions(). (Issue #1675)</p>
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#children">children</a></p>
 <p>Inherited from ParentPageFloatLayoutContext.children</p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1142">src/vivliostyle/page-floats.ts:1142</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1160">src/vivliostyle/page-floats.ts:1160</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="effectiveparent"><span>effective<wbr/>Parent</span><a href="#effectiveparent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -267,7 +268,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#effectiveparent">effectiveParent</a></p>
 <p>Inherited from ParentPageFloatLayoutContext.effectiveParent</p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L755">src/vivliostyle/page-floats.ts:755</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L757">src/vivliostyle/page-floats.ts:757</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="floatfragments"><span>float<wbr/>Fragments</span><a href="#floatfragments" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -278,7 +279,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#floatfragments">floatFragments</a></p>
 <p>Inherited from ParentPageFloatLayoutContext.floatFragments</p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L730">src/vivliostyle/page-floats.ts:730</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L732">src/vivliostyle/page-floats.ts:732</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="footnotemaxblocksize"><span>footnote<wbr/>Max<wbr/>Block<wbr/>Size</span><a href="#footnotemaxblocksize" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -288,7 +289,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">number</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="page-floats.RootPageFloatLayoutContext.html">RootPageFloatLayoutContext</a>.<a href="page-floats.RootPageFloatLayoutContext.html#footnotemaxblocksize">footnoteMaxBlockSize</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L734">src/vivliostyle/page-floats.ts:734</a></li></ul></aside></div></li>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L736">src/vivliostyle/page-floats.ts:736</a></li></ul></aside></div></li>
 <li>
 <div class="tsd-signature" id="footnotemaxblocksizefootnotemaxblocksize-1"><span class="tsd-signature-keyword">set</span> <span class="tsd-kind-set-signature">footnoteMaxBlockSize</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">value</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span></div>
 <div class="tsd-description">
@@ -299,7 +300,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="page-floats.RootPageFloatLayoutContext.html">RootPageFloatLayoutContext</a>.<a href="page-floats.RootPageFloatLayoutContext.html#footnotemaxblocksize">footnoteMaxBlockSize</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L738">src/vivliostyle/page-floats.ts:738</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L740">src/vivliostyle/page-floats.ts:740</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="ignorefootnoteareamaxheight"><span>ignore<wbr/>Footnote<wbr/>Area<wbr/>Max<wbr/>Height</span><a href="#ignorefootnoteareamaxheight" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -310,7 +311,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#ignorefootnoteareamaxheight">ignoreFootnoteAreaMaxHeight</a></p>
 <p>Inherited from ParentPageFloatLayoutContext.ignoreFootnoteAreaMaxHeight</p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L742">src/vivliostyle/page-floats.ts:742</a></li></ul></aside></div></li>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L744">src/vivliostyle/page-floats.ts:744</a></li></ul></aside></div></li>
 <li>
 <div class="tsd-signature" id="ignorefootnoteareamaxheightignorefootnoteareamaxheight-1"><span class="tsd-signature-keyword">set</span> <span class="tsd-kind-set-signature">ignoreFootnoteAreaMaxHeight</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">value</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span></div>
 <div class="tsd-description">
@@ -322,7 +323,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#ignorefootnoteareamaxheight">ignoreFootnoteAreaMaxHeight</a></p>
 <p>Inherited from ParentPageFloatLayoutContext.ignoreFootnoteAreaMaxHeight</p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L746">src/vivliostyle/page-floats.ts:746</a></li></ul></aside></div></li></ul></section></section></details>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L748">src/vivliostyle/page-floats.ts:748</a></li></ul></aside></div></li></ul></section></section></details>
 <details class="tsd-panel-group tsd-member-group tsd-accordion" open><summary class="tsd-accordion-summary" data-key="section-Methods"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
 <h2 class="tsd-anchor-link" id="methods-1">Methods<a href="#methods-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2></summary>
 <section>
@@ -341,7 +342,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#addlayoutconstraint">addLayoutConstraint</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#addlayoutconstraint">addLayoutConstraint</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1095">src/vivliostyle/page-floats.ts:1095</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1113">src/vivliostyle/page-floats.ts:1113</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="addpagefloat"><span>add<wbr/>Page<wbr/>Float</span><a href="#addpagefloat" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -356,7 +357,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#addpagefloat">addPageFloat</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#addpagefloat">addPageFloat</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L793">src/vivliostyle/page-floats.ts:793</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L795">src/vivliostyle/page-floats.ts:795</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="addpagefloatfragment"><span>add<wbr/>Page<wbr/>Float<wbr/>Fragment</span><a href="#addpagefloatfragment" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -371,7 +372,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#addpagefloatfragment">addPageFloatFragment</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1380">src/vivliostyle/page-floats.ts:1380</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1439">src/vivliostyle/page-floats.ts:1439</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="asattached"><span>as<wbr/>Attached</span><a href="#asattached" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -381,7 +382,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <h4 class="tsd-returns-title">Returns <a href="" class="tsd-signature-type tsd-kind-class">AttachedPageFloatLayoutContext</a></h4><aside class="tsd-sources">
 <p>Overrides <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#asattached">asAttached</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1317">src/vivliostyle/page-floats.ts:1317</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1376">src/vivliostyle/page-floats.ts:1376</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="attachchildren"><span>attach<wbr/>Children</span><a href="#attachchildren" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -396,7 +397,25 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#attachchildren">attachChildren</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#attachchildren">attachChildren</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1148">src/vivliostyle/page-floats.ts:1148</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1166">src/vivliostyle/page-floats.ts:1166</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member tsd-is-inherited">
+<h3 class="tsd-anchor-link" id="canskiplinefootnotereflow"><span>can<wbr/>Skip<wbr/>Line<wbr/>Footnote<wbr/>Reflow</span><a href="#canskiplinefootnotereflow" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures tsd-is-inherited">
+<li class="tsd-is-inherited">
+<div class="tsd-signature tsd-anchor-link" id="canskiplinefootnotereflow-1"><span class="tsd-kind-call-signature">canSkipLineFootnoteReflow</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">float</span><span class="tsd-signature-symbol">:</span> <a href="page-floats.PageFloat.html" class="tsd-signature-type tsd-kind-class">PageFloat</a><span class="tsd-signature-symbol">,</span> <span class="tsd-kind-parameter">canBreakAfterCall</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><a href="#canskiplinefootnotereflow-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-comment tsd-typography"><p>After replacing a discarded split area, the body must either break after
+the call during this pass or reflow with the new area in place.</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">float</span>: <a href="page-floats.PageFloat.html" class="tsd-signature-type tsd-kind-class">PageFloat</a></span></li>
+<li><span><span class="tsd-kind-parameter">canBreakAfterCall</span>: <span class="tsd-signature-type">boolean</span></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
+<p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#canskiplinefootnotereflow">canSkipLineFootnoteReflow</a></p>
+<ul>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L901">src/vivliostyle/page-floats.ts:901</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="checkandforbidfloatfollowingdeferredfloat"><span>check<wbr/>And<wbr/>Forbid<wbr/>Float<wbr/>Following<wbr/>Deferred<wbr/>Float</span><a href="#checkandforbidfloatfollowingdeferredfloat" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -405,7 +424,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1538">src/vivliostyle/page-floats.ts:1538</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1605">src/vivliostyle/page-floats.ts:1605</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="checkandforbidnotallowedfloat"><span>check<wbr/>And<wbr/>Forbid<wbr/>Not<wbr/>Allowed<wbr/>Float</span><a href="#checkandforbidnotallowedfloat" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -414,7 +433,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1478">src/vivliostyle/page-floats.ts:1478</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1545">src/vivliostyle/page-floats.ts:1545</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="collectpagefloatanchors"><span>collect<wbr/>Page<wbr/>Float<wbr/>Anchors</span><a href="#collectpagefloatanchors" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -425,7 +444,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#collectpagefloatanchors">collectPageFloatAnchors</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#collectpagefloatanchors">collectPageFloatAnchors</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1168">src/vivliostyle/page-floats.ts:1168</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1186">src/vivliostyle/page-floats.ts:1186</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="deferpagefloat"><span>defer<wbr/>Page<wbr/>Float</span><a href="#deferpagefloat" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -440,7 +459,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#deferpagefloat">deferPageFloat</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#deferpagefloat">deferPageFloat</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L913">src/vivliostyle/page-floats.ts:913</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L931">src/vivliostyle/page-floats.ts:931</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="detachchildren"><span>detach<wbr/>Children</span><a href="#detachchildren" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -451,7 +470,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#detachchildren">detachChildren</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#detachchildren">detachChildren</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1155">src/vivliostyle/page-floats.ts:1155</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1173">src/vivliostyle/page-floats.ts:1173</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="discardstashedfragments"><span>discard<wbr/>Stashed<wbr/>Fragments</span><a href="#discardstashedfragments" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -466,7 +485,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#discardstashedfragments">discardStashedFragments</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#discardstashedfragments">discardStashedFragments</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1057">src/vivliostyle/page-floats.ts:1057</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1075">src/vivliostyle/page-floats.ts:1075</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-protected tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="findpagefloatanchor"><code class="tsd-tag">Protected</code><span>find<wbr/>Page<wbr/>Float<wbr/>Anchor</span><a href="#findpagefloatanchor" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-protected tsd-is-inherited">
@@ -480,7 +499,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Node</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#findpagefloatanchor">findPageFloatAnchor</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1193">src/vivliostyle/page-floats.ts:1193</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1211">src/vivliostyle/page-floats.ts:1211</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="findpagefloatbynodeposition"><span>find<wbr/>Page<wbr/>Float<wbr/>By<wbr/>Node<wbr/>Position</span><a href="#findpagefloatbynodeposition" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -495,7 +514,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#findpagefloatbynodeposition">findPageFloatByNodePosition</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#findpagefloatbynodeposition">findPageFloatByNodePosition</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L808">src/vivliostyle/page-floats.ts:808</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L810">src/vivliostyle/page-floats.ts:810</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="findpagefloatfragment"><span>find<wbr/>Page<wbr/>Float<wbr/>Fragment</span><a href="#findpagefloatfragment" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -510,7 +529,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#findpagefloatfragment">findPageFloatFragment</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#findpagefloatfragment">findPageFloatFragment</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L825">src/vivliostyle/page-floats.ts:825</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L827">src/vivliostyle/page-floats.ts:827</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="finish"><span>finish</span><a href="#finish" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -520,7 +539,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#finish">finish</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1565">src/vivliostyle/page-floats.ts:1565</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1632">src/vivliostyle/page-floats.ts:1632</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-protected">
 <h3 class="tsd-anchor-link" id="getaxes"><code class="tsd-tag">Protected</code><span>get<wbr/>Axes</span><a href="#getaxes" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-protected">
@@ -530,7 +549,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">PageFloatAxes</span></h4><aside class="tsd-sources">
 <p>Overrides <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#getaxes">getAxes</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1301">src/vivliostyle/page-floats.ts:1301</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1360">src/vivliostyle/page-floats.ts:1360</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getblockendedgeofblockstartfloats"><span>get<wbr/>Block<wbr/>End<wbr/>Edge<wbr/>Of<wbr/>Block<wbr/>Start<wbr/>Floats</span><a href="#getblockendedgeofblockstartfloats" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -547,7 +566,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">number</span></h4><aside class="tsd-sources">
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#getblockendedgeofblockstartfloats">getBlockEndEdgeOfBlockStartFloats</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L2405">src/vivliostyle/page-floats.ts:2405</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L2490">src/vivliostyle/page-floats.ts:2490</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getblockstartedgeofblockendfloats"><span>get<wbr/>Block<wbr/>Start<wbr/>Edge<wbr/>Of<wbr/>Block<wbr/>End<wbr/>Floats</span><a href="#getblockstartedgeofblockendfloats" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -562,7 +581,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">number</span></h4><aside class="tsd-sources">
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#getblockstartedgeofblockendfloats">getBlockStartEdgeOfBlockEndFloats</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L2415">src/vivliostyle/page-floats.ts:2415</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L2500">src/vivliostyle/page-floats.ts:2500</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="getdeferredpagefloatcontinuations"><span>get<wbr/>Deferred<wbr/>Page<wbr/>Float<wbr/>Continuations</span><a href="#getdeferredpagefloatcontinuations" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -577,7 +596,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#getdeferredpagefloatcontinuations">getDeferredPageFloatContinuations</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#getdeferredpagefloatcontinuations">getDeferredPageFloatContinuations</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L988">src/vivliostyle/page-floats.ts:988</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1006">src/vivliostyle/page-floats.ts:1006</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="getfloatfragmentexclusions"><span>get<wbr/>Float<wbr/>Fragment<wbr/>Exclusions</span><a href="#getfloatfragmentexclusions" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -588,7 +607,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#getfloatfragmentexclusions">getFloatFragmentExclusions</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#getfloatfragmentexclusions">getFloatFragmentExclusions</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1079">src/vivliostyle/page-floats.ts:1079</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1097">src/vivliostyle/page-floats.ts:1097</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="getfloatsdeferredtonextinchildcontexts"><span>get<wbr/>Floats<wbr/>Deferred<wbr/>To<wbr/>Next<wbr/>In<wbr/>Child<wbr/>Contexts</span><a href="#getfloatsdeferredtonextinchildcontexts" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -599,7 +618,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#getfloatsdeferredtonextinchildcontexts">getFloatsDeferredToNextInChildContexts</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#getfloatsdeferredtonextinchildcontexts">getFloatsDeferredToNextInChildContexts</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1176">src/vivliostyle/page-floats.ts:1176</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1194">src/vivliostyle/page-floats.ts:1194</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="getlastfollowingfloatinfragments"><span>get<wbr/>Last<wbr/>Following<wbr/>Float<wbr/>In<wbr/>Fragments</span><a href="#getlastfollowingfloatinfragments" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -613,7 +632,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <h4 class="tsd-returns-title">Returns <a href="page-floats.PageFloat.html" class="tsd-signature-type tsd-kind-class">PageFloat</a></h4><aside class="tsd-sources">
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#getlastfollowingfloatinfragments">getLastFollowingFloatInFragments</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L962">src/vivliostyle/page-floats.ts:962</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L980">src/vivliostyle/page-floats.ts:980</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="getlayoutconstraints"><span>get<wbr/>Layout<wbr/>Constraints</span><a href="#getlayoutconstraints" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -624,7 +643,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#getlayoutconstraints">getLayoutConstraints</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#getlayoutconstraints">getLayoutConstraints</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1090">src/vivliostyle/page-floats.ts:1090</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1108">src/vivliostyle/page-floats.ts:1108</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getmaxblocksizeofpagefloats"><span>get<wbr/>Max<wbr/>Block<wbr/>Size<wbr/>Of<wbr/>Page<wbr/>Floats</span><a href="#getmaxblocksizeofpagefloats" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -634,7 +653,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">number</span></h4><aside class="tsd-sources">
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#getmaxblocksizeofpagefloats">getMaxBlockSizeOfPageFloats</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L2756">src/vivliostyle/page-floats.ts:2756</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L2841">src/vivliostyle/page-floats.ts:2841</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getmaxreachedafteredge"><span>get<wbr/>Max<wbr/>Reached<wbr/>After<wbr/>Edge</span><a href="#getmaxreachedafteredge" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -644,7 +663,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">number</span></h4><aside class="tsd-sources">
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#getmaxreachedafteredge">getMaxReachedAfterEdge</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L2388">src/vivliostyle/page-floats.ts:2388</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L2473">src/vivliostyle/page-floats.ts:2473</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getpagefloatclearedge"><span>get<wbr/>Page<wbr/>Float<wbr/>Clear<wbr/>Edge</span><a href="#getpagefloatclearedge" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -659,7 +678,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">number</span></h4><aside class="tsd-sources">
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#getpagefloatclearedge">getPageFloatClearEdge</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L2467">src/vivliostyle/page-floats.ts:2467</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L2552">src/vivliostyle/page-floats.ts:2552</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="getpagefloatcontinuationsdeferredtonext"><span>get<wbr/>Page<wbr/>Float<wbr/>Continuations<wbr/>Deferred<wbr/>To<wbr/>Next</span><a href="#getpagefloatcontinuationsdeferredtonext" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -674,7 +693,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#getpagefloatcontinuationsdeferredtonext">getPageFloatContinuationsDeferredToNext</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#getpagefloatcontinuationsdeferredtonext">getPageFloatContinuationsDeferredToNext</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1003">src/vivliostyle/page-floats.ts:1003</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1021">src/vivliostyle/page-floats.ts:1021</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getpagefloatlayoutcontext"><span>get<wbr/>Page<wbr/>Float<wbr/>Layout<wbr/>Context</span><a href="#getpagefloatlayoutcontext" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -689,7 +708,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#getpagefloatlayoutcontext">getPageFloatLayoutContext</a></p>
 <p>Overrides <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#getpagefloatlayoutcontext">getPageFloatLayoutContext</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1352">src/vivliostyle/page-floats.ts:1352</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1411">src/vivliostyle/page-floats.ts:1411</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getpagefloatplacementcondition"><span>get<wbr/>Page<wbr/>Float<wbr/>Placement<wbr/>Condition</span><a href="#getpagefloatplacementcondition" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -705,7 +724,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <h4 class="tsd-returns-title">Returns <a href="../modules/types.PageFloats.html" class="tsd-signature-type tsd-kind-namespace">PageFloats</a><span class="tsd-signature-symbol">.</span><a href="../types/types.PageFloats.PageFloatPlacementCondition.html" class="tsd-signature-type tsd-kind-type-alias">PageFloatPlacementCondition</a></h4><aside class="tsd-sources">
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#getpagefloatplacementcondition">getPageFloatPlacementCondition</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L2583">src/vivliostyle/page-floats.ts:2583</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L2668">src/vivliostyle/page-floats.ts:2668</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-protected">
 <h3 class="tsd-anchor-link" id="getparent"><code class="tsd-tag">Protected</code><span>get<wbr/>Parent</span><a href="#getparent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-protected">
@@ -719,7 +738,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <h4 class="tsd-returns-title">Returns <a href="" class="tsd-signature-type tsd-kind-class">AttachedPageFloatLayoutContext</a></h4><aside class="tsd-sources">
 <p>Overrides <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#getparent">getParent</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1342">src/vivliostyle/page-floats.ts:1342</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1401">src/vivliostyle/page-floats.ts:1401</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-protected tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="getprevioussibling"><code class="tsd-tag">Protected</code><span>get<wbr/>Previous<wbr/>Sibling</span><a href="#getprevioussibling" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-protected tsd-is-inherited">
@@ -729,7 +748,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <h4 class="tsd-returns-title">Returns <a href="" class="tsd-signature-type tsd-kind-class">AttachedPageFloatLayoutContext</a></h4><aside class="tsd-sources">
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#getprevioussibling">getPreviousSibling</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L773">src/vivliostyle/page-floats.ts:773</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L775">src/vivliostyle/page-floats.ts:775</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="getprevioussiblingof"><span>get<wbr/>Previous<wbr/>Sibling<wbr/>Of</span><a href="#getprevioussiblingof" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -746,7 +765,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <h4 class="tsd-returns-title">Returns <a href="" class="tsd-signature-type tsd-kind-class">AttachedPageFloatLayoutContext</a></h4><aside class="tsd-sources">
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#getprevioussiblingof">getPreviousSiblingOf</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1222">src/vivliostyle/page-floats.ts:1222</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1240">src/vivliostyle/page-floats.ts:1240</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="getstashedfloatfragments"><span>get<wbr/>Stashed<wbr/>Float<wbr/>Fragments</span><a href="#getstashedfloatfragments" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -761,7 +780,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#getstashedfloatfragments">getStashedFloatFragments</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#getstashedfloatfragments">getStashedFloatFragments</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1065">src/vivliostyle/page-floats.ts:1065</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1083">src/vivliostyle/page-floats.ts:1083</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="hascontinuingfloatfragmentsinflow"><span>has<wbr/>Continuing<wbr/>Float<wbr/>Fragments<wbr/>In<wbr/>Flow</span><a href="#hascontinuingfloatfragmentsinflow" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -776,7 +795,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#hascontinuingfloatfragmentsinflow">hasContinuingFloatFragmentsInFlow</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#hascontinuingfloatfragmentsinflow">hasContinuingFloatFragmentsInFlow</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L851">src/vivliostyle/page-floats.ts:851</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L853">src/vivliostyle/page-floats.ts:853</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="hascurrentanchor"><span>has<wbr/>Current<wbr/>Anchor</span><a href="#hascurrentanchor" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -789,7 +808,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <li><span><span class="tsd-kind-parameter">floatId</span>: <span class="tsd-signature-type">string</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1420">src/vivliostyle/page-floats.ts:1420</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1487">src/vivliostyle/page-floats.ts:1487</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="hasfloatfragments"><span>has<wbr/>Float<wbr/>Fragments</span><a href="#hasfloatfragments" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -804,7 +823,7 @@ For normal contexts, returns <code>parent</code>. For page float area contexts
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#hasfloatfragments">hasFloatFragments</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#hasfloatfragments">hasFloatFragments</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L838">src/vivliostyle/page-floats.ts:838</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L840">src/vivliostyle/page-floats.ts:840</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="hasinvalidatedforlinefootnote"><span>has<wbr/>Invalidated<wbr/>For<wbr/>Line<wbr/>Footnote</span><a href="#hasinvalidatedforlinefootnote" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -821,7 +840,7 @@ invalidation (body reflow) at the current retry size. (Issue #2024, #2026)</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#hasinvalidatedforlinefootnote">hasInvalidatedForLineFootnote</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L883">src/vivliostyle/page-floats.ts:883</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L885">src/vivliostyle/page-floats.ts:885</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="hasprecedingfloatsdeferredtonext"><span>has<wbr/>Preceding<wbr/>Floats<wbr/>Deferred<wbr/>To<wbr/>Next</span><a href="#hasprecedingfloatsdeferredtonext" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -837,7 +856,7 @@ invalidation (body reflow) at the current retry size. (Issue #2024, #2026)</p>
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#hasprecedingfloatsdeferredtonext">hasPrecedingFloatsDeferredToNext</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#hasprecedingfloatsdeferredtonext">hasPrecedingFloatsDeferredToNext</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L939">src/vivliostyle/page-floats.ts:939</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L957">src/vivliostyle/page-floats.ts:957</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-protected tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="hasrootmulticolumnfootnotecontext"><code class="tsd-tag">Protected</code><span>has<wbr/>Root<wbr/>Multi<wbr/>Column<wbr/>Footnote<wbr/>Context</span><a href="#hasrootmulticolumnfootnotecontext" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-protected tsd-is-inherited">
@@ -847,7 +866,7 @@ invalidation (body reflow) at the current retry size. (Issue #2024, #2026)</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#hasrootmulticolumnfootnotecontext">hasRootMultiColumnFootnoteContext</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1206">src/vivliostyle/page-floats.ts:1206</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1224">src/vivliostyle/page-floats.ts:1224</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="hassamecontaineras"><span>has<wbr/>Same<wbr/>Container<wbr/>As</span><a href="#hassamecontaineras" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -861,7 +880,7 @@ invalidation (body reflow) at the current retry size. (Issue #2024, #2026)</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#hassamecontaineras">hasSameContainerAs</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1668">src/vivliostyle/page-floats.ts:1668</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1753">src/vivliostyle/page-floats.ts:1753</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-protected tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="identity"><code class="tsd-tag">Protected</code><span>identity</span><a href="#identity" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-protected tsd-is-inherited">
@@ -871,7 +890,7 @@ invalidation (body reflow) at the current retry size. (Issue #2024, #2026)</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">PageFloatContextIdentity</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#identity">identity</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L716">src/vivliostyle/page-floats.ts:716</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L718">src/vivliostyle/page-floats.ts:718</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="initfootnoteretryfromemptyfragment"><span>init<wbr/>Footnote<wbr/>Retry<wbr/>From<wbr/>Empty<wbr/>Fragment</span><a href="#initfootnoteretryfromemptyfragment" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -886,7 +905,7 @@ invalidation (body reflow) at the current retry size. (Issue #2024, #2026)</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#initfootnoteretryfromemptyfragment">initFootnoteRetryFromEmptyFragment</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1455">src/vivliostyle/page-floats.ts:1455</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1522">src/vivliostyle/page-floats.ts:1522</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="invalidate"><span>invalidate</span><a href="#invalidate" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -896,7 +915,7 @@ invalidation (body reflow) at the current retry size. (Issue #2024, #2026)</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#invalidate">invalidate</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1672">src/vivliostyle/page-floats.ts:1672</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1757">src/vivliostyle/page-floats.ts:1757</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="isanchoralreadyappeared"><span>is<wbr/>Anchor<wbr/>Already<wbr/>Appeared</span><a href="#isanchoralreadyappeared" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -909,7 +928,7 @@ invalidation (body reflow) at the current retry size. (Issue #2024, #2026)</p>
 <li><span><span class="tsd-kind-parameter">floatId</span>: <span class="tsd-signature-type">string</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1428">src/vivliostyle/page-floats.ts:1428</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1495">src/vivliostyle/page-floats.ts:1495</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="iscolumnfullwithpagefloats"><span>is<wbr/>Column<wbr/>Full<wbr/>With<wbr/>Page<wbr/>Floats</span><a href="#iscolumnfullwithpagefloats" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -922,7 +941,7 @@ invalidation (body reflow) at the current retry size. (Issue #2024, #2026)</p>
 <li><span><span class="tsd-kind-parameter">column</span>: <a href="../modules/types.Layout.html" class="tsd-signature-type tsd-kind-namespace">Layout</a><span class="tsd-signature-symbol">.</span><a href="../interfaces/types.Layout.Column.html" class="tsd-signature-type tsd-kind-interface">Column</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L2697">src/vivliostyle/page-floats.ts:2697</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L2782">src/vivliostyle/page-floats.ts:2782</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="isforbidden"><span>is<wbr/>Forbidden</span><a href="#isforbidden" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -937,7 +956,7 @@ invalidation (body reflow) at the current retry size. (Issue #2024, #2026)</p>
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#isforbidden">isForbidden</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#isforbidden">isForbidden</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L814">src/vivliostyle/page-floats.ts:814</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L816">src/vivliostyle/page-floats.ts:816</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="isinvalidated"><span>is<wbr/>Invalidated</span><a href="#isinvalidated" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -948,7 +967,7 @@ invalidation (body reflow) at the current retry size. (Issue #2024, #2026)</p>
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#isinvalidated">isInvalidated</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#isinvalidated">isInvalidated</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1031">src/vivliostyle/page-floats.ts:1031</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1049">src/vivliostyle/page-floats.ts:1049</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="islocked"><span>is<wbr/>Locked</span><a href="#islocked" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -959,7 +978,7 @@ invalidation (body reflow) at the current retry size. (Issue #2024, #2026)</p>
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#islocked">isLocked</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#islocked">isLocked</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1117">src/vivliostyle/page-floats.ts:1117</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1135">src/vivliostyle/page-floats.ts:1135</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="lock"><span>lock</span><a href="#lock" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -970,7 +989,7 @@ invalidation (body reflow) at the current retry size. (Issue #2024, #2026)</p>
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#lock">lock</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#lock">lock</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1109">src/vivliostyle/page-floats.ts:1109</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1127">src/vivliostyle/page-floats.ts:1127</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="markinvalidatedforlinefootnote"><span>mark<wbr/>Invalidated<wbr/>For<wbr/>Line<wbr/>Footnote</span><a href="#markinvalidatedforlinefootnote" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -988,7 +1007,7 @@ invalidation. (Issue #2024, #2026)</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#markinvalidatedforlinefootnote">markInvalidatedForLineFootnote</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L900">src/vivliostyle/page-floats.ts:900</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L918">src/vivliostyle/page-floats.ts:918</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="markpagefloatanchorseen"><span>mark<wbr/>Page<wbr/>Float<wbr/>Anchor<wbr/>Seen</span><a href="#markpagefloatanchorseen" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -1003,7 +1022,7 @@ invalidation. (Issue #2024, #2026)</p>
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#markpagefloatanchorseen">markPageFloatAnchorSeen</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#markpagefloatanchorseen">markPageFloatAnchorSeen</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L860">src/vivliostyle/page-floats.ts:860</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L862">src/vivliostyle/page-floats.ts:862</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="reattachfloatfragments"><span>reattach<wbr/>Float<wbr/>Fragments</span><a href="#reattachfloatfragments" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1012,7 +1031,7 @@ invalidation. (Issue #2024, #2026)</p>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L2379">src/vivliostyle/page-floats.ts:2379</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L2464">src/vivliostyle/page-floats.ts:2464</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="registerpagefloatanchor"><span>register<wbr/>Page<wbr/>Float<wbr/>Anchor</span><a href="#registerpagefloatanchor" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -1028,7 +1047,7 @@ invalidation. (Issue #2024, #2026)</p>
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#registerpagefloatanchor">registerPageFloatAnchor</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#registerpagefloatanchor">registerPageFloatAnchor</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L871">src/vivliostyle/page-floats.ts:871</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L873">src/vivliostyle/page-floats.ts:873</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="removeendfloatfragments"><span>remove<wbr/>End<wbr/>Float<wbr/>Fragments</span><a href="#removeendfloatfragments" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1041,7 +1060,7 @@ invalidation. (Issue #2024, #2026)</p>
 <li><span><span class="tsd-kind-parameter">floatSide</span>: <span class="tsd-signature-type">string</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1701">src/vivliostyle/page-floats.ts:1701</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1786">src/vivliostyle/page-floats.ts:1786</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="removefloatdeferredtonext"><span>remove<wbr/>Float<wbr/>Deferred<wbr/>To<wbr/>Next</span><a href="#removefloatdeferredtonext" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -1056,7 +1075,7 @@ invalidation. (Issue #2024, #2026)</p>
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#removefloatdeferredtonext">removeFloatDeferredToNext</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#removefloatdeferredtonext">removeFloatDeferredToNext</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L930">src/vivliostyle/page-floats.ts:930</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L948">src/vivliostyle/page-floats.ts:948</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="removepagefloatfragment"><span>remove<wbr/>Page<wbr/>Float<wbr/>Fragment</span><a href="#removepagefloatfragment" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1071,7 +1090,7 @@ invalidation. (Issue #2024, #2026)</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#removepagefloatfragment">removePageFloatFragment</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1397">src/vivliostyle/page-floats.ts:1397</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1456">src/vivliostyle/page-floats.ts:1456</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="restorestashedfragments"><span>restore<wbr/>Stashed<wbr/>Fragments</span><a href="#restorestashedfragments" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1085,7 +1104,7 @@ invalidation. (Issue #2024, #2026)</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#restorestashedfragments">restoreStashedFragments</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1657">src/vivliostyle/page-floats.ts:1657</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1742">src/vivliostyle/page-floats.ts:1742</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="setfloatareadimensions"><span>set<wbr/>Float<wbr/>Area<wbr/>Dimensions</span><a href="#setfloatareadimensions" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1110,7 +1129,7 @@ indicates that the float area does not fit inside the container</p>
 <aside class="tsd-sources">
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#setfloatareadimensions">setFloatAreaDimensions</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1993">src/vivliostyle/page-floats.ts:1993</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L2078">src/vivliostyle/page-floats.ts:2078</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="stashendfloatfragments"><span>stash<wbr/>End<wbr/>Float<wbr/>Fragments</span><a href="#stashendfloatfragments" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1124,7 +1143,7 @@ indicates that the float area does not fit inside the container</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#stashendfloatfragments">stashEndFloatFragments</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1727">src/vivliostyle/page-floats.ts:1727</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1812">src/vivliostyle/page-floats.ts:1812</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-protected tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="tological"><code class="tsd-tag">Protected</code><span>to<wbr/>Logical</span><a href="#tological" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-protected tsd-is-inherited">
@@ -1138,7 +1157,7 @@ indicates that the float area does not fit inside the container</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#tological">toLogical</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1045">src/vivliostyle/page-floats.ts:1045</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1063">src/vivliostyle/page-floats.ts:1063</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-protected tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="tologicalfloatsides"><code class="tsd-tag">Protected</code><span>to<wbr/>Logical<wbr/>Float<wbr/>Sides</span><a href="#tologicalfloatsides" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-protected tsd-is-inherited">
@@ -1152,7 +1171,7 @@ indicates that the float area does not fit inside the container</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#tologicalfloatsides">toLogicalFloatSides</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1053">src/vivliostyle/page-floats.ts:1053</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1071">src/vivliostyle/page-floats.ts:1071</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-protected tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="tophysical"><code class="tsd-tag">Protected</code><span>to<wbr/>Physical</span><a href="#tophysical" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-protected tsd-is-inherited">
@@ -1166,7 +1185,7 @@ indicates that the float area does not fit inside the container</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#tophysical">toPhysical</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1049">src/vivliostyle/page-floats.ts:1049</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1067">src/vivliostyle/page-floats.ts:1067</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-protected tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="trysetfootnoteretrymaxblocksize"><code class="tsd-tag">Protected</code><span>try<wbr/>Set<wbr/>Footnote<wbr/>Retry<wbr/>Max<wbr/>Block<wbr/>Size</span><a href="#trysetfootnoteretrymaxblocksize" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-protected tsd-is-inherited">
@@ -1180,7 +1199,7 @@ indicates that the float area does not fit inside the container</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#trysetfootnoteretrymaxblocksize">trySetFootnoteRetryMaxBlockSize</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1019">src/vivliostyle/page-floats.ts:1019</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1037">src/vivliostyle/page-floats.ts:1037</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="unlock"><span>unlock</span><a href="#unlock" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -1191,7 +1210,7 @@ indicates that the float area does not fit inside the container</p>
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#unlock">unlock</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#unlock">unlock</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1113">src/vivliostyle/page-floats.ts:1113</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1131">src/vivliostyle/page-floats.ts:1131</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="validate"><span>validate</span><a href="#validate" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -1202,7 +1221,7 @@ indicates that the float area does not fit inside the container</p>
 <p>Implementation of <a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html">AttachedPageFloatLayoutContext</a>.<a href="../interfaces/types.PageFloats.AttachedPageFloatLayoutContext.html#validate">validate</a></p>
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#validate">validate</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L1037">src/vivliostyle/page-floats.ts:1037</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L1055">src/vivliostyle/page-floats.ts:1055</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-protected tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="buildidentity"><code class="tsd-tag">Protected</code> <code class="tsd-tag">Static</code><span>build<wbr/>Identity</span><a href="#buildidentity" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-protected tsd-is-inherited">
@@ -1223,7 +1242,7 @@ indicates that the float area does not fit inside the container</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">PageFloatContextIdentity</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#buildidentity">buildIdentity</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L571">src/vivliostyle/page-floats.ts:571</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L572">src/vivliostyle/page-floats.ts:572</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="create"><code class="tsd-tag">Static</code><span>create</span><a href="#create" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -1244,7 +1263,7 @@ indicates that the float area does not fit inside the container</p>
 <h4 class="tsd-returns-title">Returns <a href="page-floats.UnattachedPageFloatLayoutContext.html" class="tsd-signature-type tsd-kind-class">UnattachedPageFloatLayoutContext</a></h4><aside class="tsd-sources">
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#create">create</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L650">src/vivliostyle/page-floats.ts:650</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L652">src/vivliostyle/page-floats.ts:652</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="createdetached"><code class="tsd-tag">Static</code><span>create<wbr/>Detached</span><a href="#createdetached" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -1264,7 +1283,7 @@ its surroundings through its column instead. (Issue #1675)</p>
 <h4 class="tsd-returns-title">Returns <a href="page-floats.UnattachedPageFloatLayoutContext.html" class="tsd-signature-type tsd-kind-class">UnattachedPageFloatLayoutContext</a></h4><aside class="tsd-sources">
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#createdetached">createDetached</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L630">src/vivliostyle/page-floats.ts:630</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L632">src/vivliostyle/page-floats.ts:632</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="createwithcontainer"><code class="tsd-tag">Static</code><span>create<wbr/>With<wbr/>Container</span><a href="#createwithcontainer" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-inherited">
@@ -1286,7 +1305,7 @@ its surroundings through its column instead. (Issue #1675)</p>
 <h4 class="tsd-returns-title">Returns <a href="" class="tsd-signature-type tsd-kind-class">AttachedPageFloatLayoutContext</a></h4><aside class="tsd-sources">
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#createwithcontainer">createWithContainer</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L673">src/vivliostyle/page-floats.ts:673</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L675">src/vivliostyle/page-floats.ts:675</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member tsd-is-protected tsd-is-inherited">
 <h3 class="tsd-anchor-link" id="register"><code class="tsd-tag">Protected</code> <code class="tsd-tag">Static</code><span>register</span><a href="#register" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures tsd-is-protected tsd-is-inherited">
@@ -1301,7 +1320,7 @@ its surroundings through its column instead. (Issue #1675)</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <p>Inherited from <a href="page-floats.ParentPageFloatLayoutContext.html">ParentPageFloatLayoutContext</a>.<a href="page-floats.ParentPageFloatLayoutContext.html#register">register</a></p>
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/page-floats.ts#L697">src/vivliostyle/page-floats.ts:697</a></li></ul></aside></div></li></ul></section></section></details></div>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/page-floats.ts#L699">src/vivliostyle/page-floats.ts:699</a></li></ul></aside></div></li></ul></section></section></details></div>
 <div class="col-sidebar">
 <div class="page-menu">
 <div class="tsd-navigation settings">
@@ -1324,7 +1343,7 @@ its surroundings through its column instead. (Issue #1675)</p>
 <details open class="tsd-accordion tsd-page-navigation-section"><summary class="tsd-accordion-summary" data-key="section-Accessors"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>Accessors</summary>
 <div><a href="#children" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Accessor"><use href="../assets/icons.svg#icon-262144"></use></svg><span>children</span></a><a href="#effectiveparent" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Accessor"><use href="../assets/icons.svg#icon-262144"></use></svg><span>effective<wbr/>Parent</span></a><a href="#floatfragments" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Accessor"><use href="../assets/icons.svg#icon-262144"></use></svg><span>float<wbr/>Fragments</span></a><a href="#footnotemaxblocksize" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Accessor"><use href="../assets/icons.svg#icon-262144"></use></svg><span>footnote<wbr/>Max<wbr/>Block<wbr/>Size</span></a><a href="#ignorefootnoteareamaxheight" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Accessor"><use href="../assets/icons.svg#icon-262144"></use></svg><span>ignore<wbr/>Footnote<wbr/>Area<wbr/>Max<wbr/>Height</span></a></div></details>
 <details open class="tsd-accordion tsd-page-navigation-section"><summary class="tsd-accordion-summary" data-key="section-Methods"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>Methods</summary>
-<div><a href="#addlayoutconstraint" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>add<wbr/>Layout<wbr/>Constraint</span></a><a href="#addpagefloat" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>add<wbr/>Page<wbr/>Float</span></a><a href="#addpagefloatfragment"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>add<wbr/>Page<wbr/>Float<wbr/>Fragment</span></a><a href="#asattached"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>as<wbr/>Attached</span></a><a href="#attachchildren" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>attach<wbr/>Children</span></a><a href="#checkandforbidfloatfollowingdeferredfloat"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>check<wbr/>And<wbr/>Forbid<wbr/>Float<wbr/>Following<wbr/>Deferred<wbr/>Float</span></a><a href="#checkandforbidnotallowedfloat"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>check<wbr/>And<wbr/>Forbid<wbr/>Not<wbr/>Allowed<wbr/>Float</span></a><a href="#collectpagefloatanchors" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>collect<wbr/>Page<wbr/>Float<wbr/>Anchors</span></a><a href="#deferpagefloat" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>defer<wbr/>Page<wbr/>Float</span></a><a href="#detachchildren" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>detach<wbr/>Children</span></a><a href="#discardstashedfragments" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>discard<wbr/>Stashed<wbr/>Fragments</span></a><a href="#findpagefloatanchor" class="tsd-is-protected tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>find<wbr/>Page<wbr/>Float<wbr/>Anchor</span></a><a href="#findpagefloatbynodeposition" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>find<wbr/>Page<wbr/>Float<wbr/>By<wbr/>Node<wbr/>Position</span></a><a href="#findpagefloatfragment" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>find<wbr/>Page<wbr/>Float<wbr/>Fragment</span></a><a href="#finish"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>finish</span></a><a href="#getaxes" class="tsd-is-protected"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Axes</span></a><a href="#getblockendedgeofblockstartfloats"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Block<wbr/>End<wbr/>Edge<wbr/>Of<wbr/>Block<wbr/>Start<wbr/>Floats</span></a><a href="#getblockstartedgeofblockendfloats"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Block<wbr/>Start<wbr/>Edge<wbr/>Of<wbr/>Block<wbr/>End<wbr/>Floats</span></a><a href="#getdeferredpagefloatcontinuations" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Deferred<wbr/>Page<wbr/>Float<wbr/>Continuations</span></a><a href="#getfloatfragmentexclusions" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Float<wbr/>Fragment<wbr/>Exclusions</span></a><a href="#getfloatsdeferredtonextinchildcontexts" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Floats<wbr/>Deferred<wbr/>To<wbr/>Next<wbr/>In<wbr/>Child<wbr/>Contexts</span></a><a href="#getlastfollowingfloatinfragments" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Last<wbr/>Following<wbr/>Float<wbr/>In<wbr/>Fragments</span></a><a href="#getlayoutconstraints" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Layout<wbr/>Constraints</span></a><a href="#getmaxblocksizeofpagefloats"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Max<wbr/>Block<wbr/>Size<wbr/>Of<wbr/>Page<wbr/>Floats</span></a><a href="#getmaxreachedafteredge"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Max<wbr/>Reached<wbr/>After<wbr/>Edge</span></a><a href="#getpagefloatclearedge"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Page<wbr/>Float<wbr/>Clear<wbr/>Edge</span></a><a href="#getpagefloatcontinuationsdeferredtonext" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Page<wbr/>Float<wbr/>Continuations<wbr/>Deferred<wbr/>To<wbr/>Next</span></a><a href="#getpagefloatlayoutcontext"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Page<wbr/>Float<wbr/>Layout<wbr/>Context</span></a><a href="#getpagefloatplacementcondition"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Page<wbr/>Float<wbr/>Placement<wbr/>Condition</span></a><a href="#getparent" class="tsd-is-protected"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Parent</span></a><a href="#getprevioussibling" class="tsd-is-protected tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Previous<wbr/>Sibling</span></a><a href="#getprevioussiblingof" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Previous<wbr/>Sibling<wbr/>Of</span></a><a href="#getstashedfloatfragments" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Stashed<wbr/>Float<wbr/>Fragments</span></a><a href="#hascontinuingfloatfragmentsinflow" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>has<wbr/>Continuing<wbr/>Float<wbr/>Fragments<wbr/>In<wbr/>Flow</span></a><a href="#hascurrentanchor"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>has<wbr/>Current<wbr/>Anchor</span></a><a href="#hasfloatfragments" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>has<wbr/>Float<wbr/>Fragments</span></a><a href="#hasinvalidatedforlinefootnote" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>has<wbr/>Invalidated<wbr/>For<wbr/>Line<wbr/>Footnote</span></a><a href="#hasprecedingfloatsdeferredtonext" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>has<wbr/>Preceding<wbr/>Floats<wbr/>Deferred<wbr/>To<wbr/>Next</span></a><a href="#hasrootmulticolumnfootnotecontext" class="tsd-is-protected tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>has<wbr/>Root<wbr/>Multi<wbr/>Column<wbr/>Footnote<wbr/>Context</span></a><a href="#hassamecontaineras"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>has<wbr/>Same<wbr/>Container<wbr/>As</span></a><a href="#identity" class="tsd-is-protected tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>identity</span></a><a href="#initfootnoteretryfromemptyfragment"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>init<wbr/>Footnote<wbr/>Retry<wbr/>From<wbr/>Empty<wbr/>Fragment</span></a><a href="#invalidate"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>invalidate</span></a><a href="#isanchoralreadyappeared"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Anchor<wbr/>Already<wbr/>Appeared</span></a><a href="#iscolumnfullwithpagefloats"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Column<wbr/>Full<wbr/>With<wbr/>Page<wbr/>Floats</span></a><a href="#isforbidden" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Forbidden</span></a><a href="#isinvalidated" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Invalidated</span></a><a href="#islocked" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Locked</span></a><a href="#lock" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>lock</span></a><a href="#markinvalidatedforlinefootnote" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>mark<wbr/>Invalidated<wbr/>For<wbr/>Line<wbr/>Footnote</span></a><a href="#markpagefloatanchorseen" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>mark<wbr/>Page<wbr/>Float<wbr/>Anchor<wbr/>Seen</span></a><a href="#reattachfloatfragments"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>reattach<wbr/>Float<wbr/>Fragments</span></a><a href="#registerpagefloatanchor" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>register<wbr/>Page<wbr/>Float<wbr/>Anchor</span></a><a href="#removeendfloatfragments"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>remove<wbr/>End<wbr/>Float<wbr/>Fragments</span></a><a href="#removefloatdeferredtonext" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>remove<wbr/>Float<wbr/>Deferred<wbr/>To<wbr/>Next</span></a><a href="#removepagefloatfragment"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>remove<wbr/>Page<wbr/>Float<wbr/>Fragment</span></a><a href="#restorestashedfragments"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>restore<wbr/>Stashed<wbr/>Fragments</span></a><a href="#setfloatareadimensions"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>set<wbr/>Float<wbr/>Area<wbr/>Dimensions</span></a><a href="#stashendfloatfragments"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>stash<wbr/>End<wbr/>Float<wbr/>Fragments</span></a><a href="#tological" class="tsd-is-protected tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>to<wbr/>Logical</span></a><a href="#tologicalfloatsides" class="tsd-is-protected tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>to<wbr/>Logical<wbr/>Float<wbr/>Sides</span></a><a href="#tophysical" class="tsd-is-protected tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>to<wbr/>Physical</span></a><a href="#trysetfootnoteretrymaxblocksize" class="tsd-is-protected tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>try<wbr/>Set<wbr/>Footnote<wbr/>Retry<wbr/>Max<wbr/>Block<wbr/>Size</span></a><a href="#unlock" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>unlock</span></a><a href="#validate" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>validate</span></a><a href="#buildidentity" class="tsd-is-protected tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>build<wbr/>Identity</span></a><a href="#create" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create</span></a><a href="#createdetached" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Detached</span></a><a href="#createwithcontainer" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>With<wbr/>Container</span></a><a href="#register" class="tsd-is-protected tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>register</span></a></div></details></div></details></div>
+<div><a href="#addlayoutconstraint" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>add<wbr/>Layout<wbr/>Constraint</span></a><a href="#addpagefloat" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>add<wbr/>Page<wbr/>Float</span></a><a href="#addpagefloatfragment"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>add<wbr/>Page<wbr/>Float<wbr/>Fragment</span></a><a href="#asattached"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>as<wbr/>Attached</span></a><a href="#attachchildren" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>attach<wbr/>Children</span></a><a href="#canskiplinefootnotereflow" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>can<wbr/>Skip<wbr/>Line<wbr/>Footnote<wbr/>Reflow</span></a><a href="#checkandforbidfloatfollowingdeferredfloat"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>check<wbr/>And<wbr/>Forbid<wbr/>Float<wbr/>Following<wbr/>Deferred<wbr/>Float</span></a><a href="#checkandforbidnotallowedfloat"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>check<wbr/>And<wbr/>Forbid<wbr/>Not<wbr/>Allowed<wbr/>Float</span></a><a href="#collectpagefloatanchors" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>collect<wbr/>Page<wbr/>Float<wbr/>Anchors</span></a><a href="#deferpagefloat" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>defer<wbr/>Page<wbr/>Float</span></a><a href="#detachchildren" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>detach<wbr/>Children</span></a><a href="#discardstashedfragments" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>discard<wbr/>Stashed<wbr/>Fragments</span></a><a href="#findpagefloatanchor" class="tsd-is-protected tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>find<wbr/>Page<wbr/>Float<wbr/>Anchor</span></a><a href="#findpagefloatbynodeposition" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>find<wbr/>Page<wbr/>Float<wbr/>By<wbr/>Node<wbr/>Position</span></a><a href="#findpagefloatfragment" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>find<wbr/>Page<wbr/>Float<wbr/>Fragment</span></a><a href="#finish"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>finish</span></a><a href="#getaxes" class="tsd-is-protected"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Axes</span></a><a href="#getblockendedgeofblockstartfloats"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Block<wbr/>End<wbr/>Edge<wbr/>Of<wbr/>Block<wbr/>Start<wbr/>Floats</span></a><a href="#getblockstartedgeofblockendfloats"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Block<wbr/>Start<wbr/>Edge<wbr/>Of<wbr/>Block<wbr/>End<wbr/>Floats</span></a><a href="#getdeferredpagefloatcontinuations" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Deferred<wbr/>Page<wbr/>Float<wbr/>Continuations</span></a><a href="#getfloatfragmentexclusions" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Float<wbr/>Fragment<wbr/>Exclusions</span></a><a href="#getfloatsdeferredtonextinchildcontexts" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Floats<wbr/>Deferred<wbr/>To<wbr/>Next<wbr/>In<wbr/>Child<wbr/>Contexts</span></a><a href="#getlastfollowingfloatinfragments" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Last<wbr/>Following<wbr/>Float<wbr/>In<wbr/>Fragments</span></a><a href="#getlayoutconstraints" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Layout<wbr/>Constraints</span></a><a href="#getmaxblocksizeofpagefloats"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Max<wbr/>Block<wbr/>Size<wbr/>Of<wbr/>Page<wbr/>Floats</span></a><a href="#getmaxreachedafteredge"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Max<wbr/>Reached<wbr/>After<wbr/>Edge</span></a><a href="#getpagefloatclearedge"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Page<wbr/>Float<wbr/>Clear<wbr/>Edge</span></a><a href="#getpagefloatcontinuationsdeferredtonext" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Page<wbr/>Float<wbr/>Continuations<wbr/>Deferred<wbr/>To<wbr/>Next</span></a><a href="#getpagefloatlayoutcontext"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Page<wbr/>Float<wbr/>Layout<wbr/>Context</span></a><a href="#getpagefloatplacementcondition"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Page<wbr/>Float<wbr/>Placement<wbr/>Condition</span></a><a href="#getparent" class="tsd-is-protected"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Parent</span></a><a href="#getprevioussibling" class="tsd-is-protected tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Previous<wbr/>Sibling</span></a><a href="#getprevioussiblingof" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Previous<wbr/>Sibling<wbr/>Of</span></a><a href="#getstashedfloatfragments" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Stashed<wbr/>Float<wbr/>Fragments</span></a><a href="#hascontinuingfloatfragmentsinflow" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>has<wbr/>Continuing<wbr/>Float<wbr/>Fragments<wbr/>In<wbr/>Flow</span></a><a href="#hascurrentanchor"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>has<wbr/>Current<wbr/>Anchor</span></a><a href="#hasfloatfragments" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>has<wbr/>Float<wbr/>Fragments</span></a><a href="#hasinvalidatedforlinefootnote" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>has<wbr/>Invalidated<wbr/>For<wbr/>Line<wbr/>Footnote</span></a><a href="#hasprecedingfloatsdeferredtonext" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>has<wbr/>Preceding<wbr/>Floats<wbr/>Deferred<wbr/>To<wbr/>Next</span></a><a href="#hasrootmulticolumnfootnotecontext" class="tsd-is-protected tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>has<wbr/>Root<wbr/>Multi<wbr/>Column<wbr/>Footnote<wbr/>Context</span></a><a href="#hassamecontaineras"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>has<wbr/>Same<wbr/>Container<wbr/>As</span></a><a href="#identity" class="tsd-is-protected tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>identity</span></a><a href="#initfootnoteretryfromemptyfragment"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>init<wbr/>Footnote<wbr/>Retry<wbr/>From<wbr/>Empty<wbr/>Fragment</span></a><a href="#invalidate"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>invalidate</span></a><a href="#isanchoralreadyappeared"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Anchor<wbr/>Already<wbr/>Appeared</span></a><a href="#iscolumnfullwithpagefloats"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Column<wbr/>Full<wbr/>With<wbr/>Page<wbr/>Floats</span></a><a href="#isforbidden" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Forbidden</span></a><a href="#isinvalidated" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Invalidated</span></a><a href="#islocked" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Locked</span></a><a href="#lock" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>lock</span></a><a href="#markinvalidatedforlinefootnote" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>mark<wbr/>Invalidated<wbr/>For<wbr/>Line<wbr/>Footnote</span></a><a href="#markpagefloatanchorseen" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>mark<wbr/>Page<wbr/>Float<wbr/>Anchor<wbr/>Seen</span></a><a href="#reattachfloatfragments"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>reattach<wbr/>Float<wbr/>Fragments</span></a><a href="#registerpagefloatanchor" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>register<wbr/>Page<wbr/>Float<wbr/>Anchor</span></a><a href="#removeendfloatfragments"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>remove<wbr/>End<wbr/>Float<wbr/>Fragments</span></a><a href="#removefloatdeferredtonext" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>remove<wbr/>Float<wbr/>Deferred<wbr/>To<wbr/>Next</span></a><a href="#removepagefloatfragment"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>remove<wbr/>Page<wbr/>Float<wbr/>Fragment</span></a><a href="#restorestashedfragments"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>restore<wbr/>Stashed<wbr/>Fragments</span></a><a href="#setfloatareadimensions"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>set<wbr/>Float<wbr/>Area<wbr/>Dimensions</span></a><a href="#stashendfloatfragments"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>stash<wbr/>End<wbr/>Float<wbr/>Fragments</span></a><a href="#tological" class="tsd-is-protected tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>to<wbr/>Logical</span></a><a href="#tologicalfloatsides" class="tsd-is-protected tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>to<wbr/>Logical<wbr/>Float<wbr/>Sides</span></a><a href="#tophysical" class="tsd-is-protected tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>to<wbr/>Physical</span></a><a href="#trysetfootnoteretrymaxblocksize" class="tsd-is-protected tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>try<wbr/>Set<wbr/>Footnote<wbr/>Retry<wbr/>Max<wbr/>Block<wbr/>Size</span></a><a href="#unlock" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>unlock</span></a><a href="#validate" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>validate</span></a><a href="#buildidentity" class="tsd-is-protected tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>build<wbr/>Identity</span></a><a href="#create" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create</span></a><a href="#createdetached" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Detached</span></a><a href="#createwithcontainer" class="tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>With<wbr/>Container</span></a><a href="#register" class="tsd-is-protected tsd-is-inherited"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>register</span></a></div></details></div></details></div>
 <div class="site-menu">
 <nav class="tsd-navigation"><a href="../modules.html">@vivliostyle/core</a>
 <ul class="tsd-small-nested-navigation" id="tsd-nav-container">

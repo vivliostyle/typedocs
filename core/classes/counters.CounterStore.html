@@ -12,7 +12,7 @@
 <li><a href="" aria-current="page">CounterStore</a></li></ul>
 <h1>Class CounterStore</h1></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L954">src/vivliostyle/counters.ts:954</a></li></ul></aside>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1031">src/vivliostyle/counters.ts:1031</a></li></ul></aside>
 <section class="tsd-panel-group tsd-index-group">
 <section class="tsd-panel tsd-index-panel">
 <details class="tsd-index-content tsd-accordion" open><summary class="tsd-accordion-summary tsd-index-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
@@ -38,7 +38,9 @@
 <a href="#namedstringpagecounterexprmap" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>named<wbr/>String<wbr/>Page<wbr/>Counter<wbr/>Expr<wbr/>Map</span></a>
 <a href="#namedstringpagesnapshots" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>named<wbr/>String<wbr/>Page<wbr/>Snapshots</span></a>
 <a href="#newreferencesofcurrentpage" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>new<wbr/>References<wbr/>Of<wbr/>Current<wbr/>Page</span></a>
+<a href="#pagecontainerlookup" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>page<wbr/>Container<wbr/>Lookup</span></a>
 <a href="#pagecontrolledcounternames" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>page<wbr/>Controlled<wbr/>Counter<wbr/>Names</span></a>
+<a href="#pagecontrolledcounternamesbyid" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>page<wbr/>Controlled<wbr/>Counter<wbr/>Names<wbr/>By<wbr/>Id</span></a>
 <a href="#pagecountersbeforeoverride" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>page<wbr/>Counters<wbr/>Before<wbr/>Override</span></a>
 <a href="#pagecountersbyid" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>page<wbr/>Counters<wbr/>By<wbr/>Id</span></a>
 <a href="#pagedoccountersbyid" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>page<wbr/>Doc<wbr/>Counters<wbr/>By<wbr/>Id</span></a>
@@ -49,11 +51,15 @@
 <a href="#referencestosolve" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>references<wbr/>To<wbr/>Solve</span></a>
 <a href="#referencestosolvestack" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>references<wbr/>To<wbr/>Solve<wbr/>Stack</span></a>
 <a href="#resolvedreferences" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>resolved<wbr/>References</span></a>
+<a href="#runningvalueexprs" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>running<wbr/>Value<wbr/>Exprs</span></a>
+<a href="#targetvalueexprs" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>target<wbr/>Value<wbr/>Exprs</span></a>
 <a href="#unresolvedreferences" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>unresolved<wbr/>References</span></a>
 </div></section>
 <section class="tsd-index-section">
 <h3 class="tsd-index-heading tsd-anchor-link" id="methods">Methods<a href="#methods" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<div class="tsd-index-list"><a href="#adjustpagecountersoflaterspines" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>adjust<wbr/>Page<wbr/>Counters<wbr/>Of<wbr/>Later<wbr/>Spines</span></a>
+<div class="tsd-index-list"><a href="#adjustcountersforcrossscope" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>adjust<wbr/>Counters<wbr/>For<wbr/>Cross<wbr/>Scope</span></a>
+<a href="#adjustpagecountersoflaterspines" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>adjust<wbr/>Page<wbr/>Counters<wbr/>Of<wbr/>Later<wbr/>Spines</span></a>
+<a href="#allowtargetlayout" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>allow<wbr/>Target<wbr/>Layout</span></a>
 <a href="#createcounterlistener" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Counter<wbr/>Listener</span></a>
 <a href="#createcounterresolver" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Counter<wbr/>Resolver</span></a>
 <a href="#createlayoutconstraint" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Layout<wbr/>Constraint</span></a>
@@ -61,16 +67,22 @@
 <a href="#discardreferencesfromspine" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>discard<wbr/>References<wbr/>From<wbr/>Spine</span></a>
 <a href="#finishlastpage" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>finish<wbr/>Last<wbr/>Page</span></a>
 <a href="#finishpage" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>finish<wbr/>Page</span></a>
+<a href="#finishpageafterlastpage" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>finish<wbr/>Page<wbr/>After<wbr/>Last<wbr/>Page</span></a>
 <a href="#forcesetpagecounter" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>force<wbr/>Set<wbr/>Page<wbr/>Counter</span></a>
+<a href="#getcompletetargettext" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Complete<wbr/>Target<wbr/>Text</span></a>
 <a href="#getexprcontentlistener" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Expr<wbr/>Content<wbr/>Listener</span></a>
+<a href="#getfinishedpagecounters" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Finished<wbr/>Page<wbr/>Counters</span></a>
 <a href="#getorcreatenamedstringpagecounterexpr" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Or<wbr/>Create<wbr/>Named<wbr/>String<wbr/>Page<wbr/>Counter<wbr/>Expr</span></a>
 <a href="#getpagecounterformat" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Page<wbr/>Counter<wbr/>Format</span></a>
 <a href="#getpagecountersforoffset" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Page<wbr/>Counters<wbr/>For<wbr/>Offset</span></a>
+<a href="#gettargetpagecontrolledcounternames" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Target<wbr/>Page<wbr/>Controlled<wbr/>Counter<wbr/>Names</span></a>
+<a href="#gettargetpagecounters" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Target<wbr/>Page<wbr/>Counters</span></a>
+<a href="#gettargetpagedoccounters" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Target<wbr/>Page<wbr/>Doc<wbr/>Counters</span></a>
+<a href="#gettargetpagetext" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Target<wbr/>Page<wbr/>Text</span></a>
 <a href="#getunresolvedrefstopage" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Unresolved<wbr/>Refs<wbr/>To<wbr/>Page</span></a>
 <a href="#hasbookmarks" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>has<wbr/>Bookmarks</span></a>
 <a href="#ispagecontrolledcounter" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Page<wbr/>Controlled<wbr/>Counter</span></a>
 <a href="#isreferencetracked" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Reference<wbr/>Tracked</span></a>
-<a href="#movetargetearlierafterpagebreak" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>move<wbr/>Target<wbr/>Earlier<wbr/>After<wbr/>Page<wbr/>Break</span></a>
 <a href="#poppagecounters" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>pop<wbr/>Page<wbr/>Counters</span></a>
 <a href="#popreferencestosolve" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>pop<wbr/>References<wbr/>To<wbr/>Solve</span></a>
 <a href="#pushpagecounters" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>push<wbr/>Page<wbr/>Counters</span></a>
@@ -83,11 +95,17 @@
 <a href="#setbookmark" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>set<wbr/>Bookmark</span></a>
 <a href="#setcurrentpage" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>set<wbr/>Current<wbr/>Page</span></a>
 <a href="#setcurrentpagedoccounters" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>set<wbr/>Current<wbr/>Page<wbr/>Doc<wbr/>Counters</span></a>
+<a href="#setcurrentspinepageoffset" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>set<wbr/>Current<wbr/>Spine<wbr/>Page<wbr/>Offset</span></a>
 <a href="#setpagecontrolledcounternames" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>set<wbr/>Page<wbr/>Controlled<wbr/>Counter<wbr/>Names</span></a>
+<a href="#takechangedtargettextids" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>take<wbr/>Changed<wbr/>Target<wbr/>Text<wbr/>Ids</span></a>
+<a href="#taketargetmoved" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>take<wbr/>Target<wbr/>Moved</span></a>
 <a href="#unresolvereferencesfortargets" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>unresolve<wbr/>References<wbr/>For<wbr/>Targets</span></a>
+<a href="#updatefinishedpages" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>update<wbr/>Finished<wbr/>Pages</span></a>
 <a href="#updatepagecounternodesinpages" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>update<wbr/>Page<wbr/>Counter<wbr/>Nodes<wbr/>In<wbr/>Pages</span></a>
 <a href="#updatepagecounters" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>update<wbr/>Page<wbr/>Counters</span></a>
+<a href="#updaterunningelementvalues" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>update<wbr/>Running<wbr/>Element<wbr/>Values</span></a>
 <a href="#updatetargetcounternodesinpages" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>update<wbr/>Target<wbr/>Counter<wbr/>Nodes<wbr/>In<wbr/>Pages</span></a>
+<a href="#updatetargetspinepageoffsets" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>update<wbr/>Target<wbr/>Spine<wbr/>Page<wbr/>Offsets</span></a>
 <a href="#updatetargettextnodesinpages" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>update<wbr/>Target<wbr/>Text<wbr/>Nodes<wbr/>In<wbr/>Pages</span></a>
 </div></section></div></details></section></section>
 <details class="tsd-panel-group tsd-member-group tsd-accordion" open><summary class="tsd-accordion-summary" data-key="section-Constructors"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
@@ -105,7 +123,7 @@
 <li><span><span class="tsd-kind-parameter">documentURLTransformer</span>: <a href="../interfaces/base.DocumentURLTransformer.html" class="tsd-signature-type tsd-kind-interface">DocumentURLTransformer</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a href="" class="tsd-signature-type tsd-kind-class">CounterStore</a></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1062">src/vivliostyle/counters.ts:1062</a></li></ul></aside></div></li></ul></section></section></details>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1187">src/vivliostyle/counters.ts:1187</a></li></ul></aside></div></li></ul></section></section></details>
 <details class="tsd-panel-group tsd-member-group tsd-accordion" open><summary class="tsd-accordion-summary" data-key="section-Properties"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
 <h2 class="tsd-anchor-link" id="properties-1">Properties<a href="#properties-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2></summary>
 <section>
@@ -115,137 +133,181 @@
 <div class="tsd-comment tsd-typography"><p>Bookmarks of each document (keyed by document URL), in document order.</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L958">src/vivliostyle/counters.ts:958</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1035">src/vivliostyle/counters.ts:1035</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="bookmarksversion"><span>bookmarks<wbr/>Version</span><a href="#bookmarksversion" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">bookmarksVersion</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol"> = 0</span></div>
 <div class="tsd-comment tsd-typography"><p>Incremented whenever a bookmark is added or changed.</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L963">src/vivliostyle/counters.ts:963</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1040">src/vivliostyle/counters.ts:1040</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="countersbyid"><span>counters<wbr/>By<wbr/>Id</span><a href="#countersbyid" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">countersById</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">key</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <a href="../types/css-cascade.CounterValues.html" class="tsd-signature-type tsd-kind-type-alias">CounterValues</a> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol"> = ...</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L965">src/vivliostyle/counters.ts:965</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1042">src/vivliostyle/counters.ts:1042</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="currentpage"><span>current<wbr/>Page</span><a href="#currentpage" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">currentPage</span><span class="tsd-signature-symbol">:</span> <a href="vtree.Page.html" class="tsd-signature-type tsd-kind-class">Page</a><span class="tsd-signature-symbol"> = null</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1023">src/vivliostyle/counters.ts:1023</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1132">src/vivliostyle/counters.ts:1132</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="currentpagecounters"><span>current<wbr/>Page<wbr/>Counters</span><a href="#currentpagecounters" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">currentPageCounters</span><span class="tsd-signature-symbol">:</span> <a href="../types/css-cascade.CounterValues.html" class="tsd-signature-type tsd-kind-type-alias">CounterValues</a><span class="tsd-signature-symbol"> = ...</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L980">src/vivliostyle/counters.ts:980</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1083">src/vivliostyle/counters.ts:1083</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="currentpagecountersstack"><span>current<wbr/>Page<wbr/>Counters<wbr/>Stack</span><a href="#currentpagecountersstack" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">currentPageCountersStack</span><span class="tsd-signature-symbol">:</span> <a href="../types/css-cascade.CounterValues.html" class="tsd-signature-type tsd-kind-type-alias">CounterValues</a><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol"> = []</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1019">src/vivliostyle/counters.ts:1019</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1128">src/vivliostyle/counters.ts:1128</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="currentpagedoccounterchanges"><span>current<wbr/>Page<wbr/>Doc<wbr/>Counter<wbr/>Changes</span><a href="#currentpagedoccounterchanges" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">currentPageDocCounterChanges</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">key</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <span class="tsd-signature-type">boolean</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol"> = ...</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L975">src/vivliostyle/counters.ts:975</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1078">src/vivliostyle/counters.ts:1078</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="currentpagedoccounterchangetypes"><span>current<wbr/>Page<wbr/>Doc<wbr/>Counter<wbr/>Change<wbr/>Types</span><a href="#currentpagedoccounterchangetypes" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">currentPageDocCounterChangeTypes</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span><br/>    <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">key</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <span class="tsd-signature-type">&quot;set&quot;</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">&quot;reset&quot;</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">&quot;increment&quot;</span><span class="tsd-signature-symbol">;</span><br/><span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol"> = ...</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L977">src/vivliostyle/counters.ts:977</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1080">src/vivliostyle/counters.ts:1080</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="currentpagedoccounters"><span>current<wbr/>Page<wbr/>Doc<wbr/>Counters</span><a href="#currentpagedoccounters" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">currentPageDocCounters</span><span class="tsd-signature-symbol">:</span> <a href="../types/css-cascade.CounterValues.html" class="tsd-signature-type tsd-kind-type-alias">CounterValues</a><span class="tsd-signature-symbol"> = null</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L973">src/vivliostyle/counters.ts:973</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1076">src/vivliostyle/counters.ts:1076</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="documenturltransformer"><code class="tsd-tag">Readonly</code><span>document<wbr/>URL<wbr/>Transformer</span><a href="#documenturltransformer" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">documentURLTransformer</span><span class="tsd-signature-symbol">:</span> <a href="../interfaces/base.DocumentURLTransformer.html" class="tsd-signature-type tsd-kind-interface">DocumentURLTransformer</a></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1063">src/vivliostyle/counters.ts:1063</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1188">src/vivliostyle/counters.ts:1188</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="hasdeferrednamedstrings"><span>has<wbr/>Deferred<wbr/>Named<wbr/>Strings</span><a href="#hasdeferrednamedstrings" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">hasDeferredNamedStrings</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol"> = false</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L997">src/vivliostyle/counters.ts:997</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1100">src/vivliostyle/counters.ts:1100</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="namedstringpagecounterexprmap"><span>named<wbr/>String<wbr/>Page<wbr/>Counter<wbr/>Expr<wbr/>Map</span><a href="#namedstringpagecounterexprmap" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">namedStringPageCounterExprMap</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span><br/>    <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">exprKey</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <span class="tsd-signature-symbol">{</span><br/>        <span class="tsd-kind-property">counterName</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>        <span class="tsd-kind-property">expr</span><span class="tsd-signature-symbol">:</span> <a href="exprs.Val.html" class="tsd-signature-type tsd-kind-class">Val</a><span class="tsd-signature-symbol">;</span><br/>        <span class="tsd-kind-property">format</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">p1</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">;</span><br/>        <span class="tsd-kind-property">offset</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">;</span><br/>        <span class="tsd-kind-property">spineIndex</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">;</span><br/>    <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">;</span><br/><span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol"> = ...</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1010">src/vivliostyle/counters.ts:1010</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1119">src/vivliostyle/counters.ts:1119</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="namedstringpagesnapshots"><span>named<wbr/>String<wbr/>Page<wbr/>Snapshots</span><a href="#namedstringpagesnapshots" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">namedStringPageSnapshots</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span><br/>    <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">spineIndex</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">]:</span> <span class="tsd-signature-symbol">{</span><br/>        <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">startOffset</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">]:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">counters</span><span class="tsd-signature-symbol">:</span> <a href="../types/css-cascade.CounterValues.html" class="tsd-signature-type tsd-kind-type-alias">CounterValues</a><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">lastOffset</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">;</span><br/>    <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">;</span><br/><span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol"> = ...</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L998">src/vivliostyle/counters.ts:998</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1107">src/vivliostyle/counters.ts:1107</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="newreferencesofcurrentpage"><span>new<wbr/>References<wbr/>Of<wbr/>Current<wbr/>Page</span><a href="#newreferencesofcurrentpage" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">newReferencesOfCurrentPage</span><span class="tsd-signature-symbol">:</span> <a href="counters.TargetCounterReference.html" class="tsd-signature-type tsd-kind-class">TargetCounterReference</a><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol"> = []</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1024">src/vivliostyle/counters.ts:1024</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1133">src/vivliostyle/counters.ts:1133</a></li></ul></aside></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="pagecontainerlookup"><span>page<wbr/>Container<wbr/>Lookup</span><a href="#pagecontainerlookup" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<div class="tsd-signature"><span class="tsd-kind-property">pageContainerLookup</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">spineIndex</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">,</span> <span class="tsd-kind-parameter">pageIndex</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <span class="tsd-signature-type">Element</span><span class="tsd-signature-symbol"> = null</span></div>
+<div class="tsd-comment tsd-typography"><p>Look up the container of a laid-out page of a spine item; set by the
+view that lays out the pages.</p>
+</div><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1066">src/vivliostyle/counters.ts:1066</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="pagecontrolledcounternames"><span>page<wbr/>Controlled<wbr/>Counter<wbr/>Names</span><a href="#pagecontrolledcounternames" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">pageControlledCounterNames</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">key</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <span class="tsd-signature-type">boolean</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol"> = ...</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1036">src/vivliostyle/counters.ts:1036</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1161">src/vivliostyle/counters.ts:1161</a></li></ul></aside></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="pagecontrolledcounternamesbyid"><span>page<wbr/>Controlled<wbr/>Counter<wbr/>Names<wbr/>By<wbr/>Id</span><a href="#pagecontrolledcounternamesbyid" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<div class="tsd-signature"><span class="tsd-kind-property">pageControlledCounterNamesById</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">key</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">key</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <span class="tsd-signature-type">boolean</span> <span class="tsd-signature-symbol">}</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol"> = ...</span></div><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1046">src/vivliostyle/counters.ts:1046</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="pagecountersbeforeoverride"><span>page<wbr/>Counters<wbr/>Before<wbr/>Override</span><a href="#pagecountersbeforeoverride" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">pageCountersBeforeOverride</span><span class="tsd-signature-symbol">:</span> <a href="../types/css-cascade.CounterValues.html" class="tsd-signature-type tsd-kind-type-alias">CounterValues</a><span class="tsd-signature-symbol"> = ...</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L990">src/vivliostyle/counters.ts:990</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1093">src/vivliostyle/counters.ts:1093</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="pagecountersbyid"><span>page<wbr/>Counters<wbr/>By<wbr/>Id</span><a href="#pagecountersbyid" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">pageCountersById</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">key</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <a href="../types/css-cascade.CounterValues.html" class="tsd-signature-type tsd-kind-type-alias">CounterValues</a> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol"> = ...</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L967">src/vivliostyle/counters.ts:967</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1049">src/vivliostyle/counters.ts:1049</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="pagedoccountersbyid"><span>page<wbr/>Doc<wbr/>Counters<wbr/>By<wbr/>Id</span><a href="#pagedoccountersbyid" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">pageDocCountersById</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">key</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <a href="../types/css-cascade.CounterValues.html" class="tsd-signature-type tsd-kind-type-alias">CounterValues</a> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol"> = ...</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L969">src/vivliostyle/counters.ts:969</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1051">src/vivliostyle/counters.ts:1051</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="pageindicesbyid"><span>page<wbr/>Indices<wbr/>By<wbr/>Id</span><a href="#pageindicesbyid" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">pageIndicesById</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">key</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">pageIndex</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">spineIndex</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span> <span class="tsd-signature-symbol">}</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol"> = ...</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1020">src/vivliostyle/counters.ts:1020</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1129">src/vivliostyle/counters.ts:1129</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="pagetextbyid"><span>page<wbr/>Text<wbr/>By<wbr/>Id</span><a href="#pagetextbyid" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">pageTextById</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">key</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">pseudoElement</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">}</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol"> = ...</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L971">src/vivliostyle/counters.ts:971</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1074">src/vivliostyle/counters.ts:1074</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="previouspagecounters"><span>previous<wbr/>Page<wbr/>Counters</span><a href="#previouspagecounters" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">previousPageCounters</span><span class="tsd-signature-symbol">:</span> <a href="../types/css-cascade.CounterValues.html" class="tsd-signature-type tsd-kind-type-alias">CounterValues</a><span class="tsd-signature-symbol"> = ...</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L981">src/vivliostyle/counters.ts:981</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1084">src/vivliostyle/counters.ts:1084</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="previouspagedoccounters"><span>previous<wbr/>Page<wbr/>Doc<wbr/>Counters</span><a href="#previouspagedoccounters" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">previousPageDocCounters</span><span class="tsd-signature-symbol">:</span> <a href="../types/css-cascade.CounterValues.html" class="tsd-signature-type tsd-kind-type-alias">CounterValues</a><span class="tsd-signature-symbol"> = null</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L974">src/vivliostyle/counters.ts:974</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1077">src/vivliostyle/counters.ts:1077</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="referencestosolve"><span>references<wbr/>To<wbr/>Solve</span><a href="#referencestosolve" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">referencesToSolve</span><span class="tsd-signature-symbol">:</span> <a href="counters.TargetCounterReference.html" class="tsd-signature-type tsd-kind-class">TargetCounterReference</a><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol"> = []</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1025">src/vivliostyle/counters.ts:1025</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1134">src/vivliostyle/counters.ts:1134</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="referencestosolvestack"><span>references<wbr/>To<wbr/>Solve<wbr/>Stack</span><a href="#referencestosolvestack" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">referencesToSolveStack</span><span class="tsd-signature-symbol">:</span> <a href="counters.TargetCounterReference.html" class="tsd-signature-type tsd-kind-class">TargetCounterReference</a><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol"> = []</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1026">src/vivliostyle/counters.ts:1026</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1135">src/vivliostyle/counters.ts:1135</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="resolvedreferences"><span>resolved<wbr/>References</span><a href="#resolvedreferences" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">resolvedReferences</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">key</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <a href="counters.TargetCounterReference.html" class="tsd-signature-type tsd-kind-class">TargetCounterReference</a><span class="tsd-signature-symbol">[]</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol"> = ...</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1029">src/vivliostyle/counters.ts:1029</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1138">src/vivliostyle/counters.ts:1138</a></li></ul></aside></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="runningvalueexprs"><span>running<wbr/>Value<wbr/>Exprs</span><a href="#runningvalueexprs" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<div class="tsd-signature"><span class="tsd-kind-property">runningValueExprs</span><span class="tsd-signature-symbol">:</span> <a href="exprs.Val.html" class="tsd-signature-type tsd-kind-class">Val</a><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol"> = []</span></div><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1103">src/vivliostyle/counters.ts:1103</a></li></ul></aside></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="targetvalueexprs"><span>target<wbr/>Value<wbr/>Exprs</span><a href="#targetvalueexprs" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<div class="tsd-signature"><span class="tsd-kind-property">targetValueExprs</span><span class="tsd-signature-symbol">:</span> <a href="exprs.Val.html" class="tsd-signature-type tsd-kind-class">Val</a><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol"> = []</span></div><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1106">src/vivliostyle/counters.ts:1106</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="unresolvedreferences"><span>unresolved<wbr/>References</span><a href="#unresolvedreferences" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">unresolvedReferences</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">key</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <a href="counters.TargetCounterReference.html" class="tsd-signature-type tsd-kind-class">TargetCounterReference</a><span class="tsd-signature-symbol">[]</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol"> = ...</span></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1027">src/vivliostyle/counters.ts:1027</a></li></ul></aside></section></section></details>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1136">src/vivliostyle/counters.ts:1136</a></li></ul></aside></section></section></details>
 <details class="tsd-panel-group tsd-member-group tsd-accordion" open><summary class="tsd-accordion-summary" data-key="section-Methods"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
 <h2 class="tsd-anchor-link" id="methods-1">Methods<a href="#methods-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2></summary>
 <section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="adjustcountersforcrossscope"><span>adjust<wbr/>Counters<wbr/>For<wbr/>Cross<wbr/>Scope</span><a href="#adjustcountersforcrossscope" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="adjustcountersforcrossscope-1"><span class="tsd-kind-call-signature">adjustCountersForCrossScope</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">name</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">elementCounters</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">pageCounters</span><span class="tsd-signature-symbol">:</span> <a href="../types/css-cascade.CounterValues.html" class="tsd-signature-type tsd-kind-type-alias">CounterValues</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">docStartCounters</span><span class="tsd-signature-symbol">:</span> <a href="../types/css-cascade.CounterValues.html" class="tsd-signature-type tsd-kind-type-alias">CounterValues</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">pageControlledCounterNames</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">key</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <span class="tsd-signature-type">boolean</span> <span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">[]</span><a href="#adjustcountersforcrossscope-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-comment tsd-typography"><p>Adjust element counter values for cross-scope page-controlled counters.
+The page counter operates at the outermost scope, so only the first
+(outermost) counter value is adjusted. Returns the adjusted array.</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">name</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><span class="tsd-kind-parameter">elementCounters</span>: <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">[]</span></span></li>
+<li><span><span class="tsd-kind-parameter">pageCounters</span>: <a href="../types/css-cascade.CounterValues.html" class="tsd-signature-type tsd-kind-type-alias">CounterValues</a></span></li>
+<li><span><span class="tsd-kind-parameter">docStartCounters</span>: <a href="../types/css-cascade.CounterValues.html" class="tsd-signature-type tsd-kind-type-alias">CounterValues</a></span></li>
+<li><span><span class="tsd-kind-parameter">pageControlledCounterNames</span>: <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">key</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <span class="tsd-signature-type">boolean</span> <span class="tsd-signature-symbol">}</span></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">[]</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1284">src/vivliostyle/counters.ts:1284</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="adjustpagecountersoflaterspines"><span>adjust<wbr/>Page<wbr/>Counters<wbr/>Of<wbr/>Later<wbr/>Spines</span><a href="#adjustpagecountersoflaterspines" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -263,7 +325,25 @@ expands after target-text resolution), shifting all subsequent pages.</p>
 <li><span><span class="tsd-kind-parameter">pageDelta</span>: <span class="tsd-signature-type">number</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1650">src/vivliostyle/counters.ts:1650</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2225">src/vivliostyle/counters.ts:2225</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="allowtargetlayout"><span>allow<wbr/>Target<wbr/>Layout</span><a href="#allowtargetlayout" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="allowtargetlayout-1"><span class="tsd-kind-call-signature">allowTargetLayout</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">id</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span> <span class="tsd-kind-parameter">pageIndex</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">,</span> <span class="tsd-kind-parameter">pagePosition</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><a href="#allowtargetlayout-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-comment tsd-typography"><p>Returns if the target may be laid out on the page: not on a page earlier
+than its last page once it is held (see recordTargetMove).</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">id</span>: <span class="tsd-signature-type">string</span></span></li>
+<li><span><span class="tsd-kind-parameter">pageIndex</span>: <span class="tsd-signature-type">number</span></span></li>
+<li><span><span class="tsd-kind-parameter">pagePosition</span>: <span class="tsd-signature-type">number</span></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2990">src/vivliostyle/counters.ts:2990</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="createcounterlistener"><span>create<wbr/>Counter<wbr/>Listener</span><a href="#createcounterlistener" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -276,7 +356,7 @@ expands after target-text resolution), shifting all subsequent pages.</p>
 <li><span><span class="tsd-kind-parameter">baseURL</span>: <span class="tsd-signature-type">string</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a href="../interfaces/css-cascade.CounterListener.html" class="tsd-signature-type tsd-kind-interface">CounterListener</a></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1102">src/vivliostyle/counters.ts:1102</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1227">src/vivliostyle/counters.ts:1227</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="createcounterresolver"><span>create<wbr/>Counter<wbr/>Resolver</span><a href="#createcounterresolver" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -291,7 +371,7 @@ expands after target-text resolution), shifting all subsequent pages.</p>
 <li><span><span class="tsd-kind-parameter">pageScope</span>: <a href="exprs.LexicalScope.html" class="tsd-signature-type tsd-kind-class">LexicalScope</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a href="../interfaces/css-cascade.CounterResolver.html" class="tsd-signature-type tsd-kind-interface">CounterResolver</a></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1106">src/vivliostyle/counters.ts:1106</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1231">src/vivliostyle/counters.ts:1231</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="createlayoutconstraint"><span>create<wbr/>Layout<wbr/>Constraint</span><a href="#createlayoutconstraint" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -304,7 +384,7 @@ expands after target-text resolution), shifting all subsequent pages.</p>
 <li><span><span class="tsd-kind-parameter">pageIndex</span>: <span class="tsd-signature-type">number</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a href="../modules/types.Layout.html" class="tsd-signature-type tsd-kind-namespace">Layout</a><span class="tsd-signature-symbol">.</span><a href="../interfaces/types.Layout.LayoutConstraint.html" class="tsd-signature-type tsd-kind-interface">LayoutConstraint</a></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L2230">src/vivliostyle/counters.ts:2230</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2889">src/vivliostyle/counters.ts:2889</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="discardreferencesfrompage"><span>discard<wbr/>References<wbr/>From<wbr/>Page</span><a href="#discardreferencesfrompage" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -318,7 +398,7 @@ expands after target-text resolution), shifting all subsequent pages.</p>
 <li><span><span class="tsd-kind-parameter">pageIndex</span>: <span class="tsd-signature-type">number</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1519">src/vivliostyle/counters.ts:1519</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2098">src/vivliostyle/counters.ts:2098</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="discardreferencesfromspine"><span>discard<wbr/>References<wbr/>From<wbr/>Spine</span><a href="#discardreferencesfromspine" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -326,9 +406,10 @@ expands after target-text resolution), shifting all subsequent pages.</p>
 <div class="tsd-signature tsd-anchor-link" id="discardreferencesfromspine-1"><span class="tsd-kind-call-signature">discardReferencesFromSpine</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">firstSpineIndex</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span><a href="#discardreferencesfromspine-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
 <div class="tsd-description">
 <div class="tsd-comment tsd-typography"><p>Drop references whose source page belongs to spine items that are about to
-be rebuilt, and invalidate target snapshots owned by that suffix. Retain
-pageIndicesById so unresolved forward references can still locate and
-render their targets while the suffix is reconstructed.</p>
+be rebuilt. Retain pageIndicesById so unresolved forward references can
+still locate and render their targets while the suffix is reconstructed,
+and the page counters and texts of the targets in the suffix, which are
+updated when the targets are laid out again.</p>
 </div>
 <div class="tsd-parameters">
 <h4 class="tsd-parameters-title">Parameters</h4>
@@ -336,7 +417,7 @@ render their targets while the suffix is reconstructed.</p>
 <li><span><span class="tsd-kind-parameter">firstSpineIndex</span>: <span class="tsd-signature-type">number</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1694">src/vivliostyle/counters.ts:1694</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2270">src/vivliostyle/counters.ts:2270</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="finishlastpage"><span>finish<wbr/>Last<wbr/>Page</span><a href="#finishlastpage" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -349,7 +430,7 @@ render their targets while the suffix is reconstructed.</p>
 <li><span><span class="tsd-kind-parameter">viewport</span>: <a href="vgen.Viewport.html" class="tsd-signature-type tsd-kind-class">Viewport</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L2186">src/vivliostyle/counters.ts:2186</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2795">src/vivliostyle/counters.ts:2795</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="finishpage"><span>finish<wbr/>Page</span><a href="#finishpage" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -370,7 +451,31 @@ current page-based counter values internally.</p>
 </div></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1441">src/vivliostyle/counters.ts:1441</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2001">src/vivliostyle/counters.ts:2001</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="finishpageafterlastpage"><span>finish<wbr/>Page<wbr/>After<wbr/>Last<wbr/>Page</span><a href="#finishpageafterlastpage" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="finishpageafterlastpage-1"><span class="tsd-kind-call-signature">finishPageAfterLastPage</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">viewport</span><span class="tsd-signature-symbol">:</span> <a href="vgen.Viewport.html" class="tsd-signature-type tsd-kind-class">Viewport</a><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">pageContainer</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Element</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">deferOtherPages</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span><a href="#finishpageafterlastpage-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-comment tsd-typography"><p>Write the values that finishLastPage() writes into a page laid out after
+the last page has been finished, e.g. a page laid out again for a
+target-counter() reference on it, which would otherwise keep the
+placeholder values (Issue #2310). If the number of pages has changed
+since then, write them into all pages, or, with <code>deferOtherPages</code>, only
+into this page and leave the other pages to updateFinishedPages(), e.g.
+while a sequence of pages is laid out again and the number of pages
+changes with each of them.</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">viewport</span>: <a href="vgen.Viewport.html" class="tsd-signature-type tsd-kind-class">Viewport</a></span></li>
+<li><span><span class="tsd-kind-parameter">pageContainer</span>: <span class="tsd-signature-type">Element</span></span></li>
+<li><span><span class="tsd-kind-parameter">deferOtherPages</span>: <span class="tsd-signature-type">boolean</span><span class="tsd-signature-symbol"> = false</span></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2811">src/vivliostyle/counters.ts:2811</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="forcesetpagecounter"><span>force<wbr/>Set<wbr/>Page<wbr/>Counter</span><a href="#forcesetpagecounter" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -385,7 +490,23 @@ current page-based counter values internally.</p>
 <li><span><span class="tsd-kind-parameter">pageNumber</span>: <span class="tsd-signature-type">number</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1165">src/vivliostyle/counters.ts:1165</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1510">src/vivliostyle/counters.ts:1510</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="getcompletetargettext"><span>get<wbr/>Complete<wbr/>Target<wbr/>Text</span><a href="#getcompletetargettext" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="getcompletetargettext-1"><span class="tsd-kind-call-signature">getCompleteTargetText</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">id</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">pseudoElement</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">}</span><a href="#getcompletetargettext-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-comment tsd-typography"><p>The complete text of a target, recorded from a fragment that holds the
+whole element or completed from all its fragments, or null.</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">id</span>: <span class="tsd-signature-type">string</span></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">pseudoElement</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">}</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1967">src/vivliostyle/counters.ts:1967</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getexprcontentlistener"><span>get<wbr/>Expr<wbr/>Content<wbr/>Listener</span><a href="#getexprcontentlistener" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -394,7 +515,27 @@ current page-based counter values internally.</p>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <a href="../modules/types.Vtree.html" class="tsd-signature-type tsd-kind-namespace">Vtree</a><span class="tsd-signature-symbol">.</span><a href="../types/types.Vtree.ExprContentListener.html" class="tsd-signature-type tsd-kind-type-alias">ExprContentListener</a></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L2072">src/vivliostyle/counters.ts:2072</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2681">src/vivliostyle/counters.ts:2681</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="getfinishedpagecounters"><span>get<wbr/>Finished<wbr/>Page<wbr/>Counters</span><a href="#getfinishedpagecounters" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="getfinishedpagecounters-1"><span class="tsd-kind-call-signature">getFinishedPageCounters</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">page</span><span class="tsd-signature-symbol">:</span> <a href="vtree.Page.html" class="tsd-signature-type tsd-kind-class">Page</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <a href="../types/css-cascade.CounterValues.html" class="tsd-signature-type tsd-kind-type-alias">CounterValues</a><a href="#getfinishedpagecounters-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-comment tsd-typography"><p>Returns the page-based counter values of a finished page, including the
+page's own</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">page</span>: <a href="vtree.Page.html" class="tsd-signature-type tsd-kind-class">Page</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <a href="../types/css-cascade.CounterValues.html" class="tsd-signature-type tsd-kind-type-alias">CounterValues</a></h4>
+<div class="tsd-comment tsd-typography">
+<div class="tsd-tag-page">
+<h4 class="tsd-anchor-link" id="page">Page<a href="#page" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><p>counter resets, sets, and increments.</p>
+</div></div><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2455">src/vivliostyle/counters.ts:2455</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getorcreatenamedstringpagecounterexpr"><span>get<wbr/>Or<wbr/>Create<wbr/>Named<wbr/>String<wbr/>Page<wbr/>Counter<wbr/>Expr</span><a href="#getorcreatenamedstringpagecounterexpr" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -419,7 +560,7 @@ re-renders.</p>
 <li><span><span class="tsd-kind-parameter">format</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">p1</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <span class="tsd-signature-type">string</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a href="exprs.Val.html" class="tsd-signature-type tsd-kind-class">Val</a></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L2016">src/vivliostyle/counters.ts:2016</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2623">src/vivliostyle/counters.ts:2623</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getpagecounterformat"><span>get<wbr/>Page<wbr/>Counter<wbr/>Format</span><a href="#getpagecounterformat" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -435,7 +576,7 @@ null if it is not a registered page counter (Issue #1997).</p>
 <li><span><span class="tsd-kind-parameter">expr</span>: <a href="exprs.Val.html" class="tsd-signature-type tsd-kind-class">Val</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">p1</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <span class="tsd-signature-type">string</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L2002">src/vivliostyle/counters.ts:2002</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2609">src/vivliostyle/counters.ts:2609</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getpagecountersforoffset"><span>get<wbr/>Page<wbr/>Counters<wbr/>For<wbr/>Offset</span><a href="#getpagecountersforoffset" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -453,7 +594,82 @@ such page has been finished yet (Issue #1997).</p>
 <li><span><span class="tsd-kind-parameter">offset</span>: <span class="tsd-signature-type">number</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <a href="../types/css-cascade.CounterValues.html" class="tsd-signature-type tsd-kind-type-alias">CounterValues</a></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1621">src/vivliostyle/counters.ts:1621</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2196">src/vivliostyle/counters.ts:2196</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="gettargetpagecontrolledcounternames"><span>get<wbr/>Target<wbr/>Page<wbr/>Controlled<wbr/>Counter<wbr/>Names</span><a href="#gettargetpagecontrolledcounternames" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="gettargetpagecontrolledcounternames-1"><span class="tsd-kind-call-signature">getTargetPageControlledCounterNames</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">id</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">key</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <span class="tsd-signature-type">boolean</span> <span class="tsd-signature-symbol">}</span><a href="#gettargetpagecontrolledcounternames-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-comment tsd-typography"><p>The page-controlled counter names of the page of a target: those of the
+current page if the target is laid out on it, or else those of the page
+where it was laid out.</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">id</span>: <span class="tsd-signature-type">string</span></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">key</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <span class="tsd-signature-type">boolean</span> <span class="tsd-signature-symbol">}</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1310">src/vivliostyle/counters.ts:1310</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="gettargetpagecounters"><span>get<wbr/>Target<wbr/>Page<wbr/>Counters</span><a href="#gettargetpagecounters" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="gettargetpagecounters-1"><span class="tsd-kind-call-signature">getTargetPageCounters</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">transformedId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <a href="../types/css-cascade.CounterValues.html" class="tsd-signature-type tsd-kind-type-alias">CounterValues</a><a href="#gettargetpagecounters-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-comment tsd-typography"><p>Returns page-based counter values for an element with the specified ID.
+Returns null if the element has not been laid out yet.</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">transformedId</span>: <span class="tsd-signature-type">string</span></span>
+<div class="tsd-comment tsd-typography"><p>ID transformed by DocumentURLTransformer to handle a
+reference across multiple source documents</p>
+</div></li></ul></div>
+<h4 class="tsd-returns-title">Returns <a href="../types/css-cascade.CounterValues.html" class="tsd-signature-type tsd-kind-type-alias">CounterValues</a></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1327">src/vivliostyle/counters.ts:1327</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="gettargetpagedoccounters"><span>get<wbr/>Target<wbr/>Page<wbr/>Doc<wbr/>Counters</span><a href="#gettargetpagedoccounters" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="gettargetpagedoccounters-1"><span class="tsd-kind-call-signature">getTargetPageDocCounters</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">transformedId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <a href="../types/css-cascade.CounterValues.html" class="tsd-signature-type tsd-kind-type-alias">CounterValues</a><a href="#gettargetpagedoccounters-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-comment tsd-typography"><p>Returns document counter snapshot at the start of the page where the
+target element was laid out. Returns null if the element has not been
+laid out yet.</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">transformedId</span>: <span class="tsd-signature-type">string</span></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <a href="../types/css-cascade.CounterValues.html" class="tsd-signature-type tsd-kind-type-alias">CounterValues</a></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1342">src/vivliostyle/counters.ts:1342</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="gettargetpagetext"><span>get<wbr/>Target<wbr/>Page<wbr/>Text</span><a href="#gettargetpagetext" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="gettargetpagetext-1"><span class="tsd-kind-call-signature">getTargetPageText</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">transformedId</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span> <span class="tsd-kind-parameter">pseudoElement</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><a href="#gettargetpagetext-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-comment tsd-typography"><p>Returns page-based text content for an element with the specified ID.
+Returns null if the element has not been laid out yet.</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">transformedId</span>: <span class="tsd-signature-type">string</span></span>
+<div class="tsd-comment tsd-typography"><p>ID transformed by DocumentURLTransformer to handle a
+reference across multiple source documents</p>
+</div></li>
+<li><span><span class="tsd-kind-parameter">pseudoElement</span>: <span class="tsd-signature-type">string</span></span>
+<div class="tsd-comment tsd-typography"><p>Pseudo-element to extract text from (content, before, after, first-letter, marker)</p>
+</div></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1359">src/vivliostyle/counters.ts:1359</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getunresolvedrefstopage"><span>get<wbr/>Unresolved<wbr/>Refs<wbr/>To<wbr/>Page</span><a href="#getunresolvedrefstopage" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -468,7 +684,7 @@ such page has been finished yet (Issue #1997).</p>
 <li><span><span class="tsd-kind-parameter">page</span>: <a href="vtree.Page.html" class="tsd-signature-type tsd-kind-class">Page</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-symbol">{</span><br/>    <span class="tsd-kind-property">pageCounters</span><span class="tsd-signature-symbol">:</span> <a href="../types/css-cascade.CounterValues.html" class="tsd-signature-type tsd-kind-type-alias">CounterValues</a><span class="tsd-signature-symbol">;</span><br/>    <span class="tsd-kind-property">pageIndex</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">;</span><br/>    <span class="tsd-kind-property">refs</span><span class="tsd-signature-symbol">:</span> <a href="counters.TargetCounterReference.html" class="tsd-signature-type tsd-kind-class">TargetCounterReference</a><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">;</span><br/>    <span class="tsd-kind-property">spineIndex</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">;</span><br/><span class="tsd-signature-symbol">}</span><span class="tsd-signature-symbol">[]</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1921">src/vivliostyle/counters.ts:1921</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2528">src/vivliostyle/counters.ts:2528</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="hasbookmarks"><span>has<wbr/>Bookmarks</span><a href="#hasbookmarks" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -477,7 +693,7 @@ such page has been finished yet (Issue #1997).</p>
 <div class="tsd-description">
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1096">src/vivliostyle/counters.ts:1096</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1221">src/vivliostyle/counters.ts:1221</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="ispagecontrolledcounter"><span>is<wbr/>Page<wbr/>Controlled<wbr/>Counter</span><a href="#ispagecontrolledcounter" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -490,7 +706,7 @@ such page has been finished yet (Issue #1997).</p>
 <li><span><span class="tsd-kind-parameter">name</span>: <span class="tsd-signature-type">string</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1150">src/vivliostyle/counters.ts:1150</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1275">src/vivliostyle/counters.ts:1275</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="isreferencetracked"><span>is<wbr/>Reference<wbr/>Tracked</span><a href="#isreferencetracked" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -503,21 +719,7 @@ such page has been finished yet (Issue #1997).</p>
 <li><span><span class="tsd-kind-parameter">ref</span>: <a href="counters.TargetCounterReference.html" class="tsd-signature-type tsd-kind-class">TargetCounterReference</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1562">src/vivliostyle/counters.ts:1562</a></li></ul></aside></div></li></ul></section>
-<section class="tsd-panel tsd-member">
-<h3 class="tsd-anchor-link" id="movetargetearlierafterpagebreak"><span>move<wbr/>Target<wbr/>Earlier<wbr/>After<wbr/>Page<wbr/>Break</span><a href="#movetargetearlierafterpagebreak" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
-<ul class="tsd-signatures">
-<li class="">
-<div class="tsd-signature tsd-anchor-link" id="movetargetearlierafterpagebreak-1"><span class="tsd-kind-call-signature">moveTargetEarlierAfterPageBreak</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">id</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">,</span> <span class="tsd-kind-parameter">pageIndex</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><a href="#movetargetearlierafterpagebreak-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
-<div class="tsd-description">
-<div class="tsd-parameters">
-<h4 class="tsd-parameters-title">Parameters</h4>
-<ul class="tsd-parameter-list">
-<li><span><span class="tsd-kind-parameter">id</span>: <span class="tsd-signature-type">string</span></span></li>
-<li><span><span class="tsd-kind-parameter">pageIndex</span>: <span class="tsd-signature-type">number</span></span></li></ul></div>
-<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
-<ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L2234">src/vivliostyle/counters.ts:2234</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2141">src/vivliostyle/counters.ts:2141</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="poppagecounters"><span>pop<wbr/>Page<wbr/>Counters</span><a href="#poppagecounters" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -528,7 +730,7 @@ such page has been finished yet (Issue #1997).</p>
 </div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1388">src/vivliostyle/counters.ts:1388</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1733">src/vivliostyle/counters.ts:1733</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="popreferencestosolve"><span>pop<wbr/>References<wbr/>To<wbr/>Solve</span><a href="#popreferencestosolve" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -539,7 +741,7 @@ such page has been finished yet (Issue #1997).</p>
 </div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1982">src/vivliostyle/counters.ts:1982</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2589">src/vivliostyle/counters.ts:2589</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="pushpagecounters"><span>push<wbr/>Page<wbr/>Counters</span><a href="#pushpagecounters" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -555,7 +757,7 @@ in. The saved counter values can be restored by popPageCounters method.</p>
 <li><span><span class="tsd-kind-parameter">counters</span>: <a href="../types/css-cascade.CounterValues.html" class="tsd-signature-type tsd-kind-type-alias">CounterValues</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1380">src/vivliostyle/counters.ts:1380</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1725">src/vivliostyle/counters.ts:1725</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="pushreferencestosolve"><span>push<wbr/>References<wbr/>To<wbr/>Solve</span><a href="#pushreferencestosolve" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -571,7 +773,7 @@ The saved references can be restored by popReferencesToSolve method.</p>
 <li><span><span class="tsd-kind-parameter">refs</span>: <a href="counters.TargetCounterReference.html" class="tsd-signature-type tsd-kind-class">TargetCounterReference</a><span class="tsd-signature-symbol">[]</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1974">src/vivliostyle/counters.ts:1974</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2581">src/vivliostyle/counters.ts:2581</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="registerpagecounterexpr"><span>register<wbr/>Page<wbr/>Counter<wbr/>Expr</span><a href="#registerpagecounterexpr" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -586,7 +788,7 @@ The saved references can be restored by popReferencesToSolve method.</p>
 <li><span><span class="tsd-kind-parameter">expr</span>: <a href="exprs.Val.html" class="tsd-signature-type tsd-kind-class">Val</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1986">src/vivliostyle/counters.ts:1986</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2593">src/vivliostyle/counters.ts:2593</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="registertargetcounterexpr"><span>register<wbr/>Target<wbr/>Counter<wbr/>Expr</span><a href="#registertargetcounterexpr" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -602,7 +804,7 @@ The saved references can be restored by popReferencesToSolve method.</p>
 <li><span><span class="tsd-kind-parameter">transformedId</span>: <span class="tsd-signature-type">string</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L2055">src/vivliostyle/counters.ts:2055</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2662">src/vivliostyle/counters.ts:2662</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="registertargettextexpr"><span>register<wbr/>Target<wbr/>Text<wbr/>Expr</span><a href="#registertargettextexpr" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -617,7 +819,7 @@ The saved references can be restored by popReferencesToSolve method.</p>
 <li><span><span class="tsd-kind-parameter">transformedId</span>: <span class="tsd-signature-type">string</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L2064">src/vivliostyle/counters.ts:2064</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2672">src/vivliostyle/counters.ts:2672</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="resolvereference"><span>resolve<wbr/>Reference</span><a href="#resolvereference" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -632,7 +834,7 @@ The saved references can be restored by popReferencesToSolve method.</p>
 <li><span><span class="tsd-kind-parameter">id</span>: <span class="tsd-signature-type">string</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1395">src/vivliostyle/counters.ts:1395</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1740">src/vivliostyle/counters.ts:1740</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="savereferenceofcurrentpage"><span>save<wbr/>Reference<wbr/>Of<wbr/>Current<wbr/>Page</span><a href="#savereferenceofcurrentpage" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -650,7 +852,7 @@ The saved references can be restored by popReferencesToSolve method.</p>
 </div></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1428">src/vivliostyle/counters.ts:1428</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1773">src/vivliostyle/counters.ts:1773</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="setbookmark"><span>set<wbr/>Bookmark</span><a href="#setbookmark" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -667,7 +869,7 @@ document <code>docURL</code>.</p>
 <li><span><span class="tsd-kind-parameter">bookmark</span>: <a href="../types/counters.Bookmark.html" class="tsd-signature-type tsd-kind-type-alias">Bookmark</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1072">src/vivliostyle/counters.ts:1072</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1197">src/vivliostyle/counters.ts:1197</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="setcurrentpage"><span>set<wbr/>Current<wbr/>Page</span><a href="#setcurrentpage" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -680,7 +882,7 @@ document <code>docURL</code>.</p>
 <li><span><span class="tsd-kind-parameter">page</span>: <a href="vtree.Page.html" class="tsd-signature-type tsd-kind-class">Page</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1114">src/vivliostyle/counters.ts:1114</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1239">src/vivliostyle/counters.ts:1239</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="setcurrentpagedoccounters"><span>set<wbr/>Current<wbr/>Page<wbr/>Doc<wbr/>Counters</span><a href="#setcurrentpagedoccounters" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -695,7 +897,25 @@ document <code>docURL</code>.</p>
 <li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">changeTypes</span>: <span class="tsd-signature-symbol">{</span> <span class="tsd-signature-symbol">[</span><span class="tsd-kind-index-signature">key</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">]:</span> <span class="tsd-signature-type">&quot;set&quot;</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">&quot;reset&quot;</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">&quot;increment&quot;</span> <span class="tsd-signature-symbol">}</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1118">src/vivliostyle/counters.ts:1118</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1243">src/vivliostyle/counters.ts:1243</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="setcurrentspinepageoffset"><span>set<wbr/>Current<wbr/>Spine<wbr/>Page<wbr/>Offset</span><a href="#setcurrentspinepageoffset" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="setcurrentspinepageoffset-1"><span class="tsd-kind-call-signature">setCurrentSpinePageOffset</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">offset</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span><a href="#setcurrentspinepageoffset-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-comment tsd-typography"><p>Set the index in the publication of the first page of the spine item
+whose page is laid out next, or null if it is not known (e.g. a preceding
+spine item is not laid out yet). Applies to the layout constraint of the
+page and to finishPage.</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">offset</span>: <span class="tsd-signature-type">number</span></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2931">src/vivliostyle/counters.ts:2931</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="setpagecontrolledcounternames"><span>set<wbr/>Page<wbr/>Controlled<wbr/>Counter<wbr/>Names</span><a href="#setpagecontrolledcounternames" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -708,7 +928,36 @@ document <code>docURL</code>.</p>
 <li><span><span class="tsd-kind-parameter">names</span>: <span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">[]</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1140">src/vivliostyle/counters.ts:1140</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1265">src/vivliostyle/counters.ts:1265</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="takechangedtargettextids"><span>take<wbr/>Changed<wbr/>Target<wbr/>Text<wbr/>Ids</span><a href="#takechangedtargettextids" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="takechangedtargettextids-1"><span class="tsd-kind-call-signature">takeChangedTargetTextIds</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Set</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">&gt;</span><a href="#takechangedtargettextids-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-comment tsd-typography"><p>Return and clear the targets whose text for target-text() changed when it
+was completed from the following fragments of a split target. The
+references laid out with the text of the first fragment need to be
+updated.</p>
+</div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Set</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1981">src/vivliostyle/counters.ts:1981</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="taketargetmoved"><span>take<wbr/>Target<wbr/>Moved</span><a href="#taketargetmoved" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="taketargetmoved-1"><span class="tsd-kind-call-signature">takeTargetMoved</span><span class="tsd-signature-symbol">()</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">boolean</span><a href="#taketargetmoved-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-comment tsd-typography"><p>Returns if a target moved to the page finished last, e.g. after it was
+held on another page, and clears the flag. The references to the target
+are to be resolved again even if the page has been processed
+(Issue #2355). Not for a target that has moved earlier while held, which
+would go back and forth between pages forever.</p>
+</div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2980">src/vivliostyle/counters.ts:2980</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="unresolvereferencesfortargets"><span>unresolve<wbr/>References<wbr/>For<wbr/>Targets</span><a href="#unresolvereferencesfortargets" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -721,7 +970,24 @@ document <code>docURL</code>.</p>
 <li><span><span class="tsd-kind-parameter">targetIds</span>: <span class="tsd-signature-type">Iterable</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">&gt;</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L2253">src/vivliostyle/counters.ts:2253</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L3002">src/vivliostyle/counters.ts:3002</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="updatefinishedpages"><span>update<wbr/>Finished<wbr/>Pages</span><a href="#updatefinishedpages" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="updatefinishedpages-1"><span class="tsd-kind-call-signature">updateFinishedPages</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">viewport</span><span class="tsd-signature-symbol">:</span> <a href="vgen.Viewport.html" class="tsd-signature-type tsd-kind-class">Viewport</a><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span><a href="#updatefinishedpages-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-comment tsd-typography"><p>Write the final values into all pages if the number of pages has changed
+since finishLastPage(), e.g. after the pages deferred by
+finishPageAfterLastPage() have been laid out.</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">viewport</span>: <a href="vgen.Viewport.html" class="tsd-signature-type tsd-kind-class">Viewport</a></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2835">src/vivliostyle/counters.ts:2835</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="updatepagecounternodesinpages"><span>update<wbr/>Page<wbr/>Counter<wbr/>Nodes<wbr/>In<wbr/>Pages</span><a href="#updatepagecounternodesinpages" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -742,7 +1008,7 @@ page-start counters as a fallback for pages without a finished snapshot.</p>
 <li><span><span class="tsd-kind-parameter">pageDelta</span>: <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol"> = 0</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1861">src/vivliostyle/counters.ts:1861</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2468">src/vivliostyle/counters.ts:2468</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="updatepagecounters"><span>update<wbr/>Page<wbr/>Counters</span><a href="#updatepagecounters" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -760,7 +1026,30 @@ page.</p>
 <li><span><span class="tsd-kind-parameter">context</span>: <a href="exprs.Context.html" class="tsd-signature-type tsd-kind-class">Context</a></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1179">src/vivliostyle/counters.ts:1179</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1524">src/vivliostyle/counters.ts:1524</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="updaterunningelementvalues"><span>update<wbr/>Running<wbr/>Element<wbr/>Values</span><a href="#updaterunningelementvalues" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="updaterunningelementvalues-1"><span class="tsd-kind-call-signature">updateRunningElementValues</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">root</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Element</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span><a href="#updaterunningelementvalues-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-comment tsd-typography"><p>Write the values of target-counter() and target-text() of the targets
+laid out so far into the running elements in the margin boxes of the
+page being laid out, before the margin boxes are sized. A running element
+in a margin box is a copy of the element laid out earlier, e.g. before
+its target on the same page, and the values written into it later (see
+writeFinalPageValues()) may not fit in the size of the margin box. The
+references are recorded for the page, as for those laid out in it, so
+that the page is laid out again when a target is laid out or moves.
+(Issue #2342)</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">root</span>: <span class="tsd-signature-type">Element</span></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L1467">src/vivliostyle/counters.ts:1467</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="updatetargetcounternodesinpages"><span>update<wbr/>Target<wbr/>Counter<wbr/>Nodes<wbr/>In<wbr/>Pages</span><a href="#updatetargetcounternodesinpages" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -777,12 +1066,30 @@ update their text content from the current pageCountersById snapshots.</p>
 <li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">changedTargetIds</span>: <span class="tsd-signature-type">Set</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">&gt;</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Set</span><span class="tsd-signature-symbol">&lt;</span><a href="vtree.Page.html" class="tsd-signature-type tsd-kind-class">Page</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1739">src/vivliostyle/counters.ts:1739</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2323">src/vivliostyle/counters.ts:2323</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="updatetargetspinepageoffsets"><span>update<wbr/>Target<wbr/>Spine<wbr/>Page<wbr/>Offsets</span><a href="#updatetargetspinepageoffsets" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="updatetargetspinepageoffsets-1"><span class="tsd-kind-call-signature">updateTargetSpinePageOffsets</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">getSpinePageOffset</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">spineIndex</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">void</span><a href="#updatetargetspinepageoffsets-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-comment tsd-typography"><p>Apply the growth of preceding spine items to the recorded target pages:
+a target whose spine item now starts later has moved later. Only the
+growth that a recorded offset does not include yet is applied, since an
+offset also counts pending pages (Issue #2308).</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">getSpinePageOffset</span>: <span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">spineIndex</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">)</span> <span class="tsd-signature-symbol">=&gt;</span> <span class="tsd-signature-type">number</span></span></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">void</span></h4><aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2905">src/vivliostyle/counters.ts:2905</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="updatetargettextnodesinpages"><span>update<wbr/>Target<wbr/>Text<wbr/>Nodes<wbr/>In<wbr/>Pages</span><a href="#updatetargettextnodesinpages" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
 <li class="">
-<div class="tsd-signature tsd-anchor-link" id="updatetargettextnodesinpages-1"><span class="tsd-kind-call-signature">updateTargetTextNodesInPages</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">pages</span><span class="tsd-signature-symbol">:</span> <a href="vtree.Page.html" class="tsd-signature-type tsd-kind-class">Page</a><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">changedTargetIds</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">Set</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Set</span><span class="tsd-signature-symbol">&lt;</span><a href="vtree.Page.html" class="tsd-signature-type tsd-kind-class">Page</a><span class="tsd-signature-symbol">&gt;</span><a href="#updatetargettextnodesinpages-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-signature tsd-anchor-link" id="updatetargettextnodesinpages-1"><span class="tsd-kind-call-signature">updateTargetTextNodesInPages</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">pages</span><span class="tsd-signature-symbol">:</span> <a href="vtree.Page.html" class="tsd-signature-type tsd-kind-class">Page</a><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">changedTargetIds</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">Set</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/>    <span class="tsd-kind-parameter">onlyTargetIds</span><span class="tsd-signature-symbol">?:</span> <span class="tsd-signature-type">Set</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Set</span><span class="tsd-signature-symbol">&lt;</span><a href="vtree.Page.html" class="tsd-signature-type tsd-kind-class">Page</a><span class="tsd-signature-symbol">&gt;</span><a href="#updatetargettextnodesinpages-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
 <div class="tsd-description">
 <div class="tsd-comment tsd-typography"><p>Update target-text() nodes retained outside a rebuilt spine suffix.</p>
 </div>
@@ -790,10 +1097,11 @@ update their text content from the current pageCountersById snapshots.</p>
 <h4 class="tsd-parameters-title">Parameters</h4>
 <ul class="tsd-parameter-list">
 <li><span><span class="tsd-kind-parameter">pages</span>: <a href="vtree.Page.html" class="tsd-signature-type tsd-kind-class">Page</a><span class="tsd-signature-symbol">[]</span></span></li>
-<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">changedTargetIds</span>: <span class="tsd-signature-type">Set</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">&gt;</span></span></li></ul></div>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">changedTargetIds</span>: <span class="tsd-signature-type">Set</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">&gt;</span></span></li>
+<li><span><code class="tsd-tag">Optional</code><span class="tsd-kind-parameter">onlyTargetIds</span>: <span class="tsd-signature-type">Set</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">string</span><span class="tsd-signature-symbol">&gt;</span></span></li></ul></div>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Set</span><span class="tsd-signature-symbol">&lt;</span><a href="vtree.Page.html" class="tsd-signature-type tsd-kind-class">Page</a><span class="tsd-signature-symbol">&gt;</span></h4><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/13859c511bc14571cae9a82fb62132a194130c50/packages/core/src/vivliostyle/counters.ts#L1768">src/vivliostyle/counters.ts:1768</a></li></ul></aside></div></li></ul></section></section></details></div>
+<li>Defined in <a href="https://github.com/vivliostyle/vivliostyle.js/blob/9fdb2a636d1e67755ca19a493f968d1aabe43b69/packages/core/src/vivliostyle/counters.ts#L2351">src/vivliostyle/counters.ts:2351</a></li></ul></aside></div></li></ul></section></section></details></div>
 <div class="col-sidebar">
 <div class="page-menu">
 <div class="tsd-navigation settings">
@@ -812,9 +1120,9 @@ update their text content from the current pageCountersById snapshots.</p>
 <details open class="tsd-accordion tsd-page-navigation-section"><summary class="tsd-accordion-summary" data-key="section-Constructors"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>Constructors</summary>
 <div><a href="#constructor"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Constructor"><use href="../assets/icons.svg#icon-512"></use></svg><span>constructor</span></a></div></details>
 <details open class="tsd-accordion tsd-page-navigation-section"><summary class="tsd-accordion-summary" data-key="section-Properties"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>Properties</summary>
-<div><a href="#bookmarksbydocurl"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>bookmarks<wbr/>By<wbr/>Doc<wbr/>URL</span></a><a href="#bookmarksversion"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>bookmarks<wbr/>Version</span></a><a href="#countersbyid"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>counters<wbr/>By<wbr/>Id</span></a><a href="#currentpage"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>current<wbr/>Page</span></a><a href="#currentpagecounters"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>current<wbr/>Page<wbr/>Counters</span></a><a href="#currentpagecountersstack"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>current<wbr/>Page<wbr/>Counters<wbr/>Stack</span></a><a href="#currentpagedoccounterchanges"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>current<wbr/>Page<wbr/>Doc<wbr/>Counter<wbr/>Changes</span></a><a href="#currentpagedoccounterchangetypes"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>current<wbr/>Page<wbr/>Doc<wbr/>Counter<wbr/>Change<wbr/>Types</span></a><a href="#currentpagedoccounters"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>current<wbr/>Page<wbr/>Doc<wbr/>Counters</span></a><a href="#documenturltransformer"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>document<wbr/>URL<wbr/>Transformer</span></a><a href="#hasdeferrednamedstrings"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>has<wbr/>Deferred<wbr/>Named<wbr/>Strings</span></a><a href="#namedstringpagecounterexprmap"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>named<wbr/>String<wbr/>Page<wbr/>Counter<wbr/>Expr<wbr/>Map</span></a><a href="#namedstringpagesnapshots"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>named<wbr/>String<wbr/>Page<wbr/>Snapshots</span></a><a href="#newreferencesofcurrentpage"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>new<wbr/>References<wbr/>Of<wbr/>Current<wbr/>Page</span></a><a href="#pagecontrolledcounternames"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>page<wbr/>Controlled<wbr/>Counter<wbr/>Names</span></a><a href="#pagecountersbeforeoverride"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>page<wbr/>Counters<wbr/>Before<wbr/>Override</span></a><a href="#pagecountersbyid"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>page<wbr/>Counters<wbr/>By<wbr/>Id</span></a><a href="#pagedoccountersbyid"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>page<wbr/>Doc<wbr/>Counters<wbr/>By<wbr/>Id</span></a><a href="#pageindicesbyid"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>page<wbr/>Indices<wbr/>By<wbr/>Id</span></a><a href="#pagetextbyid"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>page<wbr/>Text<wbr/>By<wbr/>Id</span></a><a href="#previouspagecounters"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>previous<wbr/>Page<wbr/>Counters</span></a><a href="#previouspagedoccounters"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>previous<wbr/>Page<wbr/>Doc<wbr/>Counters</span></a><a href="#referencestosolve"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>references<wbr/>To<wbr/>Solve</span></a><a href="#referencestosolvestack"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>references<wbr/>To<wbr/>Solve<wbr/>Stack</span></a><a href="#resolvedreferences"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>resolved<wbr/>References</span></a><a href="#unresolvedreferences"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>unresolved<wbr/>References</span></a></div></details>
+<div><a href="#bookmarksbydocurl"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>bookmarks<wbr/>By<wbr/>Doc<wbr/>URL</span></a><a href="#bookmarksversion"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>bookmarks<wbr/>Version</span></a><a href="#countersbyid"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>counters<wbr/>By<wbr/>Id</span></a><a href="#currentpage"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>current<wbr/>Page</span></a><a href="#currentpagecounters"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>current<wbr/>Page<wbr/>Counters</span></a><a href="#currentpagecountersstack"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>current<wbr/>Page<wbr/>Counters<wbr/>Stack</span></a><a href="#currentpagedoccounterchanges"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>current<wbr/>Page<wbr/>Doc<wbr/>Counter<wbr/>Changes</span></a><a href="#currentpagedoccounterchangetypes"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>current<wbr/>Page<wbr/>Doc<wbr/>Counter<wbr/>Change<wbr/>Types</span></a><a href="#currentpagedoccounters"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>current<wbr/>Page<wbr/>Doc<wbr/>Counters</span></a><a href="#documenturltransformer"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>document<wbr/>URL<wbr/>Transformer</span></a><a href="#hasdeferrednamedstrings"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>has<wbr/>Deferred<wbr/>Named<wbr/>Strings</span></a><a href="#namedstringpagecounterexprmap"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>named<wbr/>String<wbr/>Page<wbr/>Counter<wbr/>Expr<wbr/>Map</span></a><a href="#namedstringpagesnapshots"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>named<wbr/>String<wbr/>Page<wbr/>Snapshots</span></a><a href="#newreferencesofcurrentpage"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>new<wbr/>References<wbr/>Of<wbr/>Current<wbr/>Page</span></a><a href="#pagecontainerlookup"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>page<wbr/>Container<wbr/>Lookup</span></a><a href="#pagecontrolledcounternames"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>page<wbr/>Controlled<wbr/>Counter<wbr/>Names</span></a><a href="#pagecontrolledcounternamesbyid"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>page<wbr/>Controlled<wbr/>Counter<wbr/>Names<wbr/>By<wbr/>Id</span></a><a href="#pagecountersbeforeoverride"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>page<wbr/>Counters<wbr/>Before<wbr/>Override</span></a><a href="#pagecountersbyid"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>page<wbr/>Counters<wbr/>By<wbr/>Id</span></a><a href="#pagedoccountersbyid"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>page<wbr/>Doc<wbr/>Counters<wbr/>By<wbr/>Id</span></a><a href="#pageindicesbyid"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>page<wbr/>Indices<wbr/>By<wbr/>Id</span></a><a href="#pagetextbyid"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>page<wbr/>Text<wbr/>By<wbr/>Id</span></a><a href="#previouspagecounters"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>previous<wbr/>Page<wbr/>Counters</span></a><a href="#previouspagedoccounters"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>previous<wbr/>Page<wbr/>Doc<wbr/>Counters</span></a><a href="#referencestosolve"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>references<wbr/>To<wbr/>Solve</span></a><a href="#referencestosolvestack"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>references<wbr/>To<wbr/>Solve<wbr/>Stack</span></a><a href="#resolvedreferences"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>resolved<wbr/>References</span></a><a href="#runningvalueexprs"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>running<wbr/>Value<wbr/>Exprs</span></a><a href="#targetvalueexprs"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>target<wbr/>Value<wbr/>Exprs</span></a><a href="#unresolvedreferences"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>unresolved<wbr/>References</span></a></div></details>
 <details open class="tsd-accordion tsd-page-navigation-section"><summary class="tsd-accordion-summary" data-key="section-Methods"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>Methods</summary>
-<div><a href="#adjustpagecountersoflaterspines"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>adjust<wbr/>Page<wbr/>Counters<wbr/>Of<wbr/>Later<wbr/>Spines</span></a><a href="#createcounterlistener"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Counter<wbr/>Listener</span></a><a href="#createcounterresolver"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Counter<wbr/>Resolver</span></a><a href="#createlayoutconstraint"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Layout<wbr/>Constraint</span></a><a href="#discardreferencesfrompage"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>discard<wbr/>References<wbr/>From<wbr/>Page</span></a><a href="#discardreferencesfromspine"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>discard<wbr/>References<wbr/>From<wbr/>Spine</span></a><a href="#finishlastpage"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>finish<wbr/>Last<wbr/>Page</span></a><a href="#finishpage"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>finish<wbr/>Page</span></a><a href="#forcesetpagecounter"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>force<wbr/>Set<wbr/>Page<wbr/>Counter</span></a><a href="#getexprcontentlistener"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Expr<wbr/>Content<wbr/>Listener</span></a><a href="#getorcreatenamedstringpagecounterexpr"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Or<wbr/>Create<wbr/>Named<wbr/>String<wbr/>Page<wbr/>Counter<wbr/>Expr</span></a><a href="#getpagecounterformat"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Page<wbr/>Counter<wbr/>Format</span></a><a href="#getpagecountersforoffset"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Page<wbr/>Counters<wbr/>For<wbr/>Offset</span></a><a href="#getunresolvedrefstopage"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Unresolved<wbr/>Refs<wbr/>To<wbr/>Page</span></a><a href="#hasbookmarks"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>has<wbr/>Bookmarks</span></a><a href="#ispagecontrolledcounter"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Page<wbr/>Controlled<wbr/>Counter</span></a><a href="#isreferencetracked"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Reference<wbr/>Tracked</span></a><a href="#movetargetearlierafterpagebreak"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>move<wbr/>Target<wbr/>Earlier<wbr/>After<wbr/>Page<wbr/>Break</span></a><a href="#poppagecounters"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>pop<wbr/>Page<wbr/>Counters</span></a><a href="#popreferencestosolve"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>pop<wbr/>References<wbr/>To<wbr/>Solve</span></a><a href="#pushpagecounters"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>push<wbr/>Page<wbr/>Counters</span></a><a href="#pushreferencestosolve"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>push<wbr/>References<wbr/>To<wbr/>Solve</span></a><a href="#registerpagecounterexpr"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>register<wbr/>Page<wbr/>Counter<wbr/>Expr</span></a><a href="#registertargetcounterexpr"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>register<wbr/>Target<wbr/>Counter<wbr/>Expr</span></a><a href="#registertargettextexpr"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>register<wbr/>Target<wbr/>Text<wbr/>Expr</span></a><a href="#resolvereference"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>resolve<wbr/>Reference</span></a><a href="#savereferenceofcurrentpage"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>save<wbr/>Reference<wbr/>Of<wbr/>Current<wbr/>Page</span></a><a href="#setbookmark"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>set<wbr/>Bookmark</span></a><a href="#setcurrentpage"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>set<wbr/>Current<wbr/>Page</span></a><a href="#setcurrentpagedoccounters"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>set<wbr/>Current<wbr/>Page<wbr/>Doc<wbr/>Counters</span></a><a href="#setpagecontrolledcounternames"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>set<wbr/>Page<wbr/>Controlled<wbr/>Counter<wbr/>Names</span></a><a href="#unresolvereferencesfortargets"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>unresolve<wbr/>References<wbr/>For<wbr/>Targets</span></a><a href="#updatepagecounternodesinpages"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>update<wbr/>Page<wbr/>Counter<wbr/>Nodes<wbr/>In<wbr/>Pages</span></a><a href="#updatepagecounters"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>update<wbr/>Page<wbr/>Counters</span></a><a href="#updatetargetcounternodesinpages"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>update<wbr/>Target<wbr/>Counter<wbr/>Nodes<wbr/>In<wbr/>Pages</span></a><a href="#updatetargettextnodesinpages"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>update<wbr/>Target<wbr/>Text<wbr/>Nodes<wbr/>In<wbr/>Pages</span></a></div></details></div></details></div>
+<div><a href="#adjustcountersforcrossscope"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>adjust<wbr/>Counters<wbr/>For<wbr/>Cross<wbr/>Scope</span></a><a href="#adjustpagecountersoflaterspines"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>adjust<wbr/>Page<wbr/>Counters<wbr/>Of<wbr/>Later<wbr/>Spines</span></a><a href="#allowtargetlayout"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>allow<wbr/>Target<wbr/>Layout</span></a><a href="#createcounterlistener"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Counter<wbr/>Listener</span></a><a href="#createcounterresolver"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Counter<wbr/>Resolver</span></a><a href="#createlayoutconstraint"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Layout<wbr/>Constraint</span></a><a href="#discardreferencesfrompage"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>discard<wbr/>References<wbr/>From<wbr/>Page</span></a><a href="#discardreferencesfromspine"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>discard<wbr/>References<wbr/>From<wbr/>Spine</span></a><a href="#finishlastpage"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>finish<wbr/>Last<wbr/>Page</span></a><a href="#finishpage"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>finish<wbr/>Page</span></a><a href="#finishpageafterlastpage"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>finish<wbr/>Page<wbr/>After<wbr/>Last<wbr/>Page</span></a><a href="#forcesetpagecounter"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>force<wbr/>Set<wbr/>Page<wbr/>Counter</span></a><a href="#getcompletetargettext"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Complete<wbr/>Target<wbr/>Text</span></a><a href="#getexprcontentlistener"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Expr<wbr/>Content<wbr/>Listener</span></a><a href="#getfinishedpagecounters"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Finished<wbr/>Page<wbr/>Counters</span></a><a href="#getorcreatenamedstringpagecounterexpr"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Or<wbr/>Create<wbr/>Named<wbr/>String<wbr/>Page<wbr/>Counter<wbr/>Expr</span></a><a href="#getpagecounterformat"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Page<wbr/>Counter<wbr/>Format</span></a><a href="#getpagecountersforoffset"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Page<wbr/>Counters<wbr/>For<wbr/>Offset</span></a><a href="#gettargetpagecontrolledcounternames"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Target<wbr/>Page<wbr/>Controlled<wbr/>Counter<wbr/>Names</span></a><a href="#gettargetpagecounters"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Target<wbr/>Page<wbr/>Counters</span></a><a href="#gettargetpagedoccounters"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Target<wbr/>Page<wbr/>Doc<wbr/>Counters</span></a><a href="#gettargetpagetext"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Target<wbr/>Page<wbr/>Text</span></a><a href="#getunresolvedrefstopage"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Unresolved<wbr/>Refs<wbr/>To<wbr/>Page</span></a><a href="#hasbookmarks"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>has<wbr/>Bookmarks</span></a><a href="#ispagecontrolledcounter"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Page<wbr/>Controlled<wbr/>Counter</span></a><a href="#isreferencetracked"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Reference<wbr/>Tracked</span></a><a href="#poppagecounters"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>pop<wbr/>Page<wbr/>Counters</span></a><a href="#popreferencestosolve"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>pop<wbr/>References<wbr/>To<wbr/>Solve</span></a><a href="#pushpagecounters"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>push<wbr/>Page<wbr/>Counters</span></a><a href="#pushreferencestosolve"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>push<wbr/>References<wbr/>To<wbr/>Solve</span></a><a href="#registerpagecounterexpr"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>register<wbr/>Page<wbr/>Counter<wbr/>Expr</span></a><a href="#registertargetcounterexpr"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>register<wbr/>Target<wbr/>Counter<wbr/>Expr</span></a><a href="#registertargettextexpr"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>register<wbr/>Target<wbr/>Text<wbr/>Expr</span></a><a href="#resolvereference"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>resolve<wbr/>Reference</span></a><a href="#savereferenceofcurrentpage"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>save<wbr/>Reference<wbr/>Of<wbr/>Current<wbr/>Page</span></a><a href="#setbookmark"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>set<wbr/>Bookmark</span></a><a href="#setcurrentpage"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>set<wbr/>Current<wbr/>Page</span></a><a href="#setcurrentpagedoccounters"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>set<wbr/>Current<wbr/>Page<wbr/>Doc<wbr/>Counters</span></a><a href="#setcurrentspinepageoffset"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>set<wbr/>Current<wbr/>Spine<wbr/>Page<wbr/>Offset</span></a><a href="#setpagecontrolledcounternames"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>set<wbr/>Page<wbr/>Controlled<wbr/>Counter<wbr/>Names</span></a><a href="#takechangedtargettextids"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>take<wbr/>Changed<wbr/>Target<wbr/>Text<wbr/>Ids</span></a><a href="#taketargetmoved"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>take<wbr/>Target<wbr/>Moved</span></a><a href="#unresolvereferencesfortargets"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>unresolve<wbr/>References<wbr/>For<wbr/>Targets</span></a><a href="#updatefinishedpages"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>update<wbr/>Finished<wbr/>Pages</span></a><a href="#updatepagecounternodesinpages"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>update<wbr/>Page<wbr/>Counter<wbr/>Nodes<wbr/>In<wbr/>Pages</span></a><a href="#updatepagecounters"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>update<wbr/>Page<wbr/>Counters</span></a><a href="#updaterunningelementvalues"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>update<wbr/>Running<wbr/>Element<wbr/>Values</span></a><a href="#updatetargetcounternodesinpages"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>update<wbr/>Target<wbr/>Counter<wbr/>Nodes<wbr/>In<wbr/>Pages</span></a><a href="#updatetargetspinepageoffsets"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>update<wbr/>Target<wbr/>Spine<wbr/>Page<wbr/>Offsets</span></a><a href="#updatetargettextnodesinpages"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>update<wbr/>Target<wbr/>Text<wbr/>Nodes<wbr/>In<wbr/>Pages</span></a></div></details></div></details></div>
 <div class="site-menu">
 <nav class="tsd-navigation"><a href="../modules.html">@vivliostyle/core</a>
 <ul class="tsd-small-nested-navigation" id="tsd-nav-container">
